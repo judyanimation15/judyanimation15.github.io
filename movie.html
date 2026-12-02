@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Фильм — pixarincparr</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="remasters.css">
+<script>
+  (function() {
+    if (localStorage.getItem('theme') === 'light') {
+      document.documentElement.classList.add('light-preload');
+    }
+  })();
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="logo">
+      pixarincparr <span class="logo-sub">— личный сайт</span>
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html#donate" onclick="goHome('donate'); return false;">Поддержать автора</a></li>
+      <li><a href="index.html#remasters" onclick="goHome('remasters'); return false;" class="active">ИИ-ремастеры фильмов</a></li>
+      <li><a href="index.html#news" onclick="goHome('news'); return false;">Новости</a></li>
+      <li><a href="index.html#contacts" onclick="goHome('contacts'); return false;">Контакты</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+        <svg class="icon-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      </button>
+      <button class="burger" id="burger" aria-label="Открыть меню"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+</header>
+
+<!-- Контент фильма рендерится скриптом -->
+<main class="page" id="movie-root"></main>
+
+<script src="remasters.js"></script>
+
+<script>
+  // ---------- Тема ----------
+  const body = document.body;
+  if (localStorage.getItem('theme') === 'light') body.classList.add('light');
+  document.documentElement.classList.remove('light-preload');
+
+  document.getElementById('themeToggle').addEventListener('click', () => {
+    body.classList.toggle('light');
+    localStorage.setItem('theme', body.classList.contains('light') ? 'light' : 'dark');
+  });
+
+  // ---------- Бургер ----------
+  const burger = document.getElementById('burger');
+  const navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', () => {
+    burger.classList.toggle('open');
+    navLinks.classList.toggle('open');
+  });
+
+  // ---------- Возврат на главную с нужным разделом ----------
+  function goHome(section) {
+    window.location.href = `index.html#${section}`;
+  }
+
+  // ---------- Рендер страницы фильма ----------
+  function renderMovie() {
+    const root = document.getElementById('movie-root');
+    const params = new URLSearchParams(window.location.search);
+    const id = params.get('id');
+
+    if (typeof remastersData === 'undefined') {
+      root.innerHTML = `<div class="hint">Данные фильмов не загрузились.</div>`;
+      return;
+    }
+
+    const film = remastersData.find(f => f.id === id);
+
+    if (!film) {
+      root.innerHTML = `
+        <a class="movie-back" href="index.html#remasters">
+          <svg viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+          Назад к ремастерам
+        </a>
+        <div class="hint">Фильм не найден. Возможно, ссылка устарела.</div>
+      `;
+      return;
+    }
+
+    document.title = `${film.titleRu} (${film.year}) — pixarincparr`;
+
+    const genreTags = film.genres.map(g => `<span class="remaster-tag">${g}</span>`).join('');
+
+    let trackerButtons = '';
+    if (film.rutracker && film.rutracker.trim() !== '') {
+      trackerButtons += `<a href="${film.rutracker}" class="btn btn-tracker" target="_blank" rel="noopener">Rutracker</a>`;
+    }
+    if (film.nnmclub && film.nnmclub.trim() !== '') {
+      trackerButtons += `<a href="${film.nnmclub}" class="btn btn-tracker" target="_blank" rel="noopener">NNM-Club</a>`;
+    }
+
+    // Поддержка и готового HTML-кода ImageBan (строка), и массива локальных файлов
+    let shots = '';
+    if (typeof film.screenshots === 'string' && film.screenshots.trim() !== '') {
+      shots = film.screenshots.replaceAll('<a ', '<a class="movie-shot" rel="noopener" ');
+    } else if (Array.isArray(film.screenshots)) {
+      shots = film.screenshots.map(src => {
+        if (src.trim().startsWith('<a')) {
+          return src.replace('<a ', '<a class="movie-shot" rel="noopener" ');
+        }
+        return `
+          <a class="movie-shot" href="${src}" target="_blank" rel="noopener">
+            <img src="${src}" alt="Кадр — ${film.titleRu}" loading="lazy">
+          </a>
+        `;
+      }).join('');
+    }
+
+    const shotsBlock = shots
+      ? `<div class="movie-shots-title">Кадры из ремастера</div>
+         <div class="movie-shots">${shots}</div>`
+      : '';
+
+    root.innerHTML = `
+      <a class="movie-back" href="index.html#remasters">
+        <svg viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+        Назад к ремастерам
+      </a>
+
+      <div class="movie-hero">
+        <div class="movie-poster">
+          <img src="${film.poster}" alt="Постер — ${film.title}">
+        </div>
+        <div>
+          <h1 class="movie-title">${film.title}</h1>
+          <div class="movie-title-ru">${film.titleRu}</div>
+
+          <div class="movie-meta">
+            <span class="remaster-tag year">${film.year}</span>
+            <span class="remaster-tag">${film.country}</span>
+            ${genreTags}
+          </div>
+
+          <p class="movie-desc">${film.description}</p>
+
+          <div class="remaster-actions" style="margin-top:16px">
+            ${trackerButtons}
+          </div>
+        </div>
+      </div>
+
+      ${shotsBlock}
+    `;
+  }
+
+  renderMovie();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>pixarincparr — личный сайт</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="remasters.css">
+<script>
+  (function() {
+    if (localStorage.getItem('theme') === 'light') {
+      document.documentElement.classList.add('light-preload');
+    }
+  })();
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="#" class="logo" onclick="showSection('donate'); return false;">
+      pixarincparr <span class="logo-sub">— личный сайт</span>
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a data-section="donate" class="active" onclick="showSection('donate')">Поддержать автора</a></li>
+      <li><a data-section="remasters" onclick="showSection('remasters')">ИИ-ремастеры фильмов</a></li>
+      <li><a data-section="news" onclick="showSection('news')">Новости</a></li>
+      <li><a data-section="contacts" onclick="showSection('contacts')">Контакты</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+        <svg class="icon-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      </button>
+      <button class="burger" id="burger" aria-label="Открыть меню"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+</header>
+
+<!-- ================= ДОНАТ ================= -->
+<section class="section active" id="section-donate">
+  <div class="donate-card">
+    <span class="heart">❤️</span>
+    <h1>Поддержать автора</h1>
+    <p>Спасибо, что заглянули! Любой донат — это мотивация делать ещё больше крутого контента.</p>
+
+    <div class="bank-buttons">
+      <button class="bank-btn active" data-bank="sber" onclick="showBank('sber')">
+        <img src="icons/sber.png" alt="Сбербанк"> Сбербанк
+      </button>
+      <button class="bank-btn" data-bank="ozon" onclick="showBank('ozon')">
+        <img src="icons/ozon.png" alt="Озон Банк"> Озон Банк
+      </button>
+    </div>
+
+    <div class="requisites show" id="req-sber">
+      <div class="card-display">
+        <div class="card-header"><img src="icons/sber.png" alt="Сбербанк"><span class="card-label">Реквизиты Сбербанка</span></div>
+        <div class="field">
+          <div class="field-label">Номер карты</div>
+          <button class="field-value" data-copy="2202 2036 1234 5678" onclick="copyValue(this)">
+            <span>2202 2036 1234 5678</span>
+            <svg class="copy-ico" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          </button>
+        </div>
+        <div class="field">
+          <div class="field-label">Телефон для СБП</div>
+          <button class="field-value" data-copy="+7 900 123-45-67" onclick="copyValue(this)">
+            <span>+7 900 123-45-67</span>
+            <svg class="copy-ico" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          </button>
+        </div>
+        <div class="field">
+          <div class="field-label">QR-код для оплаты</div>
+          <div class="qr-slot"><img src="images/sber_qr.jpg" alt="QR-код Сбербанк"></div>
+        </div>
+      </div>
+      <div class="hint">Нажмите на поле, чтобы <b>скопировать</b> реквизиты. Перевод по номеру карты или через <b>СБП</b> по телефону.</div>
+    </div>
+
+    <div class="requisites" id="req-ozon">
+      <div class="card-display">
+        <div class="card-header"><img src="icons/ozon.png" alt="Озон Банк"><span class="card-label">Реквизиты Озон Банка</span></div>
+        <div class="field">
+          <div class="field-label">Номер карты</div>
+          <button class="field-value" data-copy="2204 3202 9876 5432" onclick="copyValue(this)">
+            <span>2204 3202 9876 5432</span>
+            <svg class="copy-ico" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          </button>
+        </div>
+        <div class="field">
+          <div class="field-label">Телефон для СБП</div>
+          <button class="field-value" data-copy="+7 900 123-45-67" onclick="copyValue(this)">
+            <span>+7 900 123-45-67</span>
+            <svg class="copy-ico" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          </button>
+        </div>
+        <div class="field">
+          <div class="field-label">QR-код для оплаты</div>
+          <div class="qr-slot"><img src="images/ozon_qr.jpg" alt="QR-код Озон Банк"></div>
+        </div>
+      </div>
+      <div class="hint">Нажмите на поле, чтобы <b>скопировать</b> реквизиты. Перевод по номеру карты или через <b>СБП</b> по телефону.</div>
+    </div>
+
+    <div class="footer-note">Каждый донат — как маленькое <span class="thanks">спасибо</span> 💜</div>
+  </div>
+</section>
+
+<!-- ================= ИИ-РЕМАСТЕРЫ ================= -->
+<section class="section" id="section-remasters">
+  <div class="remaster-list" id="remaster-list"></div>
+</section>
+
+<!-- ================= НОВОСТИ ================= -->
+<section class="section" id="section-news">
+  <div class="stub-card">
+    <div class="stub-icon">
+      <svg viewBox="0 0 24 24"><path d="M4 4h16v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><line x1="7" y1="8" x2="17" y2="8"/><line x1="7" y1="12" x2="17" y2="12"/><line x1="7" y1="16" x2="13" y2="16"/></svg>
+    </div>
+    <h2>Новости</h2>
+    <p>Здесь скоро появятся новости о проекте, обновлениях и новых ИИ-ремастерах фильмов.</p>
+    <div class="hint" style="margin-top:22px">Раздел в разработке — заглядывайте позже ✨</div>
+  </div>
+</section>
+
+<!-- ================= КОНТАКТЫ ================= -->
+<section class="section" id="section-contacts">
+  <div class="stub-card">
+    <div class="stub-icon">
+      <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+    </div>
+    <h2>Контакты</h2>
+    <p>Выберите удобный канал связи — нажмите, чтобы открыть.</p>
+    <div class="contact-grid">
+      <a class="contact-item" href="https://t.me/pixarincparr" target="_blank" rel="noopener">
+        <span class="ci-icon"><svg viewBox="0 0 24 24"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg></span>
+        <span class="ci-text"><span class="ci-name">Telegram</span><span class="ci-value">@pixarincparr</span></span>
+      </a>
+      <a class="contact-item" href="https://www.facebook.com/pixarincparr" target="_blank" rel="noopener">
+        <span class="ci-icon"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></span>
+        <span class="ci-text"><span class="ci-name">Facebook</span><span class="ci-value">pixarincparr</span></span>
+      </a>
+      <a class="contact-item" href="https://x.com/pixarincparr" target="_blank" rel="noopener">
+        <span class="ci-icon"><svg viewBox="0 0 24 24"><path d="M4 4l16 16M20 4L4 20"/></svg></span>
+        <span class="ci-text"><span class="ci-name">X</span><span class="ci-value">@pixarincparr</span></span>
+      </a>
+      <a class="contact-item" href="https://nnmclub.to/forum/profile.php?mode=viewprofile&amp;u=13828586#torrent" target="_blank" rel="noopener">
+        <span class="ci-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg></span>
+        <span class="ci-text"><span class="ci-name">nnmclub</span><span class="ci-value">Профиль</span></span>
+      </a>
+      <a class="contact-item" href="https://rutracker.org/forum/profile.php?mode=viewprofile&amp;u=44342874" target="_blank" rel="noopener">
+        <span class="ci-icon"><svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg></span>
+        <span class="ci-text"><span class="ci-name">rutracker</span><span class="ci-value">Профиль</span></span>
+      </a>
+      <a class="contact-item" href="mailto:pixarincparr@gmail.com">
+        <span class="ci-icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M22 7l-10 6L2 7"/></svg></span>
+        <span class="ci-text"><span class="ci-name">E-mail</span><span class="ci-value">pixarincparr@gmail.com</span></span>
+      </a>
+    </div>
+    <div class="hint" style="margin-top:22px">Telegram и E-mail откроются в приложении, если оно установлено.</div>
+  </div>
+</section>
+
+<div class="toast" id="toast">Скопировано ✓</div>
+
+<script src="remasters.js"></script>
+
+<script>
+  const body = document.body;
+  if (localStorage.getItem('theme') === 'light') body.classList.add('light');
+  document.documentElement.classList.remove('light-preload');
+
+  document.getElementById('themeToggle').addEventListener('click', () => {
+    body.classList.toggle('light');
+    localStorage.setItem('theme', body.classList.contains('light') ? 'light' : 'dark');
+  });
+
+  const burger = document.getElementById('burger');
+  const navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', () => {
+    burger.classList.toggle('open');
+    navLinks.classList.toggle('open');
+  });
+
+  function showSection(name) {
+    document.querySelectorAll('.nav-links a').forEach(a => {
+      a.classList.toggle('active', a.dataset.section === name);
+    });
+    document.querySelectorAll('.section').forEach(sec => {
+      sec.classList.toggle('active', sec.id === 'section-' + name);
+    });
+    burger.classList.remove('open');
+    navLinks.classList.remove('open');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  if (window.location.hash === '#remasters') {
+    showSection('remasters');
+  }
+
+  function showBank(bank) {
+    document.querySelectorAll('.bank-btn').forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.bank === bank);
+    });
+    document.querySelectorAll('.requisites').forEach(block => {
+      block.classList.toggle('show', block.id === 'req-' + bank);
+    });
+  }
+
+  function copyValue(el) {
+    const text = el.dataset.copy || el.textContent.trim();
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(showToast).catch(() => fallbackCopy(text));
+    } else {
+      fallbackCopy(text);
+    }
+  }
+
+  function fallbackCopy(text) {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.top = '-9999px';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.focus();
+    ta.select();
+    try { document.execCommand('copy'); showToast(); } catch(e) {}
+    document.body.removeChild(ta);
+  }
+
+  function showToast() {
+    const toast = document.getElementById('toast');
+    toast.classList.add('show');
+    clearTimeout(toast._t);
+    toast._t = setTimeout(() => toast.classList.remove('show'), 2000);
+  }
+
+    // ---------- АВТО-ГЕНЕРАЦИЯ КАРТОЧЕК ----------
+    // ---------- АВТО-ГЕНЕРАЦИЯ КАРТОЧЕК ----------
+  function renderRemasters() {
+    const container = document.getElementById('remaster-list');
+    if (!container) return;
+    container.innerHTML = '';
+
+    if (typeof remastersData === 'undefined' || remastersData.length === 0) {
+      container.innerHTML = '<div class="hint">Пока нет добавленных ремастеров.</div>';
+      return;
+    }
+
+    remastersData.forEach(film => {
+      const genreTags = film.genres.map(g => `<span class="remaster-tag">${g}</span>`).join('');
+      
+      let trackerButtons = '';
+      
+      // event.stopPropagation() не дает клику по кнопке открывать страницу фильма
+      if (film.rutracker && film.rutracker.trim() !== '') {
+        trackerButtons += `<a href="${film.rutracker}" class="btn btn-tracker" target="_blank" rel="noopener" onclick="event.stopPropagation()">Rutracker</a>`;
+      }
+      
+      if (film.nnmclub && film.nnmclub.trim() !== '') {
+        trackerButtons += `<a href="${film.nnmclub}" class="btn btn-tracker" target="_blank" rel="noopener" onclick="event.stopPropagation()">NNM-Club</a>`;
+      }
+
+      const movieUrl = `movie.html?id=${encodeURIComponent(film.id)}`;
+
+      // Карточка — это div с onclick. Внутри только валидные теги.
+      const cardHTML = `
+        <div class="remaster-card" onclick="window.location.href='${movieUrl}'">
+          <div class="remaster-poster">
+            <img src="${film.poster}" alt="Постер — ${film.title}" loading="lazy">
+          </div>
+          
+          <div class="remaster-info">
+            <h2 class="remaster-title">
+              <a href="${movieUrl}">${film.title}</a>
+            </h2>
+            <div class="remaster-title-ru">${film.titleRu}</div>
+            
+            <div class="remaster-meta">
+              <span class="remaster-tag year">${film.year}</span>
+              <span class="remaster-tag">${film.country}</span>
+              ${genreTags}
+            </div>
+            
+            <p class="remaster-desc">${film.description}</p>
+            
+            <div class="remaster-actions">
+              <a href="${movieUrl}" class="btn btn-more" onclick="event.stopPropagation()">Подробнее</a>
+              ${trackerButtons}
+            </div>
+          </div>
+        </div>
+      `;
+      container.insertAdjacentHTML('beforeend', cardHTML);
+    });
+  }
+
+  renderRemasters();
+</script>
+
+</body>
+</html>
