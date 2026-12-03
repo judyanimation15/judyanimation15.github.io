@@ -153,4 +153,114 @@ const remastersData = [
     rutracker: "",
     nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1879390",
   },
+  {
+    id: "Cat-in-the-Hat",
+    title: "The Cat in the Hat",
+    titleRu: "Кот",
+    year: "2003",
+    country: ["США", "Канада"],
+    genres: ["Фэнтези", "Комедия", "Приключения", "Семейный"],
+    director: ["Бо Уэлш"],
+    actors: ["Майк Майерс", "Алек Болдуин", "Келли Престон", "Дакота Фаннинг", "Спенсер Бреслин", "Эми Хилл", "Шон Хейс", "Даниэль С. Райан", "Тейлор Райс", "Бриттани Оукс"],
+    description: "Конрад и Салли Валден дома со своей рыбкой одни. На улице дождь и делать решительно нечего. Пока не появляется Кот в Шляпе. Он знакомит детей с их воображением. Поначалу это игры и развлечения, но затем всё выходит из-под контроля, и ему надо исчезнуть до прихода родителей…",
+    poster: "remasters/images/The_Cat_In_The_Hat/The_Cat_In_The_Hat_Poster.webp",
+
+    screenshots: [
+      "remasters/images/The_Cat_In_The_Hat/The_Cat_In_The_Hat_1.png",
+      "remasters/images/The_Cat_In_The_Hat/The_Cat_In_The_Hat_2.png",
+      "remasters/images/The_Cat_In_The_Hat/The_Cat_In_The_Hat_3.png",
+      "remasters/images/The_Cat_In_The_Hat/The_Cat_In_The_Hat_4.png"
+    ],
+
+    rutracker: "",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1883438",
+  },
+  {
+    id: "Megamind",
+    title: "Megamind",
+    titleRu: "Мегамозг",
+    year: "2010",
+    country: ["США"],
+    genres: ["Мультфильм", "Фантастика", "Фэнтези", "Боевик", "Комедия", "Криминал", "Приключения", "Семейный"],
+    director: ["Том МакГрат"],
+    actors: ["Уилл Феррелл", "Брэд Питт", "Тина Фей", "Джона Хилл", "Дэвид Кросс", "Бен Стиллер", "Джастин Теру", "Джессика Шульте", "Том МакГрат", "Эмили Нордвинд"],
+    description: "Мегамозг — самый гениальный и самый неудачливый злодей в мире. Вот уже много лет он пытается покорить Метро-Сити самыми разнообразными способами. Но каждая такая попытка кончается провалом по вине супергероя по имени Метро-Мэн. Но злодей убивает супергероя, и внезапно Мегамозг лишается цели в жизни. Суперзлодей без супергероя. Единственный выход — создать нового супергероя, которого он называет Титаном. Но Титан решает, что быть злодеем куда интереснее. Вот только ему не хочется править миром, он желает его уничтожить. Мегамозгу предстоит непростой выбор. Сможет ли злой гений стать героем — спасителем человечества.",
+    poster: "remasters/images/Megamind/Megamind_Poster.webp",
+
+    screenshots: [
+      "remasters/images/Megamind/Megamind_1.png",
+      "remasters/images/Megamind/Megamind_2.png",
+      "remasters/images/Megamind/Megamind_3.png",
+      "remasters/images/Megamind/Megamind_4.png"
+    ],
+
+    rutracker: "",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1887118",
+  },
+  {
+    id: "Monsters-vs-Aliens",
+    title: "Monsters vs. Aliens",
+    titleRu: "Монстры против пришельцев",
+    year: "2009",
+    country: ["США"],
+    genres: ["Мультфильм", "Фантастика", "Боевик", "Комедия"],
+    director: ["Роб Леттерман", "Конрад Вернон"],
+    actors: ["Риз Уизерспун", "Сет Роген", "Хью Лори", "Уилл Арнетт", "Кифер Сазерленд", "Рэйн Уилсон", "Стивен Колбер", "Пол Радд", "Джули Уайт", "Джеффри Тэмбор"],
+    description: "В Сюзан Мёрфи, девушку из Калифорнии, прямо в день ее свадьбы попадает метеорит, полный всякой дряни из космоса, в результате чего она вдруг начинает расти и вырастает до пятнадцати метров. Встревоженные появлением нового монстра, военные сразу берутся за дело: Сюзан отлавливают и увозят на секретную правительственную базу. Там её переименовывают в Гигантику и запирают вместе с другими монстрами: гениальным, но насекомоголовым доктором наук Тараканом; брутальным рыбочеловеком по кличке Недостающее Звено; желеподобным и неубиваемым Б.О.Бом и стометровым Насекомозавром. Правда, их тюремное заключение длится недолго: на Землю нападает инопланетный робот, и отчаявшийся Президент, поддавшись уговорам генерала Воякера, отправляет разношерстную команду монстров на спасение планеты от неминуемой гибели.",
+    poster: "remasters/images/Monsters_Vs_Aliens/Monsters_Vs_Aliens_Poster.webp",
+
+    screenshots: [
+      "remasters/images/Monsters_Vs_Aliens/Monsters_Vs_Aliens_1.png",
+      "remasters/images/Monsters_Vs_Aliens/Monsters_Vs_Aliens_2.png",
+      "remasters/images/Monsters_Vs_Aliens/Monsters_Vs_Aliens_3.png",
+      "remasters/images/Monsters_Vs_Aliens/Monsters_Vs_Aliens_4.png"
+    ],
+
+    rutracker: "",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1886688",
+  },
+  {
+    id: "Robots",
+    title: "Robots",
+    titleRu: "Роботы",
+    year: "2005",
+    country: ["США", "Великобритания"],
+    genres: ["Мультфильм", "Фантастика", "Приключения", "Комедия", "Семейный"],
+    director: ["Крис Уэдж", "Карлус Салданья"],
+    actors: ["Юэн Макгрегор", "Робин Уильямс", "Мэл Брукс", "Пола Абдул", "Холли Берри", "Люсиль Блисс", "Терри Брэдшоу", "Джим Бродбент", "Аманда Байнс", "Дрю Кэри"],
+    description: "Амбициозный молодой изобретатель Родни мечтает работать на Бигвелда, чья компания производит запасные части для роботов. Однако сейчас ею руководит злодей Поршень, который хочет заставить всех роботов пройти дорогостоящие принудительные обновления. Родни и его друг Тормоз решают остановить Поршня.",
+    poster: "remasters/images/Robots/Robots_Poster.webp",
+
+    screenshots: [
+      "remasters/images/Robots/Robots_1.png",
+      "remasters/images/Robots/Robots_2.png",
+      "remasters/images/Robots/Robots_3.png",
+      "remasters/images/Robots/Robots_4.png"
+    ],
+
+    rutracker: "",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1884025",
+  },
+  {
+    id: "Boxtrolls",
+    title: "The Boxtrolls",
+    titleRu: "Семейка монстров",
+    year: "2014",
+    country: ["США"],
+    genres: ["Мультфильм", "Фэнтези", "Комедия", "Приключения", "Семейный"],
+    director: ["Грэм Эннэбл", "Энтони Стакки"],
+    actors: ["Стивен Блум", "Ди Брэдли Бейкер", "Макс Митчелл", "Бен Кингсли", "Джаред Харрис", "Ник Фрост", "Ричард Айоади", "Трэйси Морган", "Ника Футтерман", "Пэт Фрэли"],
+    description: "Вместе с семейкой забавных монстров мальчик-сиротка живет в подземных катакомбах. Одежду ему теперь заменяет обычная коробка, зато каждую ночь он может разгуливать по тёмному городу и внушать страх обычным жителям. Однажды парень встречает очаровательную девчушку, которая поможет монстрам справиться со злобным аристократом, объявившем на них охоту.",
+    poster: "remasters/images/The_Boxtrolls/The_Boxtrolls_Poster.webp",
+
+    screenshots: [
+      "remasters/images/The_Boxtrolls/The_Boxtrolls_1.png",
+      "remasters/images/The_Boxtrolls/The_Boxtrolls_2.png",
+      "remasters/images/The_Boxtrolls/The_Boxtrolls_3.png",
+      "remasters/images/The_Boxtrolls/The_Boxtrolls_4.png"
+    ],
+
+    rutracker: "",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1884494",
+  },
 ];

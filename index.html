@@ -112,6 +112,10 @@
 <!-- ================= ИИ-РЕМАСТЕРЫ ================= -->
 <section class="section" id="section-remasters">
   <div class="remaster-toolbar">
+    <div class="remaster-count" id="remaster-count" aria-live="polite">
+      <span class="count-num">0</span>
+      <span class="count-label">фильмов</span>
+    </div>
     <div class="view-switch" role="group" aria-label="Вид карточек">
       <button class="view-btn" data-view="list" aria-label="Список" title="Список">
         <svg viewBox="0 0 24 24">
@@ -261,11 +265,30 @@
     toast._t = setTimeout(() => toast.classList.remove('show'), 2000);
   }
 
+  // Склонение слова «фильм» по числу
+  function pluralizeFilms(n) {
+    const mod10 = n % 10;
+    const mod100 = n % 100;
+    if (mod10 === 1 && mod100 !== 11) return 'фильм';
+    if (mod10 >= 2 && mod10 <= 4 && (mod100 < 10 || mod100 >= 20)) return 'фильма';
+    return 'фильмов';
+  }
+
   // ---------- АВТО-ГЕНЕРАЦИЯ КАРТОЧЕК ----------
   function renderRemasters() {
     const container = document.getElementById('remaster-list');
     if (!container) return;
     container.innerHTML = '';
+
+    // Обновляем счётчик карточек
+    const countEl = document.getElementById('remaster-count');
+    const total = (typeof remastersData !== 'undefined') ? remastersData.length : 0;
+    if (countEl) {
+      const numEl = countEl.querySelector('.count-num');
+      const labelEl = countEl.querySelector('.count-label');
+      if (numEl) numEl.textContent = total;
+      if (labelEl) labelEl.textContent = pluralizeFilms(total);
+    }
 
     if (typeof remastersData === 'undefined' || remastersData.length === 0) {
       container.innerHTML = '<div class="hint">Пока нет добавленных ремастеров.</div>';
