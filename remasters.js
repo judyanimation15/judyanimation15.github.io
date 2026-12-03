@@ -53,13 +53,13 @@ const remastersData = [
     director: ["Тим Бёртон"],
     actors: ["Джонни Депп", "Вайнона Райдер", "Дайэнн Уист", "Алан Аркин", "Энтони Майкл Холл", "Роберт Оливери", "Кончата Феррелл", "Кэролайн Аарон", "Дик Энтони Уильямс"],
     description: "Старый и одинокий учёный создал человеческое существо. Но не успел доделать его до конца и умер. У сотворённого им молодого человека не хватает рук — вместо них у него нечто вроде ножниц, и он вынужден жить в заброшенном доме в полном одиночестве. Однажды его обнаруживает женщина-коммивояжер и берет к себе жить. В новом доме Эдвард пытается социализироваться.",
-    poster: "remasters/images/Edward_scissorhands/Edward_scissorhands_Poster.webp",
+    poster: "remasters/images/Edward_Scissorhands/Edward_Scissorhands_Poster.webp",
 
     screenshots: [
-      "remasters/images/Edward_scissorhands/Edward_scissorhands_1.png",
-      "remasters/images/Edward_scissorhands/Edward_scissorhands_2.png",
-      "remasters/images/Edward_scissorhands/Edward_scissorhands_3.png",
-      "remasters/images/Edward_scissorhands/Edward_scissorhands_4.png",
+      "remasters/images/Edward_Scissorhands/Edward_Scissorhands_1.png",
+      "remasters/images/Edward_Scissorhands/Edward_Scissorhands_2.png",
+      "remasters/images/Edward_Scissorhands/Edward_Scissorhands_3.png",
+      "remasters/images/Edward_Scissorhands/Edward_Scissorhands_4.png",
     ],
 
     rutracker: "",
