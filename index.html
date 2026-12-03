@@ -111,6 +111,28 @@
 
 <!-- ================= ИИ-РЕМАСТЕРЫ ================= -->
 <section class="section" id="section-remasters">
+  <div class="remaster-toolbar">
+    <div class="view-switch" role="group" aria-label="Вид карточек">
+      <button class="view-btn" data-view="list" aria-label="Список" title="Список">
+        <svg viewBox="0 0 24 24">
+          <line x1="8" y1="6" x2="21" y2="6"/>
+          <line x1="8" y1="12" x2="21" y2="12"/>
+          <line x1="8" y1="18" x2="21" y2="18"/>
+          <line x1="3" y1="6" x2="3.01" y2="6"/>
+          <line x1="3" y1="12" x2="3.01" y2="12"/>
+          <line x1="3" y1="18" x2="3.01" y2="18"/>
+        </svg>
+      </button>
+      <button class="view-btn" data-view="grid" aria-label="Сетка" title="Сетка">
+        <svg viewBox="0 0 24 24">
+          <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+          <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+          <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+          <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+        </svg>
+      </button>
+    </div>
+  </div>
   <div class="remaster-list" id="remaster-list"></div>
 </section>
 
@@ -239,8 +261,7 @@
     toast._t = setTimeout(() => toast.classList.remove('show'), 2000);
   }
 
-    // ---------- АВТО-ГЕНЕРАЦИЯ КАРТОЧЕК ----------
-    // ---------- АВТО-ГЕНЕРАЦИЯ КАРТОЧЕК ----------
+  // ---------- АВТО-ГЕНЕРАЦИЯ КАРТОЧЕК ----------
   function renderRemasters() {
     const container = document.getElementById('remaster-list');
     if (!container) return;
@@ -253,41 +274,40 @@
 
     remastersData.forEach(film => {
       const genreTags = film.genres.map(g => `<span class="remaster-tag">${g}</span>`).join('');
-      
+      const country = film.country.map(g => `<span class="remaster-tag">${g}</span>`).join('');
+
       let trackerButtons = '';
-      
-      // event.stopPropagation() не дает клику по кнопке открывать страницу фильма
+
       if (film.rutracker && film.rutracker.trim() !== '') {
         trackerButtons += `<a href="${film.rutracker}" class="btn btn-tracker" target="_blank" rel="noopener" onclick="event.stopPropagation()">Rutracker</a>`;
       }
-      
+
       if (film.nnmclub && film.nnmclub.trim() !== '') {
         trackerButtons += `<a href="${film.nnmclub}" class="btn btn-tracker" target="_blank" rel="noopener" onclick="event.stopPropagation()">NNM-Club</a>`;
       }
 
       const movieUrl = `movie.html?id=${encodeURIComponent(film.id)}`;
 
-      // Карточка — это div с onclick. Внутри только валидные теги.
       const cardHTML = `
         <div class="remaster-card" onclick="window.location.href='${movieUrl}'">
           <div class="remaster-poster">
             <img src="${film.poster}" alt="Постер — ${film.title}" loading="lazy">
           </div>
-          
+
           <div class="remaster-info">
             <h2 class="remaster-title">
               <a href="${movieUrl}">${film.title}</a>
             </h2>
             <div class="remaster-title-ru">${film.titleRu}</div>
-            
+
             <div class="remaster-meta">
               <span class="remaster-tag year">${film.year}</span>
-              <span class="remaster-tag">${film.country}</span>
+              ${country}
               ${genreTags}
             </div>
-            
+
             <p class="remaster-desc">${film.description}</p>
-            
+
             <div class="remaster-actions">
               <a href="${movieUrl}" class="btn btn-more" onclick="event.stopPropagation()">Подробнее</a>
               ${trackerButtons}
@@ -300,6 +320,26 @@
   }
 
   renderRemasters();
+
+  // ---------- ПЕРЕКЛЮЧАТЕЛЬ ВИДА КАРТОЧЕК ----------
+  const listEl = document.getElementById('remaster-list');
+  const viewButtons = document.querySelectorAll('.view-btn');
+  const VIEW_KEY = 'remastersView';
+
+  function applyView(view) {
+    if (!listEl) return;
+    listEl.classList.toggle('view-grid', view === 'grid');
+    viewButtons.forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.view === view);
+    });
+    localStorage.setItem(VIEW_KEY, view);
+  }
+
+  viewButtons.forEach(btn => {
+    btn.addEventListener('click', () => applyView(btn.dataset.view));
+  });
+
+  applyView(localStorage.getItem(VIEW_KEY) || 'list');
 </script>
 
 </body>

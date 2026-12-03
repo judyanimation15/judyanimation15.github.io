@@ -732,3 +732,59 @@ body.light .theme-toggle .icon-moon { display: none; }
   .stub-card { padding: 36px 22px; }
   .stub-card h2 { font-size: 21px; }
 }
+
+/* =====================================================
+   ПЕРЕКЛЮЧАТЕЛЬ ВИДА КАРТОЧЕК
+   ===================================================== */
+.remaster-toolbar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 14px;
+}
+
+.view-switch {
+  display: inline-flex;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 12px;
+  background: var(--card);
+  border: 1px solid var(--field-border);
+  box-shadow: var(--shadow);
+  transition: background .35s ease, border-color .35s ease;
+}
+
+.view-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 34px;
+  border-radius: 9px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--muted-2);
+  cursor: pointer;
+  transition: .2s;
+}
+
+.view-btn svg {
+  width: 18px;
+  height: 18px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.view-btn:hover {
+  color: var(--text);
+  background: var(--card-hover);
+}
+
+.view-btn.active {
+  color: var(--text);
+  background: linear-gradient(135deg, rgba(139,92,246,.22), rgba(6,182,212,.22));
+  border-color: rgba(139,92,246,.45);
+  box-shadow: 0 8px 20px -10px rgba(139,92,246,.7);
+}

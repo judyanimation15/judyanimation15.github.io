@@ -94,7 +94,11 @@
 
     document.title = `${film.titleRu} (${film.year}) — pixarincparr`;
 
+    const country = film.country.map(g => `<span class="remaster-tag">${g}</span>`).join('');
     const genreTags = film.genres.map(g => `<span class="remaster-tag">${g}</span>`).join('');
+    const director = film.director.map(g => `<span class="remaster-tag">${g}</span>`).join('');
+    const actors = film.actors.map(g => `${g}, `).join('');
+
 
     let trackerButtons = '';
     if (film.rutracker && film.rutracker.trim() !== '') {
@@ -142,11 +146,13 @@
 
           <div class="movie-meta">
             <span class="remaster-tag year">${film.year}</span>
-            <span class="remaster-tag">${film.country}</span>
+            ${country}
             ${genreTags}
           </div>
 
-          <p class="movie-desc">${film.description}</p>
+          <p class="movie-director"><span>Режиссер:</span> ${director}</p>
+          <p class="movie-actors"><span>Актёры:</span> ${actors}</p>
+          <p class="movie-desc"><span>Описание: </span>${film.description}</p>
 
           <div class="remaster-actions" style="margin-top:16px">
             ${trackerButtons}

@@ -167,6 +167,92 @@
 }
 
 /* =====================================================
+   ВИД СЕТКОЙ (плитка)
+   ===================================================== */
+/* Раздел ремастеров шире остальных, чтобы вместить сетку */
+#section-remasters.active {
+  max-width: 1100px;
+}
+
+.remaster-list.view-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.remaster-list.view-grid .remaster-card {
+  flex-direction: column;
+  align-items: stretch;
+  text-align: left;
+  gap: 12px;
+  padding: 12px;
+}
+
+.remaster-list.view-grid .remaster-poster {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 3;
+  border-radius: 12px;
+}
+
+.remaster-list.view-grid .remaster-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.remaster-list.view-grid .remaster-title {
+  font-size: 15px;
+}
+
+.remaster-list.view-grid .remaster-title-ru {
+  font-size: 12px;
+  margin-bottom: 6px;
+}
+
+.remaster-list.view-grid .remaster-meta {
+  gap: 4px;
+  margin-bottom: 6px;
+}
+
+.remaster-list.view-grid .remaster-tag {
+  font-size: 10px;
+  padding: 2px 6px;
+}
+
+.remaster-list.view-grid .remaster-desc {
+  font-size: 11.5px;
+  -webkit-line-clamp: 2;
+  margin-bottom: 10px;
+}
+
+.remaster-list.view-grid .remaster-actions {
+  margin-top: auto;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.remaster-list.view-grid .btn {
+  width: 100%;
+  padding: 6px 10px;
+  font-size: 11.5px;
+}
+
+/* Планшеты — 3 в ряд */
+@media (max-width: 1100px) {
+  .remaster-list.view-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Небольшие планшеты — 2 в ряд */
+@media (max-width: 820px) {
+  .remaster-list.view-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* =====================================================
    СТРАНИЦА ФИЛЬМА (movie.html)
    ===================================================== */
 .page {
@@ -255,6 +341,30 @@
   color: var(--muted-2);
 }
 
+.movie-desc span {
+  font-weight: bold;
+}
+
+.movie-director {
+  line-height: 2.6;
+  color: var(--muted-2);
+}
+
+.movie-director span {
+  font-weight: bold;
+}
+
+.movie-actors {
+  color: var(--muted-2);
+  font-size: 14.5px;
+  line-height: 1.6;
+  margin: 12px 0 12px;
+}
+
+.movie-actors span {
+  font-weight: bold;
+}
+
 .movie-shots-title {
   font-size: 12px;
   text-transform: uppercase;
@@ -293,23 +403,56 @@
 
 /* ---------- Адаптив ---------- */
 @media (max-width: 600px) {
-  .remaster-card { 
-    padding: 12px; 
-    gap: 12px; 
-    flex-direction: column; 
-    align-items: center; 
-    text-align: center; 
+  .remaster-card {
+    padding: 12px;
+    gap: 12px;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
   }
   .remaster-poster { width: 120px; height: 180px; }
   .remaster-meta { justify-content: center; }
-  .remaster-actions { 
-    flex-direction: column; 
-    width: 100%; 
+  .remaster-actions {
+    flex-direction: column;
+    width: 100%;
   }
   .btn { width: 100%; }
-  
+
   .movie-hero { flex-direction: column; align-items: center; text-align: center; }
   .movie-poster { width: 160px; }
   .movie-meta { justify-content: center; }
   .movie-shots { grid-template-columns: 1fr; }
+}
+
+/* Сетка должна игнорировать общий мобильный медиазапрос выше */
+@media (max-width: 600px) {
+  .remaster-list.view-grid .remaster-card {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: left;
+  }
+  .remaster-list.view-grid .remaster-meta {
+    justify-content: flex-start;
+  }
+  .remaster-list.view-grid .remaster-actions {
+    flex-direction: column;
+  }
+}
+
+/* Телефоны — адаптивная плитка */
+@media (max-width: 560px) {
+  .remaster-list.view-grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 10px;
+  }
+  .remaster-list.view-grid .remaster-card {
+    padding: 8px;
+    gap: 8px;
+  }
+  .remaster-list.view-grid .remaster-title {
+    font-size: 13px;
+  }
+  .remaster-list.view-grid .remaster-desc {
+    display: none;
+  }
 }
