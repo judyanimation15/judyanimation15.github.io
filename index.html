@@ -116,28 +116,85 @@
       <span class="count-num">0</span>
       <span class="count-label">фильмов</span>
     </div>
-    <div class="view-switch" role="group" aria-label="Вид карточек">
-      <button class="view-btn" data-view="list" aria-label="Список" title="Список">
+
+    <div class="toolbar-right">
+      <button class="filters-toggle" id="filtersToggle" type="button" aria-expanded="false" aria-controls="filtersPanel">
         <svg viewBox="0 0 24 24">
-          <line x1="8" y1="6" x2="21" y2="6"/>
-          <line x1="8" y1="12" x2="21" y2="12"/>
-          <line x1="8" y1="18" x2="21" y2="18"/>
-          <line x1="3" y1="6" x2="3.01" y2="6"/>
-          <line x1="3" y1="12" x2="3.01" y2="12"/>
-          <line x1="3" y1="18" x2="3.01" y2="18"/>
+          <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/>
         </svg>
+        <span>Фильтры</span>
+        <span class="filters-badge" id="filtersBadge" hidden>0</span>
       </button>
-      <button class="view-btn" data-view="grid" aria-label="Сетка" title="Сетка">
-        <svg viewBox="0 0 24 24">
-          <rect x="3" y="3" width="7" height="7" rx="1.5"/>
-          <rect x="14" y="3" width="7" height="7" rx="1.5"/>
-          <rect x="3" y="14" width="7" height="7" rx="1.5"/>
-          <rect x="14" y="14" width="7" height="7" rx="1.5"/>
-        </svg>
-      </button>
+
+      <div class="view-switch" role="group" aria-label="Вид карточек">
+        <button class="view-btn" data-view="list" aria-label="Список" title="Список">
+          <svg viewBox="0 0 24 24">
+            <line x1="8" y1="6" x2="21" y2="6"/>
+            <line x1="8" y1="12" x2="21" y2="12"/>
+            <line x1="8" y1="18" x2="21" y2="18"/>
+            <line x1="3" y1="6" x2="3.01" y2="6"/>
+            <line x1="3" y1="12" x2="3.01" y2="12"/>
+            <line x1="3" y1="18" x2="3.01" y2="18"/>
+          </svg>
+        </button>
+        <button class="view-btn" data-view="grid" aria-label="Сетка" title="Сетка">
+          <svg viewBox="0 0 24 24">
+            <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+            <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+            <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+            <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+          </svg>
+        </button>
+      </div>
     </div>
   </div>
+
+  <!-- ===== ВЫДВИЖНАЯ ПАНЕЛЬ ФИЛЬТРОВ ===== -->
+  <div class="filters-panel" id="filtersPanel" aria-hidden="true">
+    <div class="filters-panel-head">
+      <h3>Фильтры</h3>
+      <button class="filters-close" id="filtersClose" type="button" aria-label="Закрыть фильтры">
+        <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+
+    <div class="filters-body">
+      <div class="filter-group">
+        <label class="filter-label" for="filterSearch">Поиск</label>
+        <input type="text" id="filterSearch" class="filter-input" placeholder="Название фильма..." autocomplete="off">
+      </div>
+
+      <div class="filter-group">
+        <label class="filter-label" for="filterYear">Год</label>
+        <select id="filterYear" class="filter-input filter-select">
+          <option value="">Все годы</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label class="filter-label" for="filterGenre">Жанр</label>
+        <select id="filterGenre" class="filter-input filter-select">
+          <option value="">Все жанры</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label class="filter-label" for="filterCountry">Страна</label>
+        <select id="filterCountry" class="filter-input filter-select">
+          <option value="">Все страны</option>
+        </select>
+      </div>
+
+      <button class="filter-reset" id="filterReset" type="button">Сбросить фильтры</button>
+    </div>
+  </div>
+  <div class="filters-overlay" id="filtersOverlay" hidden></div>
+
   <div class="remaster-list" id="remaster-list"></div>
+  <div class="remaster-empty" id="remaster-empty" hidden>
+    <div class="remaster-empty-icon">🔍</div>
+    <p>Ничего не найдено. Попробуйте изменить параметры фильтра.</p>
+  </div>
 </section>
 
 <!-- ================= НОВОСТИ ================= -->
@@ -265,7 +322,6 @@
     toast._t = setTimeout(() => toast.classList.remove('show'), 2000);
   }
 
-  // Склонение слова «фильм» по числу
   function pluralizeFilms(n) {
     const mod10 = n % 10;
     const mod100 = n % 100;
@@ -274,47 +330,224 @@
     return 'фильмов';
   }
 
+  // ---------- ФИЛЬТРЫ ----------
+  let currentFilters = { search: '', year: '', genre: '', country: '' };
+
+  function getFilteredFilms() {
+    if (typeof remastersData === 'undefined') return [];
+    const q = currentFilters.search.trim().toLowerCase();
+    return remastersData.filter(film => {
+      if (q) {
+        const haystack = `${film.title} ${film.titleRu}`.toLowerCase();
+        if (!haystack.includes(q)) return false;
+      }
+      if (currentFilters.year && film.year !== currentFilters.year) return false;
+      if (currentFilters.genre && !film.genres.includes(currentFilters.genre)) return false;
+      if (currentFilters.country && !film.country.includes(currentFilters.country)) return false;
+      return true;
+    });
+  }
+
+  function countActiveFilters() {
+    let n = 0;
+    if (currentFilters.search && currentFilters.search.trim() !== '') n++;
+    if (currentFilters.year && currentFilters.year !== '') n++;
+    if (currentFilters.genre && currentFilters.genre !== '') n++;
+    if (currentFilters.country && currentFilters.country !== '') n++;
+    return n;
+  }
+
+  function updateFiltersBadge() {
+    const badge = document.getElementById('filtersBadge');
+    const btn = document.getElementById('filtersToggle');
+    if (!badge || !btn) return;
+    const n = countActiveFilters();
+    if (n > 0) {
+      badge.hidden = false;
+      badge.textContent = n;
+      btn.classList.add('has-active');
+    } else {
+      badge.hidden = true;
+      badge.textContent = '0';
+      btn.classList.remove('has-active');
+    }
+  }
+
+  function buildFilterOptions() {
+    if (typeof remastersData === 'undefined') return;
+
+    const years = new Set();
+    const genres = new Set();
+    const countries = new Set();
+
+    remastersData.forEach(film => {
+      years.add(film.year);
+      film.genres.forEach(g => genres.add(g));
+      film.country.forEach(c => countries.add(c));
+    });
+
+    const fillSelect = (id, values, allLabel) => {
+      const sel = document.getElementById(id);
+      if (!sel) return;
+      sel.innerHTML = `<option value="">${allLabel}</option>`;
+      [...values].sort((a, b) => {
+        const na = Number(a), nb = Number(b);
+        if (!isNaN(na) && !isNaN(nb)) return na - nb;
+        return String(a).localeCompare(String(b), 'ru');
+      }).forEach(v => {
+        const opt = document.createElement('option');
+        opt.value = v;
+        opt.textContent = v;
+        sel.appendChild(opt);
+      });
+    };
+
+    fillSelect('filterYear', years, 'Все годы');
+    fillSelect('filterGenre', genres, 'Все жанры');
+    fillSelect('filterCountry', countries, 'Все страны');
+  }
+
+  function syncFiltersFromInputs() {
+    const searchEl = document.getElementById('filterSearch');
+    const yearEl = document.getElementById('filterYear');
+    const genreEl = document.getElementById('filterGenre');
+    const countryEl = document.getElementById('filterCountry');
+    currentFilters.search = searchEl ? searchEl.value : '';
+    currentFilters.year = yearEl ? yearEl.value : '';
+    currentFilters.genre = genreEl ? genreEl.value : '';
+    currentFilters.country = countryEl ? countryEl.value : '';
+  }
+
+  function bindFilters() {
+    const searchEl = document.getElementById('filterSearch');
+    const yearEl = document.getElementById('filterYear');
+    const genreEl = document.getElementById('filterGenre');
+    const countryEl = document.getElementById('filterCountry');
+    const resetEl = document.getElementById('filterReset');
+
+    const apply = () => {
+      syncFiltersFromInputs();
+      updateFiltersBadge();
+      renderRemasters();
+    };
+
+    if (searchEl) searchEl.addEventListener('input', apply);
+    if (yearEl) yearEl.addEventListener('change', apply);
+    if (genreEl) genreEl.addEventListener('change', apply);
+    if (countryEl) countryEl.addEventListener('change', apply);
+
+    if (resetEl) {
+      resetEl.addEventListener('click', () => {
+        if (searchEl) searchEl.value = '';
+        if (yearEl) yearEl.value = '';
+        if (genreEl) genreEl.value = '';
+        if (countryEl) countryEl.value = '';
+        currentFilters = { search: '', year: '', genre: '', country: '' };
+        updateFiltersBadge();
+        renderRemasters();
+      });
+    }
+  }
+
+  // ---------- ВЫДВИЖНАЯ ПАНЕЛЬ ----------
+  function initFiltersPanel() {
+    const btn = document.getElementById('filtersToggle');
+    const panel = document.getElementById('filtersPanel');
+    const closeBtn = document.getElementById('filtersClose');
+    const overlay = document.getElementById('filtersOverlay');
+    if (!btn || !panel) return;
+
+    const open = () => {
+      panel.classList.add('open');
+      panel.setAttribute('aria-hidden', 'false');
+      btn.setAttribute('aria-expanded', 'true');
+      if (overlay) overlay.hidden = false;
+      document.body.style.overflow = 'hidden';
+    };
+    const close = () => {
+      panel.classList.remove('open');
+      panel.setAttribute('aria-hidden', 'true');
+      btn.setAttribute('aria-expanded', 'false');
+      if (overlay) overlay.hidden = true;
+      document.body.style.overflow = '';
+    };
+
+    btn.addEventListener('click', () => {
+      if (panel.classList.contains('open')) close();
+      else open();
+    });
+    if (closeBtn) closeBtn.addEventListener('click', close);
+    if (overlay) overlay.addEventListener('click', close);
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && panel.classList.contains('open')) close();
+    });
+  }
+
   // ---------- АВТО-ГЕНЕРАЦИЯ КАРТОЧЕК ----------
   function renderRemasters() {
     const container = document.getElementById('remaster-list');
     if (!container) return;
     container.innerHTML = '';
 
-    // Обновляем счётчик карточек
+    const films = getFilteredFilms();
+
     const countEl = document.getElementById('remaster-count');
-    const total = (typeof remastersData !== 'undefined') ? remastersData.length : 0;
     if (countEl) {
       const numEl = countEl.querySelector('.count-num');
       const labelEl = countEl.querySelector('.count-label');
-      if (numEl) numEl.textContent = total;
-      if (labelEl) labelEl.textContent = pluralizeFilms(total);
+      if (numEl) numEl.textContent = films.length;
+      if (labelEl) labelEl.textContent = pluralizeFilms(films.length);
     }
+
+    const emptyEl = document.getElementById('remaster-empty');
 
     if (typeof remastersData === 'undefined' || remastersData.length === 0) {
-      container.innerHTML = '<div class="hint">Пока нет добавленных ремастеров.</div>';
+      if (emptyEl) {
+        emptyEl.hidden = false;
+        emptyEl.querySelector('p').textContent = 'Пока нет добавленных ремастеров.';
+        emptyEl.querySelector('.remaster-empty-icon').textContent = '📭';
+      }
       return;
     }
+    if (films.length === 0) {
+      if (emptyEl) {
+        emptyEl.hidden = false;
+        emptyEl.querySelector('p').textContent = 'Ничего не найдено. Попробуйте изменить параметры фильтра.';
+        emptyEl.querySelector('.remaster-empty-icon').textContent = '🔍';
+      }
+      return;
+    }
+    if (emptyEl) emptyEl.hidden = true;
 
-    remastersData.forEach(film => {
+    films.forEach(film => {
       const genreTags = film.genres.map(g => `<span class="remaster-tag">${g}</span>`).join('');
       const country = film.country.map(g => `<span class="remaster-tag">${g}</span>`).join('');
 
-      let trackerButtons = '';
+      const hasRutracker = film.rutracker && film.rutracker.trim() !== '';
+      const hasNnm = film.nnmclub && film.nnmclub.trim() !== '';
+      const hasLinks = hasRutracker || hasNnm;
 
-      if (film.rutracker && film.rutracker.trim() !== '') {
+      let trackerButtons = '';
+      if (hasRutracker) {
         trackerButtons += `<a href="${film.rutracker}" class="btn btn-tracker" target="_blank" rel="noopener" onclick="event.stopPropagation()">Rutracker</a>`;
       }
-
-      if (film.nnmclub && film.nnmclub.trim() !== '') {
+      if (hasNnm) {
         trackerButtons += `<a href="${film.nnmclub}" class="btn btn-tracker" target="_blank" rel="noopener" onclick="event.stopPropagation()">NNM-Club</a>`;
       }
 
       const movieUrl = `movie.html?id=${encodeURIComponent(film.id)}`;
 
+      const soonBlock = !hasLinks
+        ? `<div class="soon-release" onclick="event.stopPropagation()">
+             <span class="soon-dot"></span> Скоро релиз
+           </div>`
+        : '';
+
       const cardHTML = `
         <div class="remaster-card" onclick="window.location.href='${movieUrl}'">
           <div class="remaster-poster">
             <img src="${film.poster}" alt="Постер — ${film.title}" loading="lazy">
+            ${!hasLinks ? '<span class="soon-badge">Скоро</span>' : ''}
           </div>
 
           <div class="remaster-info">
@@ -334,6 +567,7 @@
             <div class="remaster-actions">
               <a href="${movieUrl}" class="btn btn-more" onclick="event.stopPropagation()">Подробнее</a>
               ${trackerButtons}
+              ${soonBlock}
             </div>
           </div>
         </div>
@@ -342,6 +576,10 @@
     });
   }
 
+  buildFilterOptions();
+  bindFilters();
+  initFiltersPanel();
+  updateFiltersBadge();
   renderRemasters();
 
   // ---------- ПЕРЕКЛЮЧАТЕЛЬ ВИДА КАРТОЧЕК ----------
