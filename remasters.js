@@ -597,6 +597,6 @@ const remastersData = [
       "remasters/images/Epic/Epic_4.png"
     ],
     rutracker: "",
-    nnmclub: ""
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1903075"
   }
 ];
