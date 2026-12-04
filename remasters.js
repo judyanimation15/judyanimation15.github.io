@@ -263,4 +263,400 @@ const remastersData = [
     rutracker: "",
     nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1884494",
   },
+  {
+    id: "Matilda",
+    title: "Matilda",
+    titleRu: "Матильда",
+    year: "1996",
+    country: ["США"],
+    genres: ["Фэнтези", "Комедия", "Семейный"],
+    director: ["Дэнни ДеВито"],
+    actors: ["Мара Уилсон", "Дэнни ДеВито", "Ри Перлман", "Эмбет Дэвидц", "Пэм Феррис", "Пол Рубенс", "Трейси Уолтер", "Брайан Левинсон", "Джин Спигл Ховард", "Сара Магдалин"],
+    description: "Матильда — очень необычная девочка. Ну посудите сами — умножать в голове огромные числа, двигать взглядом предметы и делать ещё много чего сверхъестественного — это что, по-вашему, нормально? Но её родители равнодушны к ней — их не только не поражают способности Матильды, им даже не интересно, как живёт их дочь...",
+    poster: "remasters/images/Matilda/Matilda_Poster.webp",
+
+    screenshots: [
+      "remasters/images/Matilda/Matilda_1.png",
+      "remasters/images/Matilda/Matilda_2.png",
+      "remasters/images/Matilda/Matilda_3.png",
+      "remasters/images/Matilda/Matilda_4.png"
+    ],
+
+    rutracker: "",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1891108",
+  },
+  {
+    id: "Asterix-and-Obelix-vs-Cesar",
+    title: "Asterix et Obelix contre Cesar",
+    titleRu: "Астерикс и Обеликс против Цезаря",
+    year: "1999",
+    country: ["Германия", "Франция", "Италия"],
+    genres: ["Фэнтези", "Комедия", "Приключения", "Семейный"],
+    director: ["Клод Зиди"],
+    actors: ["Кристиан Клавье", "Жерар Депардье", "Роберто Бениньи", "Мишель Галабрю", "Клод Пьеплю", "Даниэль Прево", "Пьер Пальмад", "Летиция Каста", "Ариель Домбаль", "Сим"],
+    description: "В 50-м году до нашей эры римский император Юлий Цезарь покорил Галлию. Только жители одной маленькой деревеньки отказались платить налоги римлянам, ведь у них есть волшебный напиток, с помощью которого они с лёгкостью могут дать отпор римским легионам. А однажды неразлучные друзья Астерикс и Обеликс и вовсе бросают вызов самому Цезарю.",
+    poster: "remasters/images/Asterix_And_Obelix_Vs_Cesar/Asterix_And_Obelix_Vs_Cesar_Poster.webp",
+
+    screenshots: [
+      "remasters/images/Asterix_And_Obelix_Vs_Cesar/Asterix_And_Obelix_Vs_Cesar_1.png",
+      "remasters/images/Asterix_And_Obelix_Vs_Cesar/Asterix_And_Obelix_Vs_Cesar_2.png",
+      "remasters/images/Asterix_And_Obelix_Vs_Cesar/Asterix_And_Obelix_Vs_Cesar_3.png",
+      "remasters/images/Asterix_And_Obelix_Vs_Cesar/Asterix_And_Obelix_Vs_Cesar_4.png"
+    ],
+
+    rutracker: "",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1751661",
+  },
+  {
+    id: "Toy-Story-Toons-Partysaurus-Rex",
+    title: "Toy Story Toons: Partysaurus Rex",
+    titleRu: "Веселозавр Рекс",
+    year: "2012",
+    country: ["США"],
+    genres: ["Мультфильм", "Короткометражка", "Фэнтези", "Комедия", "Приключения", "Семейный"],
+    director: ["Марк А. Уолш", "Dylan Brown"],
+    actors: ["Том Хэнкс", "Тим Аллен", "Уоллес Шоун", "Кори Бертон", "Тони Кокс", "Дональд Фуллилав", "Эмили Хан", "Дон Риклз", "Лори Алан", "Эстель Харрис"],
+    description: "Бедный Рекс. Другие игрушки думают, что он унылый и портит все вечеринки. Но когда Бонни решает поиграть с ним во время вечернего купания, из зануды он в одно мгновение превращается в… Веселозавра Рекса! Когда заразительное веселье, царящее в ванной, захватывает Базза, Вуди и других персонажей из «Истории игрушек», они вынуждены признать, что Рекс – настоящий король этой пенной вечеринки!",
+    poster: "remasters/images/Toy_Story_Toons_Partysaurus_Rex/Toy_Story_Toons_Partysaurus_Rex_Poster.webp",
+
+    screenshots: [
+      "remasters/images/Toy_Story_Toons_Partysaurus_Rex/Toy_Story_Toons_Partysaurus_Rex_1.png",
+      "remasters/images/Toy_Story_Toons_Partysaurus_Rex/Toy_Story_Toons_Partysaurus_Rex_2.png",
+      "remasters/images/Toy_Story_Toons_Partysaurus_Rex/Toy_Story_Toons_Partysaurus_Rex_3.png",
+      "remasters/images/Toy_Story_Toons_Partysaurus_Rex/Toy_Story_Toons_Partysaurus_Rex_4.png"
+    ],
+
+    rutracker: "",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1891111",
+  },
+    {
+    id: "Toy-Story-Toons-Hawaiian-Vacation",
+    title: "Toy Story Toons: Hawaiian Vacation",
+    titleRu: "История игрушек: Гавайские каникулы",
+    year: "2011",
+    country: ["США"],
+    genres: ["Мультфильм", "Короткометражка", "Фэнтези", "Комедия", "Семейный"],
+    director: ["Гари Ридстром"],
+    actors: ["Том Хэнкс", "Тим Аллен", "Джоан Кьюсак", "Кристен Шаал", "Уоллес Шоун", "Эксел Геддес", "Джефф Гарлин", "Эстель Харрис", "Дон Риклз", "Тимоти Далтон"],
+    description: "Кен и Барби планируют романтический побег в тропический рай, но удастся ли им осуществить задуманное?..",
+    poster: "remasters/images/Toy_Story_Toons_Hawaiian_Vacation/Toy_Story_Toons_Hawaiian_Vacation_Poster.webp",
+
+    screenshots: [
+      "remasters/images/Toy_Story_Toons_Hawaiian_Vacation/Toy_Story_Toons_Hawaiian_Vacation_1.png",
+      "remasters/images/Toy_Story_Toons_Hawaiian_Vacation/Toy_Story_Toons_Hawaiian_Vacation_2.png",
+      "remasters/images/Toy_Story_Toons_Hawaiian_Vacation/Toy_Story_Toons_Hawaiian_Vacation_3.png",
+      "remasters/images/Toy_Story_Toons_Hawaiian_Vacation/Toy_Story_Toons_Hawaiian_Vacation_4.png"
+    ],
+
+    rutracker: "",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1891119",
+  },
+  {
+    id: "Toy-Story-Toons-Small-Fry",
+    title: "Toy Story Toons: Small Fry",
+    titleRu: "История игрушек: Самозванец",
+    year: "2011",
+    country: ["США"],
+    genres: ["Мультфильм", "Короткометражка", "Фэнтези", "Комедия", "Семейный"],
+    director: ["Энгус МакЛэйн"],
+    actors: ["Том Хэнкс", "Тим Аллен", "Джон Ратценбергер", "Уоллес Шоун", "Джоан Кьюсак", "Эстель Харрис", "Дон Риклз", "Джейн Линч", "Тедди Ньютон", "Эмили Хан"],
+    description: "История о том, как игрушечного космонавта Базза берет в заложники его миниатюрная копия. Согласно сюжету, уменьшенная версия Базза прилагалась в качестве бонуса к детским обедам в некой закусочной.",
+    poster: "remasters/images/Toy_Story_Toons_Small_Fry/Toy_Story_Toons_Small_Fry_Poster.webp",
+
+    screenshots: [
+      "remasters/images/Toy_Story_Toons_Small_Fry/Toy_Story_Toons_Small_Fry_1.png",
+      "remasters/images/Toy_Story_Toons_Small_Fry/Toy_Story_Toons_Small_Fry_2.png",
+      "remasters/images/Toy_Story_Toons_Small_Fry/Toy_Story_Toons_Small_Fry_3.png",
+      "remasters/images/Toy_Story_Toons_Small_Fry/Toy_Story_Toons_Small_Fry_4.png"
+    ],
+
+    rutracker: "",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1891122",
+  },
+    {
+    id: "Toy-Story-That-Time-Forgot",
+    title: "Toy Story That Time Forgot",
+    titleRu: "История игрушек, забытая временем",
+    year: "2014",
+    country: ["США"],
+    genres: ["Короткометражка", "Мультфильм", "Фэнтези", "Комедия", "Приключения", "Семейный"],
+    director: ["Стив Пёрселл"],
+    actors: ["Том Хэнкс", "Тим Аллен", "Кристен Шаал", "Кевин МакКидд", "Эмили Хан", "Уоллес Шоун", "Стив Пёрселл", "Джонатан Кидд", "Р.К. Коуп", "Дон Риклз"],
+    description: "На Рождество Бони отправилась к своему другу в гости. Она прихватила с собой свои игрушки, но Мэйсону было не до них, ведь ему подарили новую видеоигру. Пока дети увлеклись игрой, Вуди с друзьями решили проведать старых знакомых. На их удивление мальчик полностью сменил свою коллекцию игрушек на воинозавров, которые совсем недружелюбно встретили наших героев.",
+    poster: "remasters/images/Toy_Story_That_Time_Forgot/Toy_Story_That_Time_Forgot_Poster.webp",
+
+    screenshots: [
+      "remasters/images/Toy_Story_That_Time_Forgot/Toy_Story_That_Time_Forgot_1.png",
+      "remasters/images/Toy_Story_That_Time_Forgot/Toy_Story_That_Time_Forgot_2.png",
+      "remasters/images/Toy_Story_That_Time_Forgot/Toy_Story_That_Time_Forgot_3.png",
+      "remasters/images/Toy_Story_That_Time_Forgot/Toy_Story_That_Time_Forgot_4.png"
+    ],
+
+    rutracker: "",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1891124",
+  },
+  {
+    id: "Toy-Story-of-Terror",
+    title: "Toy Story of Terror!",
+    titleRu: "История игрушек и ужасов!",
+    year: "2013",
+    country: ["США"],
+    genres: ["Мультфильм", "Короткометражка", "Фэнтези", "Комедия", "Семейный"],
+    director: ["Энгус МакЛэйн"],
+    actors: ["Том Хэнкс", "Тим Аллен", "Джоан Кьюсак", "Карл Уэзерс", "Стивен Тоболовски", "Тимоти Далтон", "Уоллес Шоун", "Дон Риклз", "Кристен Шаал", "Кейт Маккиннон"],
+    description: "Вуди, Джесси, Баз, Рекс и другие знакомые и незнакомые персонажи проведут ночь в мотеле. Им придется столкнуться с настоящим чудовищем и другими опасностями в ожидании рассвета..",
+    poster: "remasters/images/Toy_Story_Of_Terror/Toy_Story_Of_Terror_Poster.webp",
+
+    screenshots: [
+      "remasters/images/Toy_Story_Of_Terror/Toy_Story_Of_Terror_1.png",
+      "remasters/images/Toy_Story_Of_Terror/Toy_Story_Of_Terror_2.png",
+      "remasters/images/Toy_Story_Of_Terror/Toy_Story_Of_Terror_3.png",
+      "remasters/images/Toy_Story_Of_Terror/Toy_Story_Of_Terror_4.png"
+    ],
+
+    rutracker: "",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1891127",
+  },
+  {
+    id: "Asterix-and-Obelix-Mission-Cleopatra",
+    title: "Astérix & Obélix: Mission Cléopâtre",
+    titleRu: "Астерикс и Обеликс: Миссия Клеопатра",
+    year: "2002",
+    country: ["Германия", "Франция", "Италия"],
+    genres: ["Фэнтези", "Комедия", "Приключения"],
+    director: ["Ален Шаба"],
+    actors: ["Жерар Депардье", "Кристиан Клавье", "Джамель Деббуз", "Моника Беллуччи", "Ален Шаба", "Клод Риш", "Эдуард Баэр", "Дьедонне Мбала Мбала", "Мусс Диуф"],
+    description: "Царица Египта Клеопатра заключает пари с римским императором Юлием Цезарем о том, что её подданные смогут всего за три месяца построить для него грандиозный дворец. Великой чести руководить строительством удостоен архитектор Нумеробис, которого в случае неудачи бросят на растерзание крокодилам. Понимая, что в такие краткие сроки ему не уложиться, Нумеробис вызывает на помощь своего старого друга друида Панорамикса с зельем, дарующим сверхъестественную силу. А весёлые и находчивые друзья Астерикс и Обеликс сопровождают старца в Египет, чтобы помешать проискам Цезаря, не желающего проигрывать Клеопатре.",
+    poster: "remasters/images/Asterix_And_Obelix_Mission_Cleopatra/Asterix_And_Obelix_Mission_Cleopatra_Poster.webp",
+
+    screenshots: [
+      "remasters/images/Asterix_And_Obelix_Mission_Cleopatra/Asterix_And_Obelix_Mission_Cleopatra_1.png",
+      "remasters/images/Asterix_And_Obelix_Mission_Cleopatra/Asterix_And_Obelix_Mission_Cleopatra_2.png",
+      "remasters/images/Asterix_And_Obelix_Mission_Cleopatra/Asterix_And_Obelix_Mission_Cleopatra_3.png",
+      "remasters/images/Asterix_And_Obelix_Mission_Cleopatra/Asterix_And_Obelix_Mission_Cleopatra_4.png"
+    ],
+
+    rutracker: "",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1891663",
+  },
+  {
+    id: "Smeshariki-Nachalo",
+    title: "Смешарики. Начало",
+    titleRu: "Смешарики. Начало",
+    year: "2011",
+    country: ["Россия"],
+    genres: ["Мультфильм", "Комедия", "Приключения", "Семейный", "Детский"],
+    director: ["Денис Чернов"],
+    actors: ["Михаил Черняк", "Сергей Мардарь", "Антон Виноградов", "Владимир Постников", "Светлана Письмиченко", "Вадим Бочанов", "Михаил Хрусталёв", "Станислав Концевич", "Владимир Маслаков", "Ксения Бржезовская"],
+    description: "Такую экстремальную историю про Смешариков вы не могли себе представить: покинув свою уютную страну, Смешарики оказываются в современном мегаполисе в роли супергероев! Зачем? Они приняли очень важное для себя решение — спасти мир от нависшей угрозы. Этот «ответственный» шаг приводит к самому захватывающему приключению в их жизни!",
+    poster: "remasters/images/Smeshariki_Nachalo/Smeshariki_Nachalo_Poster.webp",
+
+    screenshots: [
+      "remasters/images/Smeshariki_Nachalo/Smeshariki_Nachalo_1.png",
+      "remasters/images/Smeshariki_Nachalo/Smeshariki_Nachalo_2.png",
+      "remasters/images/Smeshariki_Nachalo/Smeshariki_Nachalo_3.png",
+      "remasters/images/Smeshariki_Nachalo/Smeshariki_Nachalo_4.png"
+    ],
+
+    rutracker: "",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1892199",
+  },
+  {
+    id: "The-Great-Mouse-Detective",
+    title: "The Great Mouse Detective",
+    titleRu: "Великий мышиный сыщик",
+    year: "1986",
+    country: ["США"],
+    genres: ["Мультфильм", "Мюзикл", "Детектив", "Приключения", "Семейный"],
+    director: ["Рон Клементс", "Барни Мэттинсон", "Дэвид Миченер"],
+    actors: ["Винсент Прайс", "Бэрри Ингэм", "Вэл Бэттин", "Сюзанна Полащек", "Кэнди Кандидо", "Диана Чесни", "Ив Бреннер", "Алан Янг", "Бэзил Рэтбоун", "Лори Майн"],
+    description: "Оливия обращается за помощью к Базилю с Бэйкер-стрит. Она просит найти исчезнувшего отца. Базиль, его друг и соратник доктор Доусон, а также пес Тоби берутся за расследование. Следы ведут к профессору Ратигану, крупному преступнику, которому Базилю и придется противостоять.",
+    poster: "remasters/images/The_Great_Mouse_Detective/The_Great_Mouse_Detective_Poster.webp",
+
+    screenshots: [
+      "remasters/images/The_Great_Mouse_Detective/The_Great_Mouse_Detective_1.png",
+      "remasters/images/The_Great_Mouse_Detective/The_Great_Mouse_Detective_2.png",
+      "remasters/images/The_Great_Mouse_Detective/The_Great_Mouse_Detective_3.png",
+      "remasters/images/The_Great_Mouse_Detective/The_Great_Mouse_Detective_4.png"
+    ],
+
+    rutracker: "",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1892792",
+  },
+  {
+    id: "A-Bugs-Life",
+    title: "A Bug's Life",
+    titleRu: "Приключение Флика",
+    year: "1998",
+    country: ["США"],
+    genres: ["Мультфильм", "Комедия", "Приключения", "Семейный"],
+    director: ["Джон Лассетер", "Эндрю Стэнтон"],
+    actors: ["Дэйв Фоли", "Кевин Спейси", "Джулия Луи-Дрейфус", "Хайден Панеттьери", "Филлис Диллер", "Ричард Кайнд", "Дэвид Хайд Пирс", "Джо Рэнфт", "Денис Лири", "Джонатан Харрис"],
+    description: "Вместе с забавным муравьём Фликом вы совершите путешествие в поисках храброго отряда воинов! Флик ищет добровольцев, готовых помочь ему победить агрессивных кузнечиков, угрожающих покою его большой семьи. Когда вместо воинов Флик находит лишь неуклюжую труппу цирковых жуков, единственной его надеждой на победу остаётся крепкая дружба и потрясающая сила воображения.",
+    poster: "remasters/images/A_Bugs_Life/A_Bugs_Life_Poster.webp",
+
+    screenshots: [
+      "remasters/images/A_Bugs_Life/A_Bugs_Life_1.png",
+      "remasters/images/A_Bugs_Life/A_Bugs_Life_2.png",
+      "remasters/images/A_Bugs_Life/A_Bugs_Life_3.png",
+      "remasters/images/A_Bugs_Life/A_Bugs_Life_4.png"
+    ],
+
+    rutracker: "",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1893395",
+  },
+  {
+    id: "Monsters-Inc",
+    title: "Monsters, Inc.",
+    titleRu: "Корпорация монстров",
+    year: "2001",
+    country: ["США"],
+    genres: ["Мультфильм", "Фэнтези", "Комедия", "Приключения", "Семейный"],
+    director: ["Пит Доктер", "Дэвид Силверман", "Ли Анкрич"],
+    actors: ["Джон Гудман", "Билли Кристал", "Мэри Гиббс", "Стив Бушеми", "Джеймс Коберн", "Дженнифер Тилли", "Боб Питерсон", "Джон Ратценбергер", "Фрэнк Оз", "Дэниел Герсон"],
+    description: "Склизкий гад в сливном бачке, мохнатый зверь, похожий на чудовище из «Аленького цветочка», гигантские мокрицы под кроватью — все они существуют на самом деле. Все, что им нужно — пугать детей, потому что из детских криков они получают электричество. Полнометражный мультфильм рассказывает о кризисах в мире монстров, их жизни. Но однажды вся мирная жизнь монстров оказывается под угрозой: в их мир попадает ребенок. А с детьми столько хлопот, что они могут довести даже монстров.",
+    poster: "remasters/images/Monsters_Inc/Monsters_Inc_Poster.webp",
+
+    screenshots: [
+      "remasters/images/Monsters_Inc/Monsters_Inc_1.png",
+      "remasters/images/Monsters_Inc/Monsters_Inc_2.png",
+      "remasters/images/Monsters_Inc/Monsters_Inc_3.png",
+      "remasters/images/Monsters_Inc/Monsters_Inc_4.png"
+    ],
+
+    rutracker: "",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1893989",
+  },
+  {
+    id: "Diary-of-a-Wimpy-Kid",
+    title: "Diary of a Wimpy Kid",
+    titleRu: "Дневник слабака",
+    year: "2010",
+    country: ["США", "Великобритания"],
+    genres: ["Драма", "Комедия", "Семейный"],
+    director: ["Тор Фройденталь"],
+    actors: ["Закари Гордан", "Роберт Капрон", "Рэйчел Харрис", "Стив Зан", "Коннор Филдинг", "Оуэн Филдинг", "Девон Бостик", "Хлоя Грейс Морец", "Каран Брэр", "Грэйсон Расселл"],
+    description: "Экранизация популярной серии книг Джеффа Кинни, повествующей о приключениях вполне себе среднего ученика такой же средней школы, Грега Хеффли и его лучшего друга Роули Джефферсона.",
+    poster: "remasters/images/Diary_Of_A_Wimpy_Kid/Diary_Of_A_Wimpy_Kid_Poster.webp",
+
+    screenshots: [
+      "remasters/images/Diary_Of_A_Wimpy_Kid/Diary_Of_A_Wimpy_Kid_1.png",
+      "remasters/images/Diary_Of_A_Wimpy_Kid/Diary_Of_A_Wimpy_Kid_2.png",
+      "remasters/images/Diary_Of_A_Wimpy_Kid/Diary_Of_A_Wimpy_Kid_3.png",
+      "remasters/images/Diary_Of_A_Wimpy_Kid/Diary_Of_A_Wimpy_Kid_4.png"
+    ],
+
+    rutracker: "",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1897163",
+  },
+  {
+    id: "Good-Burger",
+    title: "Good Burger",
+    titleRu: "Отличный гамбургер",
+    year: "1997",
+    country: ["США"],
+    genres: ["Комедия", "Семейный"],
+    director: ["Брайан Роббинс"],
+    actors: ["Кел Митчелл", "Кенан Томпсон", "Синбад", "Эйб Вигода", "Шэр Джексон", "Дэн Шнайдер", "Ян Швайтерман", "Рон Лестер", "Джош Сервер", "Джинни Шрайбер"],
+    description: "Старшеклассник Декстер Рид вынужден устроиться на летнюю работу в кафе быстрого питания «Отличный гамбургер» после того, как он случайно разбил автомобиль школьного учителя, мистера Уита. Усердно работая, мальчик рассчитывает выплатить долг за ремонт автомобиля, но из-за открытия нового заведения гигантской сети быстрого питания «Мондо гамбургер» ситуация значительно ухудшается. Когда становится очевидным, что кафе, в котором работает подросток, закроется, Декстер и его новый друг Эд решают разработать особенно вкусный соус, чтобы привлечь внимание посетителей «Мондо гамбургер».",
+    poster: "remasters/images/Good_Burger/Good_Burger_Poster.webp",
+
+    screenshots: [
+      "remasters/images/Good_Burger/Good_Burger_1.png",
+      "remasters/images/Good_Burger/Good_Burger_2.png",
+      "remasters/images/Good_Burger/Good_Burger_3.png",
+      "remasters/images/Good_Burger/Good_Burger_4.png"
+    ],
+
+    rutracker: "",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1897164",
+  },
+  {
+    id: "A-Christmas-Carol",
+    title: "A Christmas Carol",
+    titleRu: "Рождественская история",
+    year: "2009",
+    country: ["США"],
+    genres: ["Мультфильм", "Фэнтези", "Драма", "Комедия", "Приключения", "Семейный"],
+    director: ["Роберт Земекис"],
+    actors: ["Джим Керри", "Гари Олдман", "Колин Фёрт", "Кэри Элвес", "Робин Райт", "Боб Хоскинс", "Стив Валентайн", "Дэрил Сабара", "Сэйдж Райан", "Эмбер Гейни Миде"],
+    description: "Это викторианская поучительная история о старом и ожесточившемся скупердяе Эбенезере Скрудже, который в течение одной ночи переживает испытание глубокого очищения. Мистер Скрудж — финансист/денежный меняла, который посвятил всю свою жизнь накоплению богатства. Он презирает всё, кроме денег, включая дружбу, любовь и рождественские праздники.",
+    poster: "remasters/images/A_Christmas_Carol/A_Christmas_Carol_Poster.webp",
+
+    screenshots: [
+      "remasters/images/A_Christmas_Carol/A_Christmas_Carol_1.png",
+      "remasters/images/A_Christmas_Carol/A_Christmas_Carol_2.png",
+      "remasters/images/A_Christmas_Carol/A_Christmas_Carol_3.png",
+      "remasters/images/A_Christmas_Carol/A_Christmas_Carol_4.png"
+    ],
+
+    rutracker: "",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1897723",
+  },
+  {
+    id: "Elf",
+    title: "Elf",
+    titleRu: "Эльф",
+    year: "2003",
+    country: ["США"],
+    genres: ["Фэнтези", "Мелодрама", "Комедия", "Приключения", "Семейный"],
+    director: ["Джон Фавро"],
+    actors: ["Уилл Феррелл", "Джеймс Каан", "Боб Ньюхарт", "Зои Дешанель", "Дэниэл Тэй", "Мэри Стинберген", "Эдвард Эснер", "Майкл Лернер", "Питер Динклэйдж", "Фэйзон Лав"],
+    description: "Много лет назад игривый малыш спрятался в мешке Санта-Клауса и отправился на далёкий Северный полюс. Очутившись среди эльфов, бедный мальчуган был усыновлён одним из них, получил имя Бадди, и теперь, спустя годы, он пытается утвердиться в сложном мире волшебных пигмеев. Одна проблема — слишком уж он высок и заметен, чтобы стать настоящим эльфом.",
+    poster: "remasters/images/Elf/Elf_Poster.webp",
+
+    screenshots: [
+      "remasters/images/Elf/Elf_1.png",
+      "remasters/images/Elf/Elf_2.png",
+      "remasters/images/Elf/Elf_3.png",
+      "remasters/images/Elf/Elf_4.png"
+    ],
+
+    rutracker: "",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1899015",
+  },
+  {
+    id: "How-the-Grinch-Stole-Christmas",
+    title: "How the Grinch Stole Christmas",
+    titleRu: "Гринч — похититель Рождества",
+    year: "2000",
+    country: ["Германия", "США"],
+    genres: ["Фэнтези", "Комедия", "Семейный"],
+    director: ["Рон Ховард"],
+    actors: ["Джим Керри", "Тейлор Момсен", "Келли", "Джеффри Тэмбор", "Кристин Барански", "Билл Ирвин", "Молли Шеннон", "Клинт Ховард", "Джош Райан Эванс", "Минди Стерлинг"],
+    description: "Жил-был в городе Ктограде человечек, и звали его Гринч. Был он весь зеленый и волосатый, никто его не любил. Обиделся Гринч на ктовичей и ушел жить на одинокую, обдуваемую всеми ветрами гору. Сидел там в своей пещере и злился на весь свет. Больше всего Гринч ненавидел Рождество. В то время, как все население Ктограда веселилось от души, барометр и без того всегда плохого настроения Гринча показывал нечто ужасное. Каждое Рождество становилось для зеленого отшельника страшной пыткой. И вот однажды злобный житель горы решил покончить с этим праздником раз и навсегда. Пока беззаботные ктовичи сладко спали в предпраздничную ночь, вероломный Гринч решил украсть у горожан их Рождество.",
+    poster: "remasters/images/How_The_Grinch_Stole_Christmas/How_The_Grinch_Stole_Christmas_Poster.webp",
+
+    screenshots: [
+      "remasters/images/How_The_Grinch_Stole_Christmas/How_The_Grinch_Stole_Christmas_1.png",
+      "remasters/images/How_The_Grinch_Stole_Christmas/How_The_Grinch_Stole_Christmas_2.png",
+      "remasters/images/How_The_Grinch_Stole_Christmas/How_The_Grinch_Stole_Christmas_3.png",
+      "remasters/images/How_The_Grinch_Stole_Christmas/How_The_Grinch_Stole_Christmas_4.png"
+    ],
+
+    rutracker: "",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1901709",
+  },
+   {
+    id: "Epic",
+    title: "Epic",
+    titleRu: "Эпик",
+    year: "2013",
+    country: ["США", "Великобритания"],
+    genres: ["Мультфильм", "Фэнтези", "Приключения", "Комедия", "Семейный"],
+    director: ["Крис Уэдж"],
+    actors: ["Аманда Сайфред", "Джош Хатчерсон", "Колин Фаррелл", "Джейсон Судейкис", "Азиз Ансари", "Крис О’Дауд", "Кристоф Вальц", "Стивен Тайлер", "Бейонсе", "Эллисон Биллс"],
+    description: "После долгой разлуки юная Мэри Кэтрин возвращается в дом, где отшельником живет ее отец, безумный профессор Бомба. Однако тот совсем не обращает внимания на дочь и одержим лишь одной идеей - изучить скрытый от посторонних глаз таинственный лесной мир. Девушка отказывается верить, что под ногами человечества идет вечная борьба между армиями, воюющими на сторонах добра и зла. Чудесным образом Мэри Кэтрин уменьшается в размерах и знакомится с маленькими воинами. Теперь от нее зависит спасение не только волшебного лесного, но и реального человеческого мира…",
+    poster: "remasters/images/Epic/Epic_Poster.webp",
+
+    screenshots: [
+      "remasters/images/Epic/Epic_1.png",
+      "remasters/images/Epic/Epic_2.png",
+      "remasters/images/Epic/Epic_3.png",
+      "remasters/images/Epic/Epic_4.png"
+    ],
+
+    rutracker: "",
+    nnmclub: "",
+  },
 ];
