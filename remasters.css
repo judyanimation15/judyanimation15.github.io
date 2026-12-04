@@ -306,6 +306,10 @@
   display: block;
 }
 
+.movie-trackers {
+  padding: 20px 0 20px;
+}
+
 .movie-title {
   font-size: 26px;
   font-weight: 700;
