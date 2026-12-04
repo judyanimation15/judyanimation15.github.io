@@ -10,16 +10,14 @@ const remastersData = [
     actors: ["Шайа ЛаБаф", "Джефф Бриджес", "Зои Дешанель", "Джон Хидер", "Джеймс Вудс", "Дидрих Бадер", "Марио Кантоне", "Келли Слэйтер", "Роб Мачадо", "Сал Масикела"],
     description: "Команда пингвинов-документалистов приглашает зрителей взглянуть за кулисы самого спортивного, драматичного и опасного соревнования серфингистов на планете — Ежегодного Пингвиньего чемпионата мира по серфингу.",
     poster: "remasters/images/Surfs_up/Surfs_up_Poster.webp",
-
     screenshots: [
       "remasters/images/Surfs_up/Surf's Up 1.png",
       "remasters/images/Surfs_up/Surf's Up 2.png",
       "remasters/images/Surfs_up/Surf's Up 3.png",
       "remasters/images/Surfs_up/Surf's Up 4.png"
     ],
-
     rutracker: "https://rutracker.org/forum/viewtopic.php?t=6550075",
-    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1726935",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1726935"
   },
   {
     id: "Pee-wee",
@@ -32,16 +30,14 @@ const remastersData = [
     actors: ["Джадд Омен", "Элизабет Дэйли", "Грегори Браун", "Старлетта Дюпуа", "Дэймон Мартин", "Питер Луни", "Дэвид Глассер", "Билл Кэйбл", "Марк Эверетт", "Пол Рубенс"],
     description: "Пи-Ви, симпатичнейший бездельник, отправляется в дорогу, где ему предстоит встретить самых неожиданных людей: жуликов, хулиганов, ковбоев, экстравагантных официанток и многих других...",
     poster: "remasters/images/Pee_wees_Big_Adventure/Pee_wees_Big_Adventure_Poster.jpg",
-
     screenshots: [
       "remasters/images/Pee_wees_Big_Adventure/Pee_wees_Big_Adventure 1.jpg",
       "remasters/images/Pee_wees_Big_Adventure/Pee_wees_Big_Adventure 2.jpg",
       "remasters/images/Pee_wees_Big_Adventure/Pee_wees_Big_Adventure 3.jpg",
       "remasters/images/Pee_wees_Big_Adventure/Pee_wees_Big_Adventure 4.jpg"
     ],
-
     rutracker: "",
-    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1784480",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1784480"
   },
   {
     id: "Edward-Scissorhands",
@@ -54,16 +50,14 @@ const remastersData = [
     actors: ["Джонни Депп", "Вайнона Райдер", "Дайэнн Уист", "Алан Аркин", "Энтони Майкл Холл", "Роберт Оливери", "Кончата Феррелл", "Кэролайн Аарон", "Дик Энтони Уильямс"],
     description: "Старый и одинокий учёный создал человеческое существо. Но не успел доделать его до конца и умер. У сотворённого им молодого человека не хватает рук — вместо них у него нечто вроде ножниц, и он вынужден жить в заброшенном доме в полном одиночестве. Однажды его обнаруживает женщина-коммивояжер и берет к себе жить. В новом доме Эдвард пытается социализироваться.",
     poster: "remasters/images/Edward_Scissorhands/Edward_Scissorhands_Poster.webp",
-
     screenshots: [
       "remasters/images/Edward_Scissorhands/Edward_Scissorhands_1.png",
       "remasters/images/Edward_Scissorhands/Edward_Scissorhands_2.png",
       "remasters/images/Edward_Scissorhands/Edward_Scissorhands_3.png",
-      "remasters/images/Edward_Scissorhands/Edward_Scissorhands_4.png",
+      "remasters/images/Edward_Scissorhands/Edward_Scissorhands_4.png"
     ],
-
     rutracker: "",
-    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1865022",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1865022"
   },
   {
     id: "Coraline",
@@ -76,16 +70,14 @@ const remastersData = [
     actors: ["Дакота Фаннинг", "Кит Дэвид", "Тери Хэтчер", "Дженнифер Сондерс", "Дон Френч", "Джон Ходжмэн", "Роберт Бэйли мл.", "Иэн Макшейн", "Аанха Нил", "Джордж Селик"],
     description: "Коралина, маленькая девочка, попадает в другой мир, скрытый за секретной дверцей. Этот мир — ее альтернативная жизнь, которая не перестает ее радовать, все здесь хорошо, но только до поры до времени. Однажды она понимает, что ее настоящим родителям за ее проделки угрожает смертельная опасность. Коралине придется найти выход из мира, наполненного призраками, в реальную жизнь…",
     poster: "remasters/images/Coraline/Coraline.webp",
-
     screenshots: [
       "remasters/images/Coraline/Coraline_1.png",
       "remasters/images/Coraline/Coraline_2.png",
       "remasters/images/Coraline/Coraline_3.png",
-      "remasters/images/Coraline/Coraline_4.png",
+      "remasters/images/Coraline/Coraline_4.png"
     ],
-
     rutracker: "",
-    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1873455",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1873455"
   },
   {
     id: "Bee-Movie",
@@ -98,16 +90,14 @@ const remastersData = [
     actors: ["Джерри Сайнфелд", "Рене Зеллвегер", "Мэттью Бродерик", "Патрик Варбертон", "Джон Гудман", "Крис Рок", "Кэти Бейтс", "Барри Левинсон", "Ларри Кинг", "Рэй Лиотта"],
     description: "Барри Би Нельсон — пчелка, только что закончившая колледж и весьма разочарованная дальнейшей карьерой. Ведь единственный выбор, открывающийся перед ней — сбор меда. Отправившись куда глаза глядят, Барри попадает в передрягу, из которой его вызволяет Ванесса, нью-йоркская цветочница. Барри немедленно влюбляется в спасительницу, и перебирается жить поближе к ней. Именно в Нью-Йорке он узнает, что мед, который с таким трудом добывают пчелы, люди съедают. И Барри решает предъявить человечеству иск.",
     poster: "remasters/images/Bee_Movie/Bee_Movie_Poster.webp",
-
     screenshots: [
       "remasters/images/Bee_Movie/Bee_Movie_1.png",
       "remasters/images/Bee_Movie/Bee_Movie_2.png",
       "remasters/images/Bee_Movie/Bee_Movie_3.png",
       "remasters/images/Bee_Movie/Bee_Movie_4.png"
     ],
-
     rutracker: "",
-    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1875097",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1875097"
   },
   {
     id: "Happy-Feet",
@@ -120,16 +110,14 @@ const remastersData = [
     actors: ["Элайджа Вуд", "Робин Уильямс", "Бриттани Мерфи", "Хью Джекман", "Николь Кидман", "Хьюго Уивинг", "Мириам Маргулис", "Карлос Аласраки", "Ломбардо Бойяр", "Джеффри Гарсиа"],
     description: "В музыкальном мире императорских пингвинов, которые находят себе пару благодаря пению, рождается пингвинёнок по имени Мамбл, который не может издать ни одной ноты… зато может отплясывать ту ещё чечетку. Его родители, Норма Джин и Мемфис, в отчаянии, но надеются, что их лишённый музыкального слуха малыш перерастёт своё нелепое танцевальное увлечение. Однако пытаясь пропеть хоть какую-то мелодию, он не может перестать отбивать чечётку даже ради того, чтобы завоевать любовь своей возлюбленной Глории.",
     poster: "remasters/images/Happy_Feet/Happy_Feet_Poster.webp",
-
     screenshots: [
       "remasters/images/Happy_Feet/Happy_Feet_1.png",
       "remasters/images/Happy_Feet/Happy_Feet_2.png",
       "remasters/images/Happy_Feet/Happy_Feet_3.png",
       "remasters/images/Happy_Feet/Happy_Feet_4.png"
     ],
-
     rutracker: "",
-    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1877199",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1877199"
   },
   {
     id: "Happy-Feet-Two",
@@ -142,16 +130,14 @@ const remastersData = [
     actors: ["Элайджа Вуд", "Робин Уильямс", "Хэнк Азария", "Пинк", "Брэд Питт", "Мэтт Дэймон", "София Карлос", "Аласраки"],
     description: "Неутомимый пингвин Мамбл, некогда покоривший своим блестящим танцорским талантом целое племя императорских пингвинов, стал отцом. Его малыш — Эрик, в точности такой же свободолюбивый и независимый, как и папа, но в своих амбициях и авантюрах, несмотря на свой юный возраст, уже способен дать хорошую фору отцу и всем окружающим. Кумиром малыша становится Могучий Свен — пингвин, умеющий летать. Во всём следуя и подражая ему, Эрик ни в какую не собирается учиться танцевать, вопреки планам и убеждениям Мамбла. Однако настоящие трудности и проблемы состоят в другом, и, чтобы таковые преодолеть не без успеха, Мамблу и Эрику предстоит забыть о предрассудках и разногласиях, встав на защиту общих интересов и идеалов...",
     poster: "remasters/images/Happy_Feet_Two/Happy_Feet_Two_Poster.webp",
-
     screenshots: [
       "remasters/images/Happy_Feet_Two/Happy_Feet_Two_1.png",
       "remasters/images/Happy_Feet_Two/Happy_Feet_Two_2.png",
       "remasters/images/Happy_Feet_Two/Happy_Feet_Two_3.png",
       "remasters/images/Happy_Feet_Two/Happy_Feet_Two_4.png"
     ],
-
     rutracker: "",
-    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1879390",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1879390"
   },
   {
     id: "Cat-in-the-Hat",
@@ -164,16 +150,14 @@ const remastersData = [
     actors: ["Майк Майерс", "Алек Болдуин", "Келли Престон", "Дакота Фаннинг", "Спенсер Бреслин", "Эми Хилл", "Шон Хейс", "Даниэль С. Райан", "Тейлор Райс", "Бриттани Оукс"],
     description: "Конрад и Салли Валден дома со своей рыбкой одни. На улице дождь и делать решительно нечего. Пока не появляется Кот в Шляпе. Он знакомит детей с их воображением. Поначалу это игры и развлечения, но затем всё выходит из-под контроля, и ему надо исчезнуть до прихода родителей…",
     poster: "remasters/images/The_Cat_In_The_Hat/The_Cat_In_The_Hat_Poster.webp",
-
     screenshots: [
       "remasters/images/The_Cat_In_The_Hat/The_Cat_In_The_Hat_1.png",
       "remasters/images/The_Cat_In_The_Hat/The_Cat_In_The_Hat_2.png",
       "remasters/images/The_Cat_In_The_Hat/The_Cat_In_The_Hat_3.png",
       "remasters/images/The_Cat_In_The_Hat/The_Cat_In_The_Hat_4.png"
     ],
-
     rutracker: "",
-    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1883438",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1883438"
   },
   {
     id: "Megamind",
@@ -186,16 +170,14 @@ const remastersData = [
     actors: ["Уилл Феррелл", "Брэд Питт", "Тина Фей", "Джона Хилл", "Дэвид Кросс", "Бен Стиллер", "Джастин Теру", "Джессика Шульте", "Том МакГрат", "Эмили Нордвинд"],
     description: "Мегамозг — самый гениальный и самый неудачливый злодей в мире. Вот уже много лет он пытается покорить Метро-Сити самыми разнообразными способами. Но каждая такая попытка кончается провалом по вине супергероя по имени Метро-Мэн. Но злодей убивает супергероя, и внезапно Мегамозг лишается цели в жизни. Суперзлодей без супергероя. Единственный выход — создать нового супергероя, которого он называет Титаном. Но Титан решает, что быть злодеем куда интереснее. Вот только ему не хочется править миром, он желает его уничтожить. Мегамозгу предстоит непростой выбор. Сможет ли злой гений стать героем — спасителем человечества.",
     poster: "remasters/images/Megamind/Megamind_Poster.webp",
-
     screenshots: [
       "remasters/images/Megamind/Megamind_1.png",
       "remasters/images/Megamind/Megamind_2.png",
       "remasters/images/Megamind/Megamind_3.png",
       "remasters/images/Megamind/Megamind_4.png"
     ],
-
     rutracker: "",
-    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1887118",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1887118"
   },
   {
     id: "Monsters-vs-Aliens",
@@ -206,18 +188,16 @@ const remastersData = [
     genres: ["Мультфильм", "Фантастика", "Боевик", "Комедия"],
     director: ["Роб Леттерман", "Конрад Вернон"],
     actors: ["Риз Уизерспун", "Сет Роген", "Хью Лори", "Уилл Арнетт", "Кифер Сазерленд", "Рэйн Уилсон", "Стивен Колбер", "Пол Радд", "Джули Уайт", "Джеффри Тэмбор"],
-    description: "В Сюзан Мёрфи, девушку из Калифорнии, прямо в день ее свадьбы попадает метеорит, полный всякой дряни из космоса, в результате чего она вдруг начинает расти и вырастает до пятнадцати метров. Встревоженные появлением нового монстра, военные сразу берутся за дело: Сюзан отлавливают и увозят на секретную правительственную базу. Там её переименовывают в Гигантику и запирают вместе с другими монстрами: гениальным, но насекомоголовым доктором наук Тараканом; брутальным рыбочеловеком по кличке Недостающее Звено; желеподобным и неубиваемым Б.О.Бом и стометровым Насекомозавром. Правда, их тюремное заключение длится недолго: на Землю нападает инопланетный робот, и отчаявшийся Президент, поддавшись уговорам генерала Воякера, отправляет разношерстную команду монстров на спасение планеты от неминуемой гибели.",
+    description: "В Сюзан Мёрфи, девушку из Калифорнии, прямо в день ее свадьбы попадает метеорит, полный всякой дряни из космоса, в результате чего она вдруг начинает расти и вырастает до пятнадцати метров. Встревоженные появлением нового монстра, военные сразу берутся за дело: Сюзан отлавливают и увозят на секретную правительственную базу. Там её переименовывают в Гигантику и запирают вместе с другими монстрами: гениальным, но насекомоголовым доктором наук Тараканом; брутальным рыбочеловеком по кличке Недостающее Звено; желеподобным и неубиваемым Б. О.Бом и стометровым Насекомозавром. Правда, их тюремное заключение длится недолго: на Землю нападает инопланетный робот, и отчаявшийся Президент, поддавшись уговорам генерала Воякера, отправляет разношерстную команду монстров на спасение планеты от неминуемой гибели.",
     poster: "remasters/images/Monsters_Vs_Aliens/Monsters_Vs_Aliens_Poster.webp",
-
     screenshots: [
       "remasters/images/Monsters_Vs_Aliens/Monsters_Vs_Aliens_1.png",
       "remasters/images/Monsters_Vs_Aliens/Monsters_Vs_Aliens_2.png",
       "remasters/images/Monsters_Vs_Aliens/Monsters_Vs_Aliens_3.png",
       "remasters/images/Monsters_Vs_Aliens/Monsters_Vs_Aliens_4.png"
     ],
-
     rutracker: "",
-    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1886688",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1886688"
   },
   {
     id: "Robots",
@@ -230,16 +210,14 @@ const remastersData = [
     actors: ["Юэн Макгрегор", "Робин Уильямс", "Мэл Брукс", "Пола Абдул", "Холли Берри", "Люсиль Блисс", "Терри Брэдшоу", "Джим Бродбент", "Аманда Байнс", "Дрю Кэри"],
     description: "Амбициозный молодой изобретатель Родни мечтает работать на Бигвелда, чья компания производит запасные части для роботов. Однако сейчас ею руководит злодей Поршень, который хочет заставить всех роботов пройти дорогостоящие принудительные обновления. Родни и его друг Тормоз решают остановить Поршня.",
     poster: "remasters/images/Robots/Robots_Poster.webp",
-
     screenshots: [
       "remasters/images/Robots/Robots_1.png",
       "remasters/images/Robots/Robots_2.png",
       "remasters/images/Robots/Robots_3.png",
       "remasters/images/Robots/Robots_4.png"
     ],
-
     rutracker: "",
-    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1884025",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1884025"
   },
   {
     id: "Boxtrolls",
@@ -252,16 +230,14 @@ const remastersData = [
     actors: ["Стивен Блум", "Ди Брэдли Бейкер", "Макс Митчелл", "Бен Кингсли", "Джаред Харрис", "Ник Фрост", "Ричард Айоади", "Трэйси Морган", "Ника Футтерман", "Пэт Фрэли"],
     description: "Вместе с семейкой забавных монстров мальчик-сиротка живет в подземных катакомбах. Одежду ему теперь заменяет обычная коробка, зато каждую ночь он может разгуливать по тёмному городу и внушать страх обычным жителям. Однажды парень встречает очаровательную девчушку, которая поможет монстрам справиться со злобным аристократом, объявившем на них охоту.",
     poster: "remasters/images/The_Boxtrolls/The_Boxtrolls_Poster.webp",
-
     screenshots: [
       "remasters/images/The_Boxtrolls/The_Boxtrolls_1.png",
       "remasters/images/The_Boxtrolls/The_Boxtrolls_2.png",
       "remasters/images/The_Boxtrolls/The_Boxtrolls_3.png",
       "remasters/images/The_Boxtrolls/The_Boxtrolls_4.png"
     ],
-
     rutracker: "",
-    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1884494",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1884494"
   },
   {
     id: "Matilda",
@@ -274,16 +250,14 @@ const remastersData = [
     actors: ["Мара Уилсон", "Дэнни ДеВито", "Ри Перлман", "Эмбет Дэвидц", "Пэм Феррис", "Пол Рубенс", "Трейси Уолтер", "Брайан Левинсон", "Джин Спигл Ховард", "Сара Магдалин"],
     description: "Матильда — очень необычная девочка. Ну посудите сами — умножать в голове огромные числа, двигать взглядом предметы и делать ещё много чего сверхъестественного — это что, по-вашему, нормально? Но её родители равнодушны к ней — их не только не поражают способности Матильды, им даже не интересно, как живёт их дочь...",
     poster: "remasters/images/Matilda/Matilda_Poster.webp",
-
     screenshots: [
       "remasters/images/Matilda/Matilda_1.png",
       "remasters/images/Matilda/Matilda_2.png",
       "remasters/images/Matilda/Matilda_3.png",
       "remasters/images/Matilda/Matilda_4.png"
     ],
-
     rutracker: "",
-    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1891108",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1891108"
   },
   {
     id: "Asterix-and-Obelix-vs-Cesar",
@@ -296,16 +270,14 @@ const remastersData = [
     actors: ["Кристиан Клавье", "Жерар Депардье", "Роберто Бениньи", "Мишель Галабрю", "Клод Пьеплю", "Даниэль Прево", "Пьер Пальмад", "Летиция Каста", "Ариель Домбаль", "Сим"],
     description: "В 50-м году до нашей эры римский император Юлий Цезарь покорил Галлию. Только жители одной маленькой деревеньки отказались платить налоги римлянам, ведь у них есть волшебный напиток, с помощью которого они с лёгкостью могут дать отпор римским легионам. А однажды неразлучные друзья Астерикс и Обеликс и вовсе бросают вызов самому Цезарю.",
     poster: "remasters/images/Asterix_And_Obelix_Vs_Cesar/Asterix_And_Obelix_Vs_Cesar_Poster.webp",
-
     screenshots: [
       "remasters/images/Asterix_And_Obelix_Vs_Cesar/Asterix_And_Obelix_Vs_Cesar_1.png",
       "remasters/images/Asterix_And_Obelix_Vs_Cesar/Asterix_And_Obelix_Vs_Cesar_2.png",
       "remasters/images/Asterix_And_Obelix_Vs_Cesar/Asterix_And_Obelix_Vs_Cesar_3.png",
       "remasters/images/Asterix_And_Obelix_Vs_Cesar/Asterix_And_Obelix_Vs_Cesar_4.png"
     ],
-
     rutracker: "",
-    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1751661",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1751661"
   },
   {
     id: "Toy-Story-Toons-Partysaurus-Rex",
@@ -318,18 +290,16 @@ const remastersData = [
     actors: ["Том Хэнкс", "Тим Аллен", "Уоллес Шоун", "Кори Бертон", "Тони Кокс", "Дональд Фуллилав", "Эмили Хан", "Дон Риклз", "Лори Алан", "Эстель Харрис"],
     description: "Бедный Рекс. Другие игрушки думают, что он унылый и портит все вечеринки. Но когда Бонни решает поиграть с ним во время вечернего купания, из зануды он в одно мгновение превращается в… Веселозавра Рекса! Когда заразительное веселье, царящее в ванной, захватывает Базза, Вуди и других персонажей из «Истории игрушек», они вынуждены признать, что Рекс – настоящий король этой пенной вечеринки!",
     poster: "remasters/images/Toy_Story_Toons_Partysaurus_Rex/Toy_Story_Toons_Partysaurus_Rex_Poster.webp",
-
     screenshots: [
       "remasters/images/Toy_Story_Toons_Partysaurus_Rex/Toy_Story_Toons_Partysaurus_Rex_1.png",
       "remasters/images/Toy_Story_Toons_Partysaurus_Rex/Toy_Story_Toons_Partysaurus_Rex_2.png",
       "remasters/images/Toy_Story_Toons_Partysaurus_Rex/Toy_Story_Toons_Partysaurus_Rex_3.png",
       "remasters/images/Toy_Story_Toons_Partysaurus_Rex/Toy_Story_Toons_Partysaurus_Rex_4.png"
     ],
-
     rutracker: "",
-    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1891111",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1891111"
   },
-    {
+  {
     id: "Toy-Story-Toons-Hawaiian-Vacation",
     title: "Toy Story Toons: Hawaiian Vacation",
     titleRu: "История игрушек: Гавайские каникулы",
@@ -340,16 +310,14 @@ const remastersData = [
     actors: ["Том Хэнкс", "Тим Аллен", "Джоан Кьюсак", "Кристен Шаал", "Уоллес Шоун", "Эксел Геддес", "Джефф Гарлин", "Эстель Харрис", "Дон Риклз", "Тимоти Далтон"],
     description: "Кен и Барби планируют романтический побег в тропический рай, но удастся ли им осуществить задуманное?..",
     poster: "remasters/images/Toy_Story_Toons_Hawaiian_Vacation/Toy_Story_Toons_Hawaiian_Vacation_Poster.webp",
-
     screenshots: [
       "remasters/images/Toy_Story_Toons_Hawaiian_Vacation/Toy_Story_Toons_Hawaiian_Vacation_1.png",
       "remasters/images/Toy_Story_Toons_Hawaiian_Vacation/Toy_Story_Toons_Hawaiian_Vacation_2.png",
       "remasters/images/Toy_Story_Toons_Hawaiian_Vacation/Toy_Story_Toons_Hawaiian_Vacation_3.png",
       "remasters/images/Toy_Story_Toons_Hawaiian_Vacation/Toy_Story_Toons_Hawaiian_Vacation_4.png"
     ],
-
     rutracker: "",
-    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1891119",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1891119"
   },
   {
     id: "Toy-Story-Toons-Small-Fry",
@@ -362,18 +330,16 @@ const remastersData = [
     actors: ["Том Хэнкс", "Тим Аллен", "Джон Ратценбергер", "Уоллес Шоун", "Джоан Кьюсак", "Эстель Харрис", "Дон Риклз", "Джейн Линч", "Тедди Ньютон", "Эмили Хан"],
     description: "История о том, как игрушечного космонавта Базза берет в заложники его миниатюрная копия. Согласно сюжету, уменьшенная версия Базза прилагалась в качестве бонуса к детским обедам в некой закусочной.",
     poster: "remasters/images/Toy_Story_Toons_Small_Fry/Toy_Story_Toons_Small_Fry_Poster.webp",
-
     screenshots: [
       "remasters/images/Toy_Story_Toons_Small_Fry/Toy_Story_Toons_Small_Fry_1.png",
       "remasters/images/Toy_Story_Toons_Small_Fry/Toy_Story_Toons_Small_Fry_2.png",
       "remasters/images/Toy_Story_Toons_Small_Fry/Toy_Story_Toons_Small_Fry_3.png",
       "remasters/images/Toy_Story_Toons_Small_Fry/Toy_Story_Toons_Small_Fry_4.png"
     ],
-
     rutracker: "",
-    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1891122",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1891122"
   },
-    {
+  {
     id: "Toy-Story-That-Time-Forgot",
     title: "Toy Story That Time Forgot",
     titleRu: "История игрушек, забытая временем",
@@ -384,16 +350,14 @@ const remastersData = [
     actors: ["Том Хэнкс", "Тим Аллен", "Кристен Шаал", "Кевин МакКидд", "Эмили Хан", "Уоллес Шоун", "Стив Пёрселл", "Джонатан Кидд", "Р.К. Коуп", "Дон Риклз"],
     description: "На Рождество Бони отправилась к своему другу в гости. Она прихватила с собой свои игрушки, но Мэйсону было не до них, ведь ему подарили новую видеоигру. Пока дети увлеклись игрой, Вуди с друзьями решили проведать старых знакомых. На их удивление мальчик полностью сменил свою коллекцию игрушек на воинозавров, которые совсем недружелюбно встретили наших героев.",
     poster: "remasters/images/Toy_Story_That_Time_Forgot/Toy_Story_That_Time_Forgot_Poster.webp",
-
     screenshots: [
       "remasters/images/Toy_Story_That_Time_Forgot/Toy_Story_That_Time_Forgot_1.png",
       "remasters/images/Toy_Story_That_Time_Forgot/Toy_Story_That_Time_Forgot_2.png",
       "remasters/images/Toy_Story_That_Time_Forgot/Toy_Story_That_Time_Forgot_3.png",
       "remasters/images/Toy_Story_That_Time_Forgot/Toy_Story_That_Time_Forgot_4.png"
     ],
-
     rutracker: "",
-    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1891124",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1891124"
   },
   {
     id: "Toy-Story-of-Terror",
@@ -406,16 +370,14 @@ const remastersData = [
     actors: ["Том Хэнкс", "Тим Аллен", "Джоан Кьюсак", "Карл Уэзерс", "Стивен Тоболовски", "Тимоти Далтон", "Уоллес Шоун", "Дон Риклз", "Кристен Шаал", "Кейт Маккиннон"],
     description: "Вуди, Джесси, Баз, Рекс и другие знакомые и незнакомые персонажи проведут ночь в мотеле. Им придется столкнуться с настоящим чудовищем и другими опасностями в ожидании рассвета..",
     poster: "remasters/images/Toy_Story_Of_Terror/Toy_Story_Of_Terror_Poster.webp",
-
     screenshots: [
       "remasters/images/Toy_Story_Of_Terror/Toy_Story_Of_Terror_1.png",
       "remasters/images/Toy_Story_Of_Terror/Toy_Story_Of_Terror_2.png",
       "remasters/images/Toy_Story_Of_Terror/Toy_Story_Of_Terror_3.png",
       "remasters/images/Toy_Story_Of_Terror/Toy_Story_Of_Terror_4.png"
     ],
-
     rutracker: "",
-    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1891127",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1891127"
   },
   {
     id: "Asterix-and-Obelix-Mission-Cleopatra",
@@ -428,16 +390,14 @@ const remastersData = [
     actors: ["Жерар Депардье", "Кристиан Клавье", "Джамель Деббуз", "Моника Беллуччи", "Ален Шаба", "Клод Риш", "Эдуард Баэр", "Дьедонне Мбала Мбала", "Мусс Диуф"],
     description: "Царица Египта Клеопатра заключает пари с римским императором Юлием Цезарем о том, что её подданные смогут всего за три месяца построить для него грандиозный дворец. Великой чести руководить строительством удостоен архитектор Нумеробис, которого в случае неудачи бросят на растерзание крокодилам. Понимая, что в такие краткие сроки ему не уложиться, Нумеробис вызывает на помощь своего старого друга друида Панорамикса с зельем, дарующим сверхъестественную силу. А весёлые и находчивые друзья Астерикс и Обеликс сопровождают старца в Египет, чтобы помешать проискам Цезаря, не желающего проигрывать Клеопатре.",
     poster: "remasters/images/Asterix_And_Obelix_Mission_Cleopatra/Asterix_And_Obelix_Mission_Cleopatra_Poster.webp",
-
     screenshots: [
       "remasters/images/Asterix_And_Obelix_Mission_Cleopatra/Asterix_And_Obelix_Mission_Cleopatra_1.png",
       "remasters/images/Asterix_And_Obelix_Mission_Cleopatra/Asterix_And_Obelix_Mission_Cleopatra_2.png",
       "remasters/images/Asterix_And_Obelix_Mission_Cleopatra/Asterix_And_Obelix_Mission_Cleopatra_3.png",
       "remasters/images/Asterix_And_Obelix_Mission_Cleopatra/Asterix_And_Obelix_Mission_Cleopatra_4.png"
     ],
-
     rutracker: "",
-    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1891663",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1891663"
   },
   {
     id: "Smeshariki-Nachalo",
@@ -450,16 +410,14 @@ const remastersData = [
     actors: ["Михаил Черняк", "Сергей Мардарь", "Антон Виноградов", "Владимир Постников", "Светлана Письмиченко", "Вадим Бочанов", "Михаил Хрусталёв", "Станислав Концевич", "Владимир Маслаков", "Ксения Бржезовская"],
     description: "Такую экстремальную историю про Смешариков вы не могли себе представить: покинув свою уютную страну, Смешарики оказываются в современном мегаполисе в роли супергероев! Зачем? Они приняли очень важное для себя решение — спасти мир от нависшей угрозы. Этот «ответственный» шаг приводит к самому захватывающему приключению в их жизни!",
     poster: "remasters/images/Smeshariki_Nachalo/Smeshariki_Nachalo_Poster.webp",
-
     screenshots: [
       "remasters/images/Smeshariki_Nachalo/Smeshariki_Nachalo_1.png",
       "remasters/images/Smeshariki_Nachalo/Smeshariki_Nachalo_2.png",
       "remasters/images/Smeshariki_Nachalo/Smeshariki_Nachalo_3.png",
       "remasters/images/Smeshariki_Nachalo/Smeshariki_Nachalo_4.png"
     ],
-
     rutracker: "",
-    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1892199",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1892199"
   },
   {
     id: "The-Great-Mouse-Detective",
@@ -472,16 +430,14 @@ const remastersData = [
     actors: ["Винсент Прайс", "Бэрри Ингэм", "Вэл Бэттин", "Сюзанна Полащек", "Кэнди Кандидо", "Диана Чесни", "Ив Бреннер", "Алан Янг", "Бэзил Рэтбоун", "Лори Майн"],
     description: "Оливия обращается за помощью к Базилю с Бэйкер-стрит. Она просит найти исчезнувшего отца. Базиль, его друг и соратник доктор Доусон, а также пес Тоби берутся за расследование. Следы ведут к профессору Ратигану, крупному преступнику, которому Базилю и придется противостоять.",
     poster: "remasters/images/The_Great_Mouse_Detective/The_Great_Mouse_Detective_Poster.webp",
-
     screenshots: [
       "remasters/images/The_Great_Mouse_Detective/The_Great_Mouse_Detective_1.png",
       "remasters/images/The_Great_Mouse_Detective/The_Great_Mouse_Detective_2.png",
       "remasters/images/The_Great_Mouse_Detective/The_Great_Mouse_Detective_3.png",
       "remasters/images/The_Great_Mouse_Detective/The_Great_Mouse_Detective_4.png"
     ],
-
     rutracker: "",
-    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1892792",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1892792"
   },
   {
     id: "A-Bugs-Life",
@@ -494,16 +450,14 @@ const remastersData = [
     actors: ["Дэйв Фоли", "Кевин Спейси", "Джулия Луи-Дрейфус", "Хайден Панеттьери", "Филлис Диллер", "Ричард Кайнд", "Дэвид Хайд Пирс", "Джо Рэнфт", "Денис Лири", "Джонатан Харрис"],
     description: "Вместе с забавным муравьём Фликом вы совершите путешествие в поисках храброго отряда воинов! Флик ищет добровольцев, готовых помочь ему победить агрессивных кузнечиков, угрожающих покою его большой семьи. Когда вместо воинов Флик находит лишь неуклюжую труппу цирковых жуков, единственной его надеждой на победу остаётся крепкая дружба и потрясающая сила воображения.",
     poster: "remasters/images/A_Bugs_Life/A_Bugs_Life_Poster.webp",
-
     screenshots: [
       "remasters/images/A_Bugs_Life/A_Bugs_Life_1.png",
       "remasters/images/A_Bugs_Life/A_Bugs_Life_2.png",
       "remasters/images/A_Bugs_Life/A_Bugs_Life_3.png",
       "remasters/images/A_Bugs_Life/A_Bugs_Life_4.png"
     ],
-
     rutracker: "",
-    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1893395",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1893395"
   },
   {
     id: "Monsters-Inc",
@@ -516,16 +470,14 @@ const remastersData = [
     actors: ["Джон Гудман", "Билли Кристал", "Мэри Гиббс", "Стив Бушеми", "Джеймс Коберн", "Дженнифер Тилли", "Боб Питерсон", "Джон Ратценбергер", "Фрэнк Оз", "Дэниел Герсон"],
     description: "Склизкий гад в сливном бачке, мохнатый зверь, похожий на чудовище из «Аленького цветочка», гигантские мокрицы под кроватью — все они существуют на самом деле. Все, что им нужно — пугать детей, потому что из детских криков они получают электричество. Полнометражный мультфильм рассказывает о кризисах в мире монстров, их жизни. Но однажды вся мирная жизнь монстров оказывается под угрозой: в их мир попадает ребенок. А с детьми столько хлопот, что они могут довести даже монстров.",
     poster: "remasters/images/Monsters_Inc/Monsters_Inc_Poster.webp",
-
     screenshots: [
       "remasters/images/Monsters_Inc/Monsters_Inc_1.png",
       "remasters/images/Monsters_Inc/Monsters_Inc_2.png",
       "remasters/images/Monsters_Inc/Monsters_Inc_3.png",
       "remasters/images/Monsters_Inc/Monsters_Inc_4.png"
     ],
-
     rutracker: "",
-    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1893989",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1893989"
   },
   {
     id: "Diary-of-a-Wimpy-Kid",
@@ -538,16 +490,14 @@ const remastersData = [
     actors: ["Закари Гордан", "Роберт Капрон", "Рэйчел Харрис", "Стив Зан", "Коннор Филдинг", "Оуэн Филдинг", "Девон Бостик", "Хлоя Грейс Морец", "Каран Брэр", "Грэйсон Расселл"],
     description: "Экранизация популярной серии книг Джеффа Кинни, повествующей о приключениях вполне себе среднего ученика такой же средней школы, Грега Хеффли и его лучшего друга Роули Джефферсона.",
     poster: "remasters/images/Diary_Of_A_Wimpy_Kid/Diary_Of_A_Wimpy_Kid_Poster.webp",
-
     screenshots: [
       "remasters/images/Diary_Of_A_Wimpy_Kid/Diary_Of_A_Wimpy_Kid_1.png",
       "remasters/images/Diary_Of_A_Wimpy_Kid/Diary_Of_A_Wimpy_Kid_2.png",
       "remasters/images/Diary_Of_A_Wimpy_Kid/Diary_Of_A_Wimpy_Kid_3.png",
       "remasters/images/Diary_Of_A_Wimpy_Kid/Diary_Of_A_Wimpy_Kid_4.png"
     ],
-
     rutracker: "",
-    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1897163",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1897163"
   },
   {
     id: "Good-Burger",
@@ -560,16 +510,14 @@ const remastersData = [
     actors: ["Кел Митчелл", "Кенан Томпсон", "Синбад", "Эйб Вигода", "Шэр Джексон", "Дэн Шнайдер", "Ян Швайтерман", "Рон Лестер", "Джош Сервер", "Джинни Шрайбер"],
     description: "Старшеклассник Декстер Рид вынужден устроиться на летнюю работу в кафе быстрого питания «Отличный гамбургер» после того, как он случайно разбил автомобиль школьного учителя, мистера Уита. Усердно работая, мальчик рассчитывает выплатить долг за ремонт автомобиля, но из-за открытия нового заведения гигантской сети быстрого питания «Мондо гамбургер» ситуация значительно ухудшается. Когда становится очевидным, что кафе, в котором работает подросток, закроется, Декстер и его новый друг Эд решают разработать особенно вкусный соус, чтобы привлечь внимание посетителей «Мондо гамбургер».",
     poster: "remasters/images/Good_Burger/Good_Burger_Poster.webp",
-
     screenshots: [
       "remasters/images/Good_Burger/Good_Burger_1.png",
       "remasters/images/Good_Burger/Good_Burger_2.png",
       "remasters/images/Good_Burger/Good_Burger_3.png",
       "remasters/images/Good_Burger/Good_Burger_4.png"
     ],
-
     rutracker: "",
-    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1897164",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1897164"
   },
   {
     id: "A-Christmas-Carol",
@@ -582,16 +530,14 @@ const remastersData = [
     actors: ["Джим Керри", "Гари Олдман", "Колин Фёрт", "Кэри Элвес", "Робин Райт", "Боб Хоскинс", "Стив Валентайн", "Дэрил Сабара", "Сэйдж Райан", "Эмбер Гейни Миде"],
     description: "Это викторианская поучительная история о старом и ожесточившемся скупердяе Эбенезере Скрудже, который в течение одной ночи переживает испытание глубокого очищения. Мистер Скрудж — финансист/денежный меняла, который посвятил всю свою жизнь накоплению богатства. Он презирает всё, кроме денег, включая дружбу, любовь и рождественские праздники.",
     poster: "remasters/images/A_Christmas_Carol/A_Christmas_Carol_Poster.webp",
-
     screenshots: [
       "remasters/images/A_Christmas_Carol/A_Christmas_Carol_1.png",
       "remasters/images/A_Christmas_Carol/A_Christmas_Carol_2.png",
       "remasters/images/A_Christmas_Carol/A_Christmas_Carol_3.png",
       "remasters/images/A_Christmas_Carol/A_Christmas_Carol_4.png"
     ],
-
     rutracker: "",
-    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1897723",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1897723"
   },
   {
     id: "Elf",
@@ -604,16 +550,14 @@ const remastersData = [
     actors: ["Уилл Феррелл", "Джеймс Каан", "Боб Ньюхарт", "Зои Дешанель", "Дэниэл Тэй", "Мэри Стинберген", "Эдвард Эснер", "Майкл Лернер", "Питер Динклэйдж", "Фэйзон Лав"],
     description: "Много лет назад игривый малыш спрятался в мешке Санта-Клауса и отправился на далёкий Северный полюс. Очутившись среди эльфов, бедный мальчуган был усыновлён одним из них, получил имя Бадди, и теперь, спустя годы, он пытается утвердиться в сложном мире волшебных пигмеев. Одна проблема — слишком уж он высок и заметен, чтобы стать настоящим эльфом.",
     poster: "remasters/images/Elf/Elf_Poster.webp",
-
     screenshots: [
       "remasters/images/Elf/Elf_1.png",
       "remasters/images/Elf/Elf_2.png",
       "remasters/images/Elf/Elf_3.png",
       "remasters/images/Elf/Elf_4.png"
     ],
-
     rutracker: "",
-    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1899015",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1899015"
   },
   {
     id: "How-the-Grinch-Stole-Christmas",
@@ -626,18 +570,16 @@ const remastersData = [
     actors: ["Джим Керри", "Тейлор Момсен", "Келли", "Джеффри Тэмбор", "Кристин Барански", "Билл Ирвин", "Молли Шеннон", "Клинт Ховард", "Джош Райан Эванс", "Минди Стерлинг"],
     description: "Жил-был в городе Ктограде человечек, и звали его Гринч. Был он весь зеленый и волосатый, никто его не любил. Обиделся Гринч на ктовичей и ушел жить на одинокую, обдуваемую всеми ветрами гору. Сидел там в своей пещере и злился на весь свет. Больше всего Гринч ненавидел Рождество. В то время, как все население Ктограда веселилось от души, барометр и без того всегда плохого настроения Гринча показывал нечто ужасное. Каждое Рождество становилось для зеленого отшельника страшной пыткой. И вот однажды злобный житель горы решил покончить с этим праздником раз и навсегда. Пока беззаботные ктовичи сладко спали в предпраздничную ночь, вероломный Гринч решил украсть у горожан их Рождество.",
     poster: "remasters/images/How_The_Grinch_Stole_Christmas/How_The_Grinch_Stole_Christmas_Poster.webp",
-
     screenshots: [
       "remasters/images/How_The_Grinch_Stole_Christmas/How_The_Grinch_Stole_Christmas_1.png",
       "remasters/images/How_The_Grinch_Stole_Christmas/How_The_Grinch_Stole_Christmas_2.png",
       "remasters/images/How_The_Grinch_Stole_Christmas/How_The_Grinch_Stole_Christmas_3.png",
       "remasters/images/How_The_Grinch_Stole_Christmas/How_The_Grinch_Stole_Christmas_4.png"
     ],
-
     rutracker: "",
-    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1901709",
+    nnmclub: "https://nnmclub.to/forum/viewtopic.php?t=1901709"
   },
-   {
+  {
     id: "Epic",
     title: "Epic",
     titleRu: "Эпик",
@@ -645,18 +587,16 @@ const remastersData = [
     country: ["США", "Великобритания"],
     genres: ["Мультфильм", "Фэнтези", "Приключения", "Комедия", "Семейный"],
     director: ["Крис Уэдж"],
-    actors: ["Аманда Сайфред", "Джош Хатчерсон", "Колин Фаррелл", "Джейсон Судейкис", "Азиз Ансари", "Крис О’Дауд", "Кристоф Вальц", "Стивен Тайлер", "Бейонсе", "Эллисон Биллс"],
+    actors: ["Аманда Сайфред", "Джош Хатчерсон", "Колин Фаррелл", "Джейсон Судейкис", "Азиз Ансари", "Крис О'Дауд", "Кристоф Вальц", "Стивен Тайлер", "Бейонсе", "Эллисон Биллс"],
     description: "После долгой разлуки юная Мэри Кэтрин возвращается в дом, где отшельником живет ее отец, безумный профессор Бомба. Однако тот совсем не обращает внимания на дочь и одержим лишь одной идеей - изучить скрытый от посторонних глаз таинственный лесной мир. Девушка отказывается верить, что под ногами человечества идет вечная борьба между армиями, воюющими на сторонах добра и зла. Чудесным образом Мэри Кэтрин уменьшается в размерах и знакомится с маленькими воинами. Теперь от нее зависит спасение не только волшебного лесного, но и реального человеческого мира…",
     poster: "remasters/images/Epic/Epic_Poster.webp",
-
     screenshots: [
       "remasters/images/Epic/Epic_1.png",
       "remasters/images/Epic/Epic_2.png",
       "remasters/images/Epic/Epic_3.png",
       "remasters/images/Epic/Epic_4.png"
     ],
-
     rutracker: "",
-    nnmclub: "",
-  },
+    nnmclub: ""
+  }
 ];
