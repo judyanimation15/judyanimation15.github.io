@@ -3,53 +3,37 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#0e0e13">
-
   <title>pixarincparr — ИИ-ремастеры фильмов</title>
-  <meta name="description" content="Авторская коллекция ИИ-ремастеров классических фильмов: от «Лови волну!» до «Эдварда руки-ножницы». Скачать на nnmclub и rutracker.">
-
+  <meta name="description" content="Личный сайт pixarincparr. ИИ-ремастеры фильмов, поддержка автора, контакты.">
   <meta property="og:title" content="pixarincparr — ИИ-ремастеры фильмов">
-  <meta property="og:description" content="Авторская коллекция ИИ-ремастеров любимых фильмов">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="ru_RU">
-
-  <link rel="preload" as="style" href="css/style.css">
-  <link rel="preload" as="style" href="css/remasters.css">
-  <link rel="preload" as="script" href="js/remasters.js">
-  <link rel="preload" as="script" href="js/app.js">
-
+  <meta property="og:description" content="Личный сайт pixarincparr. ИИ-ремастеры фильмов, поддержка автора, контакты.">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/remasters.css">
 </head>
 <body>
 
-  <!-- ===================== ШАПКА ===================== -->
   <header class="site-header">
-    <nav class="nav" aria-label="Главная навигация">
-      <a href="#donate" class="logo">
-        pixarincparr <span class="logo-sub">— личный сайт</span>
-      </a>
-
+    <nav class="nav">
+      <a href="#donate" class="logo">pixarincparr <span class="logo-sub">— личный сайт</span></a>
       <ul class="nav-links">
-        <li><a href="#donate"    data-section="donate">Поддержать автора</a></li>
+        <li><a href="#donate" data-section="donate">Поддержать автора</a></li>
         <li><a href="#remasters" data-section="remasters">ИИ-ремастеры фильмов</a></li>
-        <li><a href="#news"      data-section="news">Новости</a></li>
-        <li><a href="#contacts"  data-section="contacts">Контакты</a></li>
+        <li><a href="#news" data-section="news">Новости</a></li>
+        <li><a href="#contacts" data-section="contacts">Контакты</a></li>
       </ul>
-
       <div class="nav-right">
-        <button class="theme-toggle" aria-label="Сменить тему">
+        <button class="theme-toggle" aria-label="Переключить тему">
+          <svg class="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
           <svg class="icon-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-          <svg class="icon-sun"  viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
         </button>
-        <button class="burger" aria-label="Меню" aria-expanded="false">
+        <button class="burger" aria-label="Меню">
           <span></span><span></span><span></span>
         </button>
       </div>
     </nav>
   </header>
 
-  <!-- ===================== ДОНАТ ===================== -->
+  <!-- ========== ДОНАТ ========== -->
   <section id="section-donate" class="section">
     <div class="donate-card">
       <span class="heart">❤️</span>
@@ -57,77 +41,65 @@
       <p>Спасибо, что заглянули! Любой донат — это мотивация делать ещё больше крутого контента.</p>
 
       <div class="bank-buttons">
-        <button class="bank-btn" data-bank="sber" type="button">
-          <img src="icons/sber.png" alt="" width="24" height="24"> Сбербанк
+        <button class="bank-btn" data-bank="sber">
+          <img src="icons/sber.svg" alt="Сбер"> Сбербанк
         </button>
-        <button class="bank-btn" data-bank="ozon" type="button">
-          <img src="icons/ozon.png" alt="" width="24" height="24"> Озон Банк
+        <button class="bank-btn" data-bank="ozon">
+          <img src="icons/ozon.svg" alt="Озон"> Озон Банк
         </button>
       </div>
 
-      <!-- СБЕРБАНК -->
+      <!-- Сбер -->
       <div class="requisites" data-bank="sber">
         <div class="card-display">
           <div class="card-header">
-            <img src="icons/sber.png" alt="" width="26" height="26">
+            <img src="icons/sber.svg" alt="Сбер">
             <span class="card-label">Реквизиты Сбербанка</span>
           </div>
-
           <div class="field">
             <div class="field-label">Номер карты</div>
-            <button class="field-value" data-copy="2202201379179381" type="button">
+            <button class="field-value" data-copy="2202201379179381">
               2202 2013 7917 9381
               <svg class="copy-ico" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
             </button>
           </div>
-
           <div class="field">
             <div class="field-label">Телефон для СБП</div>
-            <button class="field-value" data-copy="+79004786111" type="button">
+            <button class="field-value" data-copy="+79004786111">
               +7 900 478-61-11
               <svg class="copy-ico" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
             </button>
           </div>
-
-          <div class="qr-slot">
-            <img src="images/sber_qr.jpg" alt="QR-код для перевода в Сбербанк" loading="lazy">
-          </div>
         </div>
         <div class="hint">
-          Нажмите на поле, чтобы скопировать реквизиты. Перевод по номеру карты или через <b>СБП</b> по телефону. Также можно отсканировать QR-код в приложении банка.
+          Нажмите на поле, чтобы скопировать реквизиты. Перевод по номеру карты или через СБП по телефону. Также можно отсканировать QR-код в приложении банка.
         </div>
       </div>
 
-      <!-- ОЗОН -->
+      <!-- Озон -->
       <div class="requisites" data-bank="ozon">
         <div class="card-display">
           <div class="card-header">
-            <img src="icons/ozon.png" alt="" width="26" height="26">
+            <img src="icons/ozon.svg" alt="Озон">
             <span class="card-label">Реквизиты Озон Банка</span>
           </div>
-
           <div class="field">
             <div class="field-label">Номер карты</div>
-            <button class="field-value" data-copy="2204320366898064" type="button">
+            <button class="field-value" data-copy="2204320366898064">
               2204 3203 6689 8064
               <svg class="copy-ico" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
             </button>
           </div>
-
           <div class="field">
             <div class="field-label">Телефон для СБП</div>
-            <button class="field-value" data-copy="+79004786111" type="button">
+            <button class="field-value" data-copy="+79004786111">
               +7 900 478-61-11
               <svg class="copy-ico" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
             </button>
           </div>
-
-          <div class="qr-slot">
-            <img src="images/ozon_qr.jpg" alt="QR-код для перевода в Озон Банк" loading="lazy">
-          </div>
         </div>
         <div class="hint">
-          Нажмите на поле, чтобы скопировать реквизиты. Перевод по номеру карты или через <b>СБП</b> по телефону. Также можно отсканировать QR-код в приложении банка.
+          Нажмите на поле, чтобы скопировать реквизиты. Перевод по номеру карты или через СБП по телефону. Также можно отсканировать QR-код в приложении банка.
         </div>
       </div>
 
@@ -135,25 +107,23 @@
     </div>
   </section>
 
-  <!-- ===================== РЕМАСТЕРЫ ===================== -->
+  <!-- ========== КАТАЛОГ ========== -->
   <section id="section-remasters" class="section">
     <div class="remaster-toolbar">
-      <div class="remaster-count" aria-live="polite">
+      <div class="remaster-count">
         <span class="count-num">0</span>
         <span class="count-label">фильмов</span>
       </div>
-
       <div class="toolbar-right">
-        <div class="view-switch" role="tablist" aria-label="Вид каталога">
-          <button class="view-btn" data-view="list" aria-label="Список" type="button">
+        <div class="view-switch">
+          <button class="view-btn" data-view="list" title="Список">
             <svg viewBox="0 0 24 24"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
           </button>
-          <button class="view-btn" data-view="grid" aria-label="Сетка" type="button">
+          <button class="view-btn" data-view="grid" title="Сетка">
             <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
           </button>
         </div>
-
-        <button class="filters-toggle" type="button" aria-label="Открыть фильтры">
+        <button class="filters-toggle">
           <svg viewBox="0 0 24 24"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
           <span class="filters-text">Фильтры</span>
           <span class="filters-badge" style="display:none">0</span>
@@ -161,7 +131,7 @@
       </div>
     </div>
 
-    <div class="remaster-list" aria-label="Каталог фильмов"></div>
+    <div class="remaster-list"></div>
 
     <div class="remaster-empty" style="display:none">
       <div class="remaster-empty-icon">🔍</div>
@@ -169,21 +139,20 @@
     </div>
   </section>
 
-  <!-- ===================== ПАНЕЛЬ ФИЛЬТРОВ ===================== -->
+  <!-- ========== ПАНЕЛЬ ФИЛЬТРОВ ========== -->
   <div class="filters-overlay" hidden></div>
   <aside class="filters-panel" aria-label="Панель фильтров">
     <div class="filters-panel-head">
       <h3>Фильтры</h3>
-      <button class="filters-close" type="button" aria-label="Закрыть">
+      <button class="filters-close" aria-label="Закрыть">
         <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
       </button>
     </div>
     <div class="filters-body">
       <div class="filter-group">
         <label class="filter-label" for="f-search">Поиск</label>
-        <input class="filter-input" id="f-search" type="search" placeholder="Название фильма…" autocomplete="off">
+        <input id="f-search" class="filter-input" type="text" placeholder="Название фильма...">
       </div>
-
       <div class="filter-group">
         <label class="filter-label">Год</label>
         <div class="custom-select" data-filter="year">
@@ -194,7 +163,6 @@
           <div class="custom-select-options"></div>
         </div>
       </div>
-
       <div class="filter-group">
         <label class="filter-label">Жанр</label>
         <div class="custom-select" data-filter="genre">
@@ -205,7 +173,6 @@
           <div class="custom-select-options"></div>
         </div>
       </div>
-
       <div class="filter-group">
         <label class="filter-label">Страна</label>
         <div class="custom-select" data-filter="country">
@@ -216,16 +183,15 @@
           <div class="custom-select-options"></div>
         </div>
       </div>
-
-      <button class="filter-reset" id="filter-reset" type="button">Сбросить фильтры</button>
+      <button id="filter-reset" class="filter-reset">Сбросить фильтры</button>
     </div>
   </aside>
 
-  <!-- ===================== НОВОСТИ ===================== -->
+  <!-- ========== НОВОСТИ ========== -->
   <section id="section-news" class="section">
     <div class="stub-card">
       <div class="stub-icon">
-        <svg viewBox="0 0 24 24"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8M15 18h-5M10 6h8v4h-8V6Z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
       </div>
       <h2>Новости</h2>
       <p>Здесь скоро появятся новости о проекте, обновлениях и новых ИИ-ремастерах фильмов.</p>
@@ -233,7 +199,7 @@
     </div>
   </section>
 
-  <!-- ===================== КОНТАКТЫ ===================== -->
+  <!-- ========== КОНТАКТЫ ========== -->
   <section id="section-contacts" class="section">
     <div class="stub-card">
       <div class="stub-icon">
@@ -241,43 +207,38 @@
       </div>
       <h2>Контакты</h2>
       <p>Выберите удобный канал связи — нажмите, чтобы открыть.</p>
-
       <div class="contact-grid">
-        <a class="contact-item" href="https://t.me/pixarincparr" target="_blank" rel="noopener">
-          <span class="ci-icon"><svg viewBox="0 0 24 24"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg></span>
-          <span class="ci-text"><span class="ci-name">Telegram</span><span class="ci-value">@pixarincparr</span></span>
+        <a class="contact-item" href="https://t.me/pixarincparr" target="_blank" rel="noopener" data-copy="@pixarincparr">
+          <div class="ci-icon"><svg viewBox="0 0 24 24"><path d="M21.2 4.4L2.4 11.3c-.7.3-.7 1.3 0 1.6l4.3 1.7 1.6 5.1c.2.6 1 .8 1.4.3l2.4-2.6 4.3 3.2c.5.4 1.3.1 1.4-.5L22 5.5c.2-.8-.6-1.4-1.3-1.1z"/></svg></div>
+          <div class="ci-text"><span class="ci-name">Telegram</span><span class="ci-value">@pixarincparr</span></div>
         </a>
-        <a class="contact-item" href="https://www.facebook.com/pixarincparr" target="_blank" rel="noopener">
-          <span class="ci-icon"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></span>
-          <span class="ci-text"><span class="ci-name">Facebook</span><span class="ci-value">pixarincparr</span></span>
+        <a class="contact-item" href="https://www.facebook.com/pixarincparr" target="_blank" rel="noopener" data-copy="pixarincparr">
+          <div class="ci-icon"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></div>
+          <div class="ci-text"><span class="ci-name">Facebook</span><span class="ci-value">pixarincparr</span></div>
         </a>
-        <a class="contact-item" href="https://x.com/pixarincparr" target="_blank" rel="noopener">
-          <span class="ci-icon"><svg viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></span>
-          <span class="ci-text"><span class="ci-name">X</span><span class="ci-value">@pixarincparr</span></span>
+        <a class="contact-item" href="https://x.com/pixarincparr" target="_blank" rel="noopener" data-copy="@pixarincparr">
+          <div class="ci-icon"><svg viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></div>
+          <div class="ci-text"><span class="ci-name">X</span><span class="ci-value">@pixarincparr</span></div>
         </a>
-        <a class="contact-item" href="https://nnmclub.to/forum/profile.php?mode=viewprofile&u=13828586#torrent" target="_blank" rel="noopener">
-          <span class="ci-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg></span>
-          <span class="ci-text"><span class="ci-name">nnmclub</span><span class="ci-value">Профиль</span></span>
+        <a class="contact-item" href="https://nnmclub.to/forum/profile.php?mode=viewprofile&u=13828586#torrent" target="_blank" rel="noopener" data-copy="Профиль nnmclub">
+          <div class="ci-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+          <div class="ci-text"><span class="ci-name">nnmclub</span><span class="ci-value">Профиль</span></div>
         </a>
-        <a class="contact-item" href="https://rutracker.org/forum/profile.php?mode=viewprofile&u=44342874" target="_blank" rel="noopener">
-          <span class="ci-icon"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
-          <span class="ci-text"><span class="ci-name">rutracker</span><span class="ci-value">Профиль</span></span>
+        <a class="contact-item" href="https://rutracker.org/forum/profile.php?mode=viewprofile&u=44342874" target="_blank" rel="noopener" data-copy="Профиль rutracker">
+          <div class="ci-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+          <div class="ci-text"><span class="ci-name">rutracker</span><span class="ci-value">Профиль</span></div>
         </a>
-        <a class="contact-item" href="mailto:pixarincparr@gmail.com">
-          <span class="ci-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></span>
-          <span class="ci-text"><span class="ci-name">E-mail</span><span class="ci-value">pixarincparr@gmail.com</span></span>
+        <a class="contact-item" href="mailto:pixarincparr@gmail.com" data-copy="pixarincparr@gmail.com">
+          <div class="ci-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+          <div class="ci-text"><span class="ci-name">E-mail</span><span class="ci-value">pixarincparr@gmail.com</span></div>
         </a>
       </div>
-
-      <p class="hint" style="margin-top:22px">Telegram и E-mail откроются в приложении, если оно установлено.</p>
+      <p class="hint">Telegram и E-mail откроются в приложении, если оно установлено.</p>
     </div>
   </section>
 
-  <!-- Toast -->
-  <div class="toast" id="toast" role="status" aria-live="polite">Скопировано ✓</div>
+  <div id="toast" class="toast">Скопировано ✓</div>
 
-  <!-- Скрипты -->
-  <script src="js/remasters.js" defer></script>
-  <script src="js/app.js" defer></script>
+  <script src="js/app.js"></script>
 </body>
 </html>

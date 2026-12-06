@@ -3,71 +3,54 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#0e0e13">
-  
   <title>Фильм — pixarincparr</title>
-  <meta name="description" content="Подробная страница фильма из коллекции ИИ-ремастеров pixarincparr.">
-  
-  <meta property="og:type" content="video.movie">
+  <meta name="description" content="Страница фильма на сайте pixarincparr">
   <meta property="og:title" content="Фильм — pixarincparr">
-  
-  <link rel="preload" as="style" href="css/style.css">
-  <link rel="preload" as="style" href="css/remasters.css">
-  
+  <meta property="og:description" content="Страница фильма на сайте pixarincparr">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/remasters.css">
 </head>
 <body>
 
-  <!-- ===================== ШАПКА ===================== -->
   <header class="site-header">
-    <nav class="nav" aria-label="Главная навигация">
-      <a href="index.html#donate" class="logo">
-        pixarincparr <span class="logo-sub">— личный сайт</span>
-      </a>
-
+    <nav class="nav">
+      <a href="index.html#donate" class="logo">pixarincparr <span class="logo-sub">— личный сайт</span></a>
       <ul class="nav-links">
         <li><a href="index.html#donate">Поддержать автора</a></li>
         <li><a href="index.html#remasters">ИИ-ремастеры фильмов</a></li>
         <li><a href="index.html#news">Новости</a></li>
         <li><a href="index.html#contacts">Контакты</a></li>
       </ul>
-
       <div class="nav-right">
-        <button class="theme-toggle" aria-label="Сменить тему">
+        <a href="index.html#remasters" class="movie-back">
+          <svg viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+          К каталогу
+        </a>
+        <button class="theme-toggle" aria-label="Переключить тему">
+          <svg class="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
           <svg class="icon-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-          <svg class="icon-sun"  viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
         </button>
-        <button class="burger" aria-label="Меню" aria-expanded="false">
+        <button class="burger" aria-label="Меню">
           <span></span><span></span><span></span>
         </button>
       </div>
     </nav>
   </header>
 
-  <!-- ===================== СТРАНИЦА ФИЛЬМА ===================== -->
-  <main class="page" id="movie-page">
-    <a class="movie-back" href="index.html#remasters">
-      <svg viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
-      К каталогу
-    </a>
-
+  <div class="page">
     <div id="movie-content">
       <div class="stub-card">
         <div class="stub-icon">
-          <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/><line x1="2" y1="7" x2="7" y2="7"/><line x1="2" y1="17" x2="7" y2="17"/><line x1="17" y1="17" x2="22" y2="17"/><line x1="17" y1="7" x2="22" y2="7"/></svg>
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
         </div>
         <h2>Загрузка…</h2>
         <p>Подождите, открывается страница фильма.</p>
       </div>
     </div>
-  </main>
+  </div>
 
-  <!-- Toast -->
-  <div class="toast" id="toast" role="status" aria-live="polite">Скопировано ✓</div>
+  <div id="toast" class="toast">Скопировано ✓</div>
 
-  <!-- Скрипты -->
-  <script src="js/remasters.js"></script>
   <script src="js/movie.js"></script>
 </body>
 </html>
