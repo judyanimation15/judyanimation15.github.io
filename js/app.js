@@ -1,6 +1,7 @@
 /* =====================================================
 pixarincparr — главная логика сайта
 Данные берутся из remasters/remasters.js (глобальный массив remastersData)
+Новости — из remasters/news.js (глобальный массив newsData)
 ===================================================== */
 (function () {
 'use strict';
@@ -380,6 +381,81 @@ function setView(v) {
 }
 viewBtns.forEach(b => b.addEventListener('click', () => setView(b.dataset.view)));
 setView(localStorage.getItem('view') || 'list');
+
+// ---------- НОВОСТИ ----------
+const newsListEl    = $('#news-list');
+const newsEmptyEl   = $('#news-empty');
+const newsFiltersEl = $('#news-filters');
+
+let newsActiveTag = '';
+
+function newsCardHTML(n) {
+  const dateStr = new Date(n.date).toLocaleDateString('ru-RU', {
+    day: 'numeric', month: 'long', year: 'numeric'
+  });
+  return `<article class="news-card" id="news-${esc(n.id)}">
+    <div class="news-card-head">
+      <time class="news-date" datetime="${esc(n.date)}">${esc(dateStr)}</time>
+      ${n.tags?.length
+        ? `<div class="news-tags">${n.tags.map(t =>
+            `<span class="news-tag">${esc(t)}</span>`).join('')}</div>`
+        : ''}
+    </div>
+    <h3 class="news-title">${esc(n.title)}</h3>
+    <p class="news-text">${esc(n.text)}</p>
+    ${n.link
+      ? `<a class="btn btn-more news-link" href="${esc(n.link)}">${esc(n.linkText || 'Подробнее')}</a>`
+      : ''}
+  </article>`;
+}
+
+function renderNews() {
+  if (!newsListEl) return;
+
+  if (typeof newsData === 'undefined' || !Array.isArray(newsData)) {
+    console.error('newsData не найден. Подключён ли remasters/news.js?');
+    return;
+  }
+
+  const sorted = [...newsData].sort((a, b) => b.date.localeCompare(a.date));
+  const filtered = newsActiveTag
+    ? sorted.filter(n => (n.tags || []).includes(newsActiveTag))
+    : sorted;
+
+  if (filtered.length === 0) {
+    newsListEl.innerHTML = '';
+    if (newsEmptyEl) newsEmptyEl.style.display = 'block';
+    return;
+  }
+  if (newsEmptyEl) newsEmptyEl.style.display = 'none';
+  newsListEl.innerHTML = filtered.map(newsCardHTML).join('');
+}
+
+function buildNewsFilters() {
+  if (!newsFiltersEl || typeof newsData === 'undefined') return;
+
+  const tags = [...new Set(newsData.flatMap(n => n.tags || []))].sort();
+
+  tags.forEach(tag => {
+    const btn = document.createElement('button');
+    btn.className = 'news-filter';
+    btn.dataset.tag = tag;
+    btn.textContent = tag;
+    newsFiltersEl.appendChild(btn);
+  });
+
+  newsFiltersEl.addEventListener('click', (e) => {
+    const btn = e.target.closest('.news-filter');
+    if (!btn) return;
+    newsActiveTag = btn.dataset.tag;
+    newsFiltersEl.querySelectorAll('.news-filter')
+      .forEach(b => b.classList.toggle('active', b === btn));
+    renderNews();
+  });
+}
+
+buildNewsFilters();
+renderNews();
 
 // ---------- ЗАПУСК ----------
 routeFromHash();
