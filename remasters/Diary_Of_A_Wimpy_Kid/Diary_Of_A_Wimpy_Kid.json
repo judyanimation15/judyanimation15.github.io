@@ -1,0 +1,15 @@
+{
+  "id": "Diary-of-a-Wimpy-Kid",
+  "title": "Diary of a Wimpy Kid",
+  "titleRu": "Дневник слабака",
+  "year": "2010",
+  "country": ["США", "Великобритания"],
+  "genres": ["Драма", "Комедия", "Семейный"],
+  "director": ["Тор Фройденталь"],
+  "actors": ["Закари Гордан", "Роберт Капрон", "Рэйчел Харрис", "Стив Зан", "Коннор Филдинг", "Оуэн Филдинг", "Девон Бостик", "Хлоя Грейс Морец", "Каран Брэр", "Грэйсон Расселл"],
+  "description": "Экранизация популярной серии книг Джеффа Кинни, повествующей о приключениях вполне себе среднего ученика такой же средней школы, Грега Хеффли и его лучшего друга Роули Джефферсона.",
+  "poster": "Diary_Of_A_Wimpy_Kid_Poster.webp",
+  "screenshots": ["Diary_Of_A_Wimpy_Kid_1.png", "Diary_Of_A_Wimpy_Kid_2.png", "Diary_Of_A_Wimpy_Kid_3.png", "Diary_Of_A_Wimpy_Kid_4.png"],
+  "rutracker": "",
+  "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1897163"
+}

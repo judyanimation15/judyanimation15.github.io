@@ -1,0 +1,15 @@
+{
+  "id": "The-Great-Mouse-Detective",
+  "title": "The Great Mouse Detective",
+  "titleRu": "Великий мышиный сыщик",
+  "year": "1986",
+  "country": ["США"],
+  "genres": ["Мультфильм", "Мюзикл", "Детектив", "Приключения", "Семейный"],
+  "director": ["Рон Клементс", "Барни Мэттинсон", "Дэвид Миченер"],
+  "actors": ["Винсент Прайс", "Бэрри Ингэм", "Вэл Бэттин", "Сюзанна Полащек", "Кэнди Кандидо", "Диана Чесни", "Ив Бреннер", "Алан Янг", "Бэзил Рэтбоун", "Лори Майн"],
+  "description": "Оливия обращается за помощью к Базилю с Бэйкер-стрит. Она просит найти исчезнувшего отца. Базиль, его друг и соратник доктор Доусон, а также пес Тоби берутся за расследование. Следы ведут к профессору Ратигану, крупному преступнику, которому Базилю и придется противостоять.",
+  "poster": "The_Great_Mouse_Detective_Poster.webp",
+  "screenshots": ["The_Great_Mouse_Detective_1.png", "The_Great_Mouse_Detective_2.png", "The_Great_Mouse_Detective_3.png", "The_Great_Mouse_Detective_4.png"],
+  "rutracker": "",
+  "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1892792"
+}

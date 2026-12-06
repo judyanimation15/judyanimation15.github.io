@@ -1,0 +1,15 @@
+{
+  "id": "Toy-Story-Toons-Small-Fry",
+  "title": "Toy Story Toons: Small Fry",
+  "titleRu": "История игрушек: Самозванец",
+  "year": "2011",
+  "country": ["США"],
+  "genres": ["Мультфильм", "Короткометражка", "Фэнтези", "Комедия", "Семейный"],
+  "director": ["Энгус МакЛэйн"],
+  "actors": ["Том Хэнкс", "Тим Аллен", "Джон Ратценбергер", "Уоллес Шоун", "Джоан Кьюсак", "Эстель Харрис", "Дон Риклз", "Джейн Линч", "Тедди Ньютон", "Эмили Хан"],
+  "description": "История о том, как игрушечного космонавта Базза берет в заложники его миниатюрная копия. Согласно сюжету, уменьшенная версия Базза прилагалась в качестве бонуса к детским обедам в некой закусочной.",
+  "poster": "Toy_Story_Toons_Small_Fry_Poster.webp",
+  "screenshots": ["Toy_Story_Toons_Small_Fry_1.png", "Toy_Story_Toons_Small_Fry_2.png", "Toy_Story_Toons_Small_Fry_3.png", "Toy_Story_Toons_Small_Fry_4.png"],
+  "rutracker": "",
+  "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1891122"
+}
