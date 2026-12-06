@@ -317,6 +317,8 @@
 }
 
 .movie-trackers {
+  display: flex;
+  gap: 10px;
   padding: 20px 0 20px;
 }
 
@@ -877,6 +879,10 @@
     width: 100%;
     justify-content: center;
     margin-bottom: 16px;
+  }
+
+  .movie-trackers {
+    flex-direction: column;
   }
 }
 

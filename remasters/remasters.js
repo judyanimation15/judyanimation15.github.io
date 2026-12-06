@@ -161,7 +161,7 @@ const remastersData = [
       "remasters/Asterix_And_Obelix_Vs_Cesar/Asterix_And_Obelix_Vs_Cesar_3.png",
       "remasters/Asterix_And_Obelix_Vs_Cesar/Asterix_And_Obelix_Vs_Cesar_4.png"
     ],
-    "rutracker": "",
+    "rutracker": "https://rutracker.org/forum/viewtopic.php?t=6618101",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1751661"
   },
   {
@@ -1027,7 +1027,7 @@ const remastersData = [
       "remasters/The_Great_Mouse_Detective/The_Great_Mouse_Detective_3.png",
       "remasters/The_Great_Mouse_Detective/The_Great_Mouse_Detective_4.png"
     ],
-    "rutracker": "",
+    "rutracker": "https://rutracker.org/forum/viewtopic.php?t=6916598",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1892792"
   },
   {

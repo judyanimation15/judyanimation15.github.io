@@ -614,7 +614,7 @@ body.light .theme-toggle .icon-moon { display: none; }
   font-size: 15px;
   line-height: 1.6;
   max-width: 360px;
-  margin: 0 auto 6px;
+  margin: 16px auto 6px;
 }
 
 .contact-grid {
