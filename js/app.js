@@ -1,5 +1,6 @@
 /* =====================================================
 pixarincparr — главная логика сайта
+Данные берутся из remasters/remasters.js (глобальный массив remastersData)
 ===================================================== */
 (function () {
 'use strict';
@@ -38,78 +39,40 @@ async function copyText(text) {
 }
 
 // ---------- ГЛОБАЛЬНЫЙ МАССИВ ДАННЫХ ----------
-let remastersData = [];
+// remastersData приходит из remasters/remasters.js
+// (подключён в index.html перед этим файлом)
 
-// ---------- РАБОТА С ПУТЯМИ К КАРТИНКАМ ----------
-// Извлекаем базовую директорию из пути к JSON
-// remasters/A_Bugs_Life/A_Bugs_Life.json → remasters/A_Bugs_Life/
-function getBaseDir(jsonPath) {
-  const parts = jsonPath.split('/');
-  parts.pop();
-  return parts.join('/') + '/';
-}
-
-// Склейка базовой директории с именем файла
-// Если путь уже содержит '/' — оставляем как есть (обратная совместимость)
-function resolvePath(base, filename) {
-  if (!filename) return '';
-  if (filename.includes('/')) return filename;
-  return base + filename;
-}
-
-// ---------- ЗАГРУЗКА ДАННЫХ ИЗ JSON ----------
-async function loadMoviesData() {
-  try {
-    const indexRes = await fetch('remasters/index.json');
-    if (!indexRes.ok) throw new Error('Не удалось загрузить index.json');
-    const paths = await indexRes.json();
-
-    const movies = await Promise.all(
-      paths.map(async (path) => {
-        try {
-          const res = await fetch(path);
-          if (!res.ok) throw new Error(`Не удалось загрузить ${path}`);
-          const movie = await res.json();
-          const base = getBaseDir(path);
-
-          // Очистка пробелов
-          movie.id = movie.id.trim();
-          movie.title = movie.title.trim();
-          movie.titleRu = movie.titleRu.trim();
-          movie.year = movie.year.trim();
-          movie.description = movie.description.trim();
-          movie.country = movie.country.map(c => c.trim());
-          movie.genres = movie.genres.map(g => g.trim());
-          movie.director = movie.director.map(d => d.trim());
-          movie.actors = movie.actors.map(a => a.trim());
-          if (movie.rutracker) movie.rutracker = movie.rutracker.trim();
-          if (movie.nnmclub) movie.nnmclub = movie.nnmclub.trim();
-
-          // Склейка путей к картинкам с базовой директорией
-          movie.poster = resolvePath(base, movie.poster.trim());
-          movie.screenshots = movie.screenshots.map(s => resolvePath(base, s.trim()));
-
-          return movie;
-        } catch (err) {
-          console.error(`Ошибка загрузки ${path}:`, err);
-          return null;
-        }
-      })
-    );
-
-    remastersData = movies.filter(Boolean);
-
-    initFilters();
-    render(remastersData);
-    updateFiltersBadge();
-
-  } catch (err) {
-    console.error('Ошибка загрузки данных фильмов:', err);
+// ---------- ЗАГРУЗКА ДАННЫХ ИЗ remasters.js ----------
+function loadMoviesData() {
+  if (typeof remastersData === 'undefined' || !Array.isArray(remastersData)) {
+    console.error('remastersData не найден. Подключён ли remasters/remasters.js?');
     if (emptyEl) {
       emptyEl.style.display = 'block';
       emptyEl.innerHTML = '<div class="remaster-empty-icon">⚠️</div><p>Не удалось загрузить каталог фильмов</p>';
     }
+    return;
   }
+
+  // Нормализация полей (убираем лишние пробелы)
+  remastersData.forEach(movie => {
+    movie.id = movie.id.trim();
+    movie.title = movie.title.trim();
+    movie.titleRu = movie.titleRu.trim();
+    movie.year = movie.year.trim();
+    movie.description = movie.description.trim();
+    movie.country = movie.country.map(c => c.trim());
+    movie.genres = movie.genres.map(g => g.trim());
+    movie.director = movie.director.map(d => d.trim());
+    movie.actors = movie.actors.map(a => a.trim());
+    if (movie.rutracker) movie.rutracker = movie.rutracker.trim();
+    if (movie.nnmclub) movie.nnmclub = movie.nnmclub.trim();
+    movie.poster = movie.poster.trim();
+    movie.screenshots = movie.screenshots.map(s => s.trim());
+  });
+
+  initFilters();
+  render(remastersData);
+  updateFiltersBadge();
 }
 
 // ---------- ТЕМА ----------
@@ -268,6 +231,9 @@ function fillCustomSelect(filterName, values, placeholder) {
   const optionsEl = wrapper.querySelector('.custom-select-options');
   const trigger = wrapper.querySelector('.custom-select-trigger');
   const valueEl = wrapper.querySelector('.custom-select-value');
+
+  // очистка на случай повторной инициализации
+  optionsEl.innerHTML = '';
 
   const unique = [...new Set(values.filter(Boolean))].sort((a, b) => a.localeCompare(b, 'ru'));
 

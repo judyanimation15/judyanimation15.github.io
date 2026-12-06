@@ -1,3 +1,7 @@
+/* =====================================================
+pixarincparr — страница фильма
+Данные берутся из remasters/remasters.js (глобальный массив remastersData)
+===================================================== */
 (function () {
 'use strict';
 
@@ -29,80 +33,44 @@ burger?.addEventListener('click', () => {
   navLinks?.classList.toggle('open');
 });
 
-// ---------- Работа с путями ----------
-function getBaseDir(jsonPath) {
-  const parts = jsonPath.split('/');
-  parts.pop();
-  return parts.join('/') + '/';
-}
-
-function resolvePath(base, filename) {
-  if (!filename) return '';
-  if (filename.includes('/')) return filename;
-  return base + filename;
-}
-
-// Поиск пути к JSON по id фильма
-// id "A-Bugs-Life" → файл "A_Bugs_Life.json"
-function findMoviePath(paths, id) {
-  const norm = s => s.toLowerCase().replace(/[-\s]/g, '_');
-  const target = norm(id);
-  return paths.find(path => {
-    const fileName = path.split('/').pop().replace('.json', '');
-    return norm(fileName) === target;
-  });
-}
-
 // ---------- Рендер фильма ----------
 const params = new URLSearchParams(location.search);
 const id = params.get('id');
 const root = document.getElementById('movie-content');
 
-async function loadAndRenderMovie() {
+function loadAndRenderMovie() {
   if (!id) {
     showNotFound();
     return;
   }
 
-  try {
-    const indexRes = await fetch('remasters/index.json');
-    if (!indexRes.ok) throw new Error('Не удалось загрузить index.json');
-    const paths = await indexRes.json();
-
-    const moviePath = findMoviePath(paths, id);
-    if (!moviePath) {
-      showNotFound();
-      return;
-    }
-
-    const movieRes = await fetch(moviePath);
-    if (!movieRes.ok) throw new Error(`Не удалось загрузить ${moviePath}`);
-    const movie = await movieRes.json();
-    const base = getBaseDir(moviePath);
-
-    // Очистка пробелов
-    movie.id = movie.id.trim();
-    movie.title = movie.title.trim();
-    movie.titleRu = movie.titleRu.trim();
-    movie.year = movie.year.trim();
-    movie.description = movie.description.trim();
-    movie.country = movie.country.map(c => c.trim());
-    movie.genres = movie.genres.map(g => g.trim());
-    movie.director = movie.director.map(d => d.trim());
-    movie.actors = movie.actors.map(a => a.trim());
-    if (movie.rutracker) movie.rutracker = movie.rutracker.trim();
-    if (movie.nnmclub) movie.nnmclub = movie.nnmclub.trim();
-
-    // Склейка путей к картинкам
-    movie.poster = resolvePath(base, movie.poster.trim());
-    movie.screenshots = movie.screenshots.map(s => resolvePath(base, s.trim()));
-
-    renderMovie(movie);
-
-  } catch (err) {
-    console.error('Ошибка загрузки фильма:', err);
+  if (typeof remastersData === 'undefined' || !Array.isArray(remastersData)) {
+    console.error('remastersData не найден. Подключён ли remasters/remasters.js?');
     showNotFound();
+    return;
   }
+
+  const movie = remastersData.find(m => m.id === id);
+  if (!movie) {
+    showNotFound();
+    return;
+  }
+
+  // Нормализация (на случай пробелов в данных)
+  movie.title = movie.title.trim();
+  movie.titleRu = movie.titleRu.trim();
+  movie.year = movie.year.trim();
+  movie.description = movie.description.trim();
+  movie.country = movie.country.map(c => c.trim());
+  movie.genres = movie.genres.map(g => g.trim());
+  movie.director = movie.director.map(d => d.trim());
+  movie.actors = movie.actors.map(a => a.trim());
+  if (movie.rutracker) movie.rutracker = movie.rutracker.trim();
+  if (movie.nnmclub) movie.nnmclub = movie.nnmclub.trim();
+  movie.poster = movie.poster.trim();
+  movie.screenshots = movie.screenshots.map(s => s.trim());
+
+  renderMovie(movie);
 }
 
 function showNotFound() {

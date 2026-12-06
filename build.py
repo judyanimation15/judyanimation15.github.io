@@ -1,55 +1,80 @@
 import json
-import os
 import sys
 from pathlib import Path
+
+
+def resolve_path(base: str, filename: str) -> str:
+    """Если путь относительный — приклеиваем базовую папку."""
+    if not filename:
+        return ""
+    filename = filename.strip()
+    if "/" in filename or "\\" in filename:
+        return filename  # уже полный путь — не трогаем
+    return base + filename
+
 
 def main():
     script_dir = Path(__file__).parent.resolve()
     remasters_dir = script_dir / "remasters"
-    index_file = remasters_dir / "index.json"
+    output_file = remasters_dir / "remasters.js"
 
     if not remasters_dir.exists():
         print(f"❌ Папка не найдена: {remasters_dir}")
         sys.exit(1)
 
-    if not remasters_dir.is_dir():
-        print(f"❌ {remasters_dir} — не директория")
-        sys.exit(1)
+    json_files = sorted(
+        p for p in remasters_dir.rglob("*.json")
+        if p.is_file() and p.name != "index.json"
+    )
 
-    # Собираем пути к JSON-файлам
-    json_paths = []
-    missing = []
+    if not json_files:
+        print(f"⚠️  В {remasters_dir} не найдено ни одного .json")
+        return
 
-    # Перебираем только подпапки (не файлы в корне remasters)
-    for folder in sorted(remasters_dir.iterdir()):
-        if not folder.is_dir():
-            continue
+    items = []
+    errors = []
 
-        # Ожидаемый JSON: имя папки + .json
-        expected_json = folder / f"{folder.name}.json"
+    for json_path in json_files:
+        try:
+            with open(json_path, "r", encoding="utf-8") as f:
+                data = json.load(f)
 
-        if expected_json.exists() and expected_json.is_file():
-            # Путь в формате с прямыми слешами (для URL/fetch)
-            rel_path = f"remasters/{folder.name}/{folder.name}.json"
-            json_paths.append(rel_path)
-        else:
-            missing.append(folder.name)
+            # Базовая директория относительно корня сайта: "remasters/A_Bugs_Life/"
+            base = json_path.parent.relative_to(script_dir).as_posix() + "/"
 
-    # Сортируем список для предсказуемого порядка
-    json_paths.sort()
+            # Склейка постера
+            data["poster"] = resolve_path(base, data.get("poster", ""))
 
-    # Записываем index.json
-    with open(index_file, "w", encoding="utf-8") as f:
-        json.dump(json_paths, f, ensure_ascii=False, indent=2)
+            # Склейка скриншотов
+            shots = data.get("screenshots") or []
+            data["screenshots"] = [resolve_path(base, s) for s in shots]
 
-    # Отчёт
-    print(f"✅ Сгенерирован: {index_file}")
-    print(f"   Найдено фильмов: {len(json_paths)}")
+            items.append(data)
+            print(f"✅ {json_path.relative_to(script_dir)}")
+        except json.JSONDecodeError as e:
+            errors.append((json_path, f"Ошибка JSON: {e}"))
+        except Exception as e:
+            errors.append((json_path, f"Ошибка: {e}"))
 
-    if missing:
-        print(f"\n⚠️  Папки без JSON-файла ({len(missing)}):")
-        for name in missing:
-            print(f"   - {name}  (ожидается: {name}/{name}.json)")
+    items.sort(key=lambda x: (x.get("id") or x.get("title") or "").lower())
+
+    body = ",\n".join(
+        "  " + json.dumps(item, ensure_ascii=False, indent=2).replace("\n", "\n  ")
+        for item in items
+    )
+    js_content = f"const remastersData = [\n{body}\n];\n"
+
+    with open(output_file, "w", encoding="utf-8") as f:
+        f.write(js_content)
+
+    print()
+    print(f"📦 Записано: {output_file}")
+    print(f"   Фильмов: {len(items)}")
+    if errors:
+        print(f"\n❌ Ошибки ({len(errors)}):")
+        for path, msg in errors:
+            print(f"   - {path.relative_to(script_dir)}: {msg}")
+
 
 if __name__ == "__main__":
     main()
