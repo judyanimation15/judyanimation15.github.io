@@ -792,7 +792,8 @@ body.light .theme-toggle .icon-moon { display: none; }
 /* ---------- СЧЁТЧИК КАРТОЧЕК ---------- */
 .remaster-count {
   display: inline-flex;
-  align-items: baseline;
+  align-items: center;
+  height: 42px;
   gap: 6px;
   padding: 8px 14px;
   border-radius: 12px;
