@@ -1115,24 +1115,26 @@
   }
 }
 
-/* На мобильных — компактная кнопка с иконкой и видимым выбранным значением */
+/* На мобильных — только иконка (текст скрыт) */
 @media (max-width: 560px) {
   .sort-select {
-    width: 150px;
+    width: auto;
   }
   .sort-select .custom-select-trigger {
-    padding: 0 10px;
-    gap: 6px;
+    padding: 0 8px;
+    gap: 4px;
+    justify-content: center;
   }
   .sort-select .custom-select-value {
-    font-size: 12px;
+    display: none;
   }
   .sort-select .sort-icon {
-    width: 16px;
-    height: 16px;
+    width: 18px;
+    height: 18px;
   }
   .sort-select .custom-select-arrow {
-    width: 14px;
-    height: 14px;
+    width: 12px;
+    height: 12px;
+    margin-left: 0;
   }
 }
