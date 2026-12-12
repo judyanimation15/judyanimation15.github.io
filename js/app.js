@@ -72,7 +72,8 @@ function loadMoviesData() {
   });
 
   initFilters();
-  render(remastersData);
+  initSort();
+  applyFilters();
   updateFiltersBadge();
 }
 
@@ -301,19 +302,97 @@ function resetCustomSelect(filterName) {
   });
 }
 
+// =====================================================
+// СОРТИРОВКА
+// =====================================================
+const SORT_OPTIONS = [
+  { value: 'default',    label: 'По умолчанию' },
+  { value: 'title-asc',  label: 'Название А→Я' },
+  { value: 'title-desc', label: 'Название Я→А' },
+  { value: 'year-desc',  label: 'Год: новые' },
+  { value: 'year-asc',   label: 'Год: старые' },
+];
+
+let currentSort = localStorage.getItem('sort') || 'default';
+if (!SORT_OPTIONS.some(o => o.value === currentSort)) {
+  currentSort = 'default';
+  localStorage.setItem('sort', currentSort);
+}
+
+function initSort() {
+  const wrapper = document.querySelector('.custom-select[data-sort="sort"]');
+  if (!wrapper) return;
+
+  const optionsEl = wrapper.querySelector('.custom-select-options');
+  const trigger   = wrapper.querySelector('.custom-select-trigger');
+  const valueEl   = wrapper.querySelector('.custom-select-value');
+
+  optionsEl.innerHTML = '';
+
+  SORT_OPTIONS.forEach(opt => {
+    const el = document.createElement('div');
+    el.className = 'custom-option' + (opt.value === currentSort ? ' selected' : '');
+    el.dataset.value = opt.value;
+    el.textContent = opt.label;
+    optionsEl.appendChild(el);
+  });
+
+  const current = SORT_OPTIONS.find(o => o.value === currentSort) || SORT_OPTIONS[0];
+  valueEl.textContent = current.label;
+
+  trigger.addEventListener('click', (e) => {
+    e.stopPropagation();
+    document.querySelectorAll('.custom-select.open').forEach(s => {
+      if (s !== wrapper) s.classList.remove('open');
+    });
+    wrapper.classList.toggle('open');
+  });
+
+  optionsEl.addEventListener('click', (e) => {
+    const opt = e.target.closest('.custom-option');
+    if (!opt) return;
+    e.stopPropagation();
+    optionsEl.querySelectorAll('.custom-option').forEach(o => o.classList.remove('selected'));
+    opt.classList.add('selected');
+    valueEl.textContent = opt.textContent;
+    currentSort = opt.dataset.value;
+    localStorage.setItem('sort', currentSort);
+    wrapper.classList.remove('open');
+    applyFilters();
+  });
+}
+
+function sortList(list) {
+  const arr = [...list];
+  switch (currentSort) {
+    case 'title-asc':
+      return arr.sort((a, b) => a.titleRu.localeCompare(b.titleRu, 'ru'));
+    case 'title-desc':
+      return arr.sort((a, b) => b.titleRu.localeCompare(a.titleRu, 'ru'));
+    case 'year-desc':
+      return arr.sort((a, b) => b.year.localeCompare(a.year, 'ru'));
+    case 'year-asc':
+      return arr.sort((a, b) => a.year.localeCompare(b.year, 'ru'));
+    default:
+      return arr;
+  }
+}
+
 function applyFilters() {
   const q       = ($('#f-search')?.value || '').toLowerCase().trim();
   const year    = getCustomSelectValue('year');
   const genre   = getCustomSelectValue('genre');
   const country = getCustomSelectValue('country');
 
-  const filtered = remastersData.filter(m => {
+  let filtered = remastersData.filter(m => {
     if (q && !(m.titleRu + ' ' + m.title).toLowerCase().includes(q)) return false;
     if (year    && m.year    !== year)    return false;
     if (genre   && !m.genres.includes(genre))    return false;
     if (country && !m.country.includes(country)) return false;
     return true;
   });
+
+  filtered = sortList(filtered);
 
   render(filtered);
   updateFiltersBadge();

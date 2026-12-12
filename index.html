@@ -116,6 +116,23 @@
         <span class="count-label">фильмов</span>
       </div>
       <div class="toolbar-right">
+
+        <!-- НОВОЕ: сортировка -->
+        <div class="custom-select sort-select" data-sort="sort">
+          <div class="custom-select-trigger" aria-haspopup="listbox" aria-expanded="false">
+            <svg class="sort-icon" viewBox="0 0 24 24">
+              <line x1="4" y1="6" x2="20" y2="6"/>
+              <line x1="4" y1="12" x2="14" y2="12"/>
+              <line x1="4" y1="18" x2="9" y2="18"/>
+              <polyline points="17 15 20 18 23 15"/>
+              <line x1="20" y1="9" x2="20" y2="18"/>
+            </svg>
+            <span class="custom-select-value">По умолчанию</span>
+            <svg class="custom-select-arrow" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+          <div class="custom-select-options" role="listbox"></div>
+        </div>
+
         <div class="view-switch">
           <button class="view-btn" data-view="list" title="Список">
             <svg viewBox="0 0 24 24"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>

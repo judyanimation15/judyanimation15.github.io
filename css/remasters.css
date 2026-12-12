@@ -1060,3 +1060,79 @@
   padding: 40px 20px;
   color: var(--muted-2);
 }
+
+/* =====================================================
+СОРТИРОВКА КАТАЛОГА
+===================================================== */
+.sort-select {
+  width: 200px;
+  flex-shrink: 0;
+}
+
+.sort-select .custom-select-trigger {
+  height: 42px;
+  padding: 0 12px;
+  border-radius: 12px;
+  background: var(--card);
+  box-shadow: var(--shadow);
+  gap: 8px;
+}
+
+/* Иконка сортировки слева */
+.sort-select .sort-icon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  stroke: var(--accent);
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.sort-select .custom-select-value {
+  font-size: 13.5px;
+  font-weight: 600;
+  flex: 1;
+}
+
+.sort-select .custom-select-arrow {
+  margin-left: 0;
+}
+
+.sort-select .custom-select-options {
+  min-width: 100%;
+  width: max-content;
+  max-width: 260px;
+}
+
+@media (max-width: 760px) {
+  .sort-select {
+    width: 170px;
+  }
+  .sort-select .custom-select-value {
+    font-size: 12.5px;
+  }
+}
+
+/* На мобильных — компактная кнопка с иконкой и видимым выбранным значением */
+@media (max-width: 560px) {
+  .sort-select {
+    width: 150px;
+  }
+  .sort-select .custom-select-trigger {
+    padding: 0 10px;
+    gap: 6px;
+  }
+  .sort-select .custom-select-value {
+    font-size: 12px;
+  }
+  .sort-select .sort-icon {
+    width: 16px;
+    height: 16px;
+  }
+  .sort-select .custom-select-arrow {
+    width: 14px;
+    height: 14px;
+  }
+}
