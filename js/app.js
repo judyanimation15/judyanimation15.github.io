@@ -39,10 +39,6 @@ async function copyText(text) {
   }
 }
 
-// ---------- ГЛОБАЛЬНЫЙ МАССИВ ДАННЫХ ----------
-// remastersData приходит из remasters/remasters.js
-// (подключён в index.html перед этим файлом)
-
 // ---------- ЗАГРУЗКА ДАННЫХ ИЗ remasters.js ----------
 function loadMoviesData() {
   if (typeof remastersData === 'undefined' || !Array.isArray(remastersData)) {
@@ -234,7 +230,6 @@ function fillCustomSelect(filterName, values, placeholder) {
   const trigger = wrapper.querySelector('.custom-select-trigger');
   const valueEl = wrapper.querySelector('.custom-select-value');
 
-  // очистка на случай повторной инициализации
   optionsEl.innerHTML = '';
 
   const unique = [...new Set(values.filter(Boolean))].sort((a, b) => a.localeCompare(b, 'ru'));
@@ -472,19 +467,33 @@ function newsCardHTML(n) {
   const dateStr = new Date(n.date).toLocaleDateString('ru-RU', {
     day: 'numeric', month: 'long', year: 'numeric'
   });
-  return `<article class="news-card" id="news-${esc(n.id)}">
-    <div class="news-card-head">
-      <time class="news-date" datetime="${esc(n.date)}">${esc(dateStr)}</time>
-      ${n.tags?.length
-        ? `<div class="news-tags">${n.tags.map(t =>
-            `<span class="news-tag">${esc(t)}</span>`).join('')}</div>`
+
+  // Блок картинки (если указана в news.js)
+  const imageBlock = n.image
+    ? `<div class="news-image">
+         <img src="remasters/${esc(n.image)}"
+              alt="${esc(n.title)}"
+              loading="lazy"
+              decoding="async">
+       </div>`
+    : '';
+
+  return `<article class="news-card${n.image ? ' has-image' : ''}" id="news-${esc(n.id)}">
+    ${imageBlock}
+    <div class="news-content">
+      <div class="news-card-head">
+        <time class="news-date" datetime="${esc(n.date)}">${esc(dateStr)}</time>
+        ${n.tags?.length
+          ? `<div class="news-tags">${n.tags.map(t =>
+              `<span class="news-tag">${esc(t)}</span>`).join('')}</div>`
+          : ''}
+      </div>
+      <h3 class="news-title">${esc(n.title)}</h3>
+      <p class="news-text">${esc(n.text)}</p>
+      ${n.link
+        ? `<a class="btn btn-more news-link" href="${esc(n.link)}">${esc(n.linkText || 'Подробнее')}</a>`
         : ''}
     </div>
-    <h3 class="news-title">${esc(n.title)}</h3>
-    <p class="news-text">${esc(n.text)}</p>
-    ${n.link
-      ? `<a class="btn btn-more news-link" href="${esc(n.link)}">${esc(n.linkText || 'Подробнее')}</a>`
-      : ''}
   </article>`;
 }
 

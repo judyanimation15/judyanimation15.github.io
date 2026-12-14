@@ -5,6 +5,7 @@ const newsData = [
     title: "Запуска сайта",
     text: "Запуска сайта",
     tags: ["Сайт"],
+    image: "images/news/start.webp",   // путь относительно remasters/news.js
     //link: "movie.html?id=A-Bugs-Life",
     //linkText: "Смотреть фильм"
   },
@@ -14,6 +15,7 @@ const newsData = [
     title: "Эпик",
     text: "Новый ремастер уже на трекерах. Приятного просмотра!",
     tags: ["ремастер"],
+    image: "images/news/epic.webp",    // путь относительно remasters/news.js
     link: "movie.html?id=Epic",
     linkText: "Подробнее"
   },

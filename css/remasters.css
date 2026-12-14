@@ -26,7 +26,6 @@
   box-shadow: 0 16px 34px -16px rgba(139,92,246,.55);
 }
 
-/* ---------- Постер ---------- */
 .remaster-poster {
   width: 100px;
   height: 150px;
@@ -51,7 +50,6 @@
   transform: scale(1.05);
 }
 
-/* ---------- Информация ---------- */
 .remaster-info {
   flex: 1;
   min-width: 0;
@@ -118,7 +116,6 @@
   margin-bottom: 12px;
 }
 
-/* ---------- Кнопки ---------- */
 .remaster-actions {
   display: flex;
   gap: 8px;
@@ -261,7 +258,6 @@
   animation: sectionIn .35s ease both;
 }
 
-/* Кнопка "К каталогу" под шапкой слева */
 .movie-back {
   display: inline-flex;
   align-items: center;
@@ -271,7 +267,6 @@
   font-size: 14px;
   font-weight: 600;
   color: var(--muted-2);
-  
   border-radius: 12px;
   text-decoration: none;
   transition: .2s;
@@ -351,21 +346,9 @@
 }
 
 .movie-desc span { font-weight: bold; }
-
-.movie-director {
-  line-height: 2.6;
-  color: var(--muted-2);
-}
-
+.movie-director { line-height: 2.6; color: var(--muted-2); }
 .movie-director span { font-weight: bold; }
-
-.movie-actors {
-  color: var(--muted-2);
-  font-size: 14.5px;
-  line-height: 1.6;
-  margin: 12px 0 12px;
-}
-
+.movie-actors { color: var(--muted-2); font-size: 14.5px; line-height: 1.6; margin: 12px 0 12px; }
 .movie-actors span { font-weight: bold; }
 
 .movie-shots-title {
@@ -405,14 +388,115 @@
 }
 
 /* =====================================================
-ТУЛБАР + КНОПКА ФИЛЬТРОВ
+ТУЛБАР + КНОПКА ФИЛЬТРОВ + ВИД
 ===================================================== */
+.remaster-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.remaster-count {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--muted-2);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.count-num {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--text);
+}
+
 .toolbar-right {
   display: flex;
   align-items: center;
   gap: 10px;
 }
 
+/* --- Сортировка --- */
+.sort-select {
+  width: 160px;
+}
+.sort-select .sort-icon {
+  width: 16px;
+  height: 16px;
+  stroke: var(--muted-2);
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  margin-right: 8px;
+  flex-shrink: 0;
+}
+.sort-select .custom-select-trigger {
+  height: 42px;
+  padding: 0 12px;
+  background: var(--card);
+  border-color: var(--field-border);
+  box-shadow: var(--shadow);
+  font-size: 13.5px;
+}
+.sort-select .custom-select-value {
+  flex: 1;
+  text-align: left;
+}
+
+/* --- Переключатель вид (список/сетка) --- */
+.view-switch {
+  display: flex;
+  gap: 2px;
+  background: var(--card);
+  border: 1px solid var(--field-border);
+  border-radius: 12px;
+  padding: 3px;
+  height: 42px;
+  box-shadow: var(--shadow);
+}
+
+.view-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  border: none;
+  background: transparent;
+  color: var(--muted-2);
+  cursor: pointer;
+  transition: .2s;
+}
+
+.view-btn svg {
+  width: 16px;
+  height: 16px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.view-btn:hover {
+  color: var(--text);
+  background: var(--field-bg);
+}
+
+.view-btn.active {
+  color: var(--accent);
+  background: var(--field-bg);
+  box-shadow: 0 2px 5px rgba(0,0,0,.2);
+}
+
+/* --- Фильтры --- */
 .filters-toggle {
   display: inline-flex;
   align-items: center;
@@ -805,19 +889,10 @@
   transform: translateY(0);
 }
 
-.custom-select-options::-webkit-scrollbar {
-  width: 6px;
-}
-.custom-select-options::-webkit-scrollbar-track {
-  background: transparent;
-}
-.custom-select-options::-webkit-scrollbar-thumb {
-  background: var(--field-border);
-  border-radius: 3px;
-}
-.custom-select-options::-webkit-scrollbar-thumb:hover {
-  background: var(--accent);
-}
+.custom-select-options::-webkit-scrollbar { width: 6px; }
+.custom-select-options::-webkit-scrollbar-track { background: transparent; }
+.custom-select-options::-webkit-scrollbar-thumb { background: var(--field-border); border-radius: 3px; }
+.custom-select-options::-webkit-scrollbar-thumb:hover { background: var(--accent); }
 
 .custom-option {
   padding: 9px 12px;
@@ -940,7 +1015,7 @@
 }
 
 /* =====================================================
-НОВОСТИ
+НОВОСТИ (КАРТОЧКИ С КАРТИНКОЙ)
 ===================================================== */
 .news-header {
   display: flex;
@@ -963,30 +1038,6 @@
   gap: 6px;
 }
 
-.news-filter {
-  padding: 5px 12px;
-  font-size: 12.5px;
-  font-weight: 600;
-  font-family: inherit;
-  color: var(--muted-2);
-  background: var(--card);
-  border: 1px solid var(--field-border);
-  border-radius: 20px;
-  cursor: pointer;
-  transition: .2s;
-}
-
-.news-filter:hover {
-  color: var(--text);
-  border-color: var(--accent);
-}
-
-.news-filter.active {
-  color: #fff;
-  background: var(--accent);
-  border-color: var(--accent);
-}
-
 .news-list {
   display: flex;
   flex-direction: column;
@@ -994,30 +1045,78 @@
 }
 
 .news-card {
+  display: flex;
+  gap: 16px;
+  align-items: stretch;
   background: var(--card);
   border: 1px solid var(--field-border);
   border-radius: 16px;
-  padding: 16px 18px;
+  padding: 14px;
   box-shadow: var(--shadow);
   transition: .25s;
 }
 
 .news-card:hover {
   border-color: var(--accent);
+  box-shadow: 0 16px 34px -16px rgba(139,92,246,.55);
+}
+
+.news-image {
+  width: 160px;
+  height: 110px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--card-hover);
+  border: 1px solid var(--field-border);
+}
+
+.news-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: .3s;
+}
+
+.news-card:hover .news-image img {
+  transform: scale(1.05);
+}
+
+.news-content {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
 }
 
 .news-card-head {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 10px;
-  margin-bottom: 8px;
+  gap: 8px;
+  margin-bottom: 6px;
 }
 
 .news-date {
   font-size: 12px;
   font-weight: 600;
   color: var(--muted-2);
+}
+
+.news-title {
+  font-size: 16.5px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 6px;
+  color: var(--text);
+}
+
+.news-text {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--muted-2);
+  margin-bottom: 10px;
 }
 
 .news-tags {
@@ -1027,114 +1126,38 @@
 }
 
 .news-tag {
-  font-size: 10.5px;
-  font-weight: 700;
-  padding: 2px 8px;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 8px;
   border-radius: 6px;
-  color: var(--accent);
-  background: rgba(139,92,246,.12);
-  border: 1px solid rgba(139,92,246,.35);
-}
-
-.news-title {
-  font-size: 17px;
-  font-weight: 700;
-  margin: 0 0 8px;
-  color: var(--text);
-}
-
-.news-text {
-  font-size: 14px;
-  line-height: 1.55;
+  background: var(--field-bg);
+  border: 1px solid var(--field-border);
   color: var(--muted-2);
-  margin: 0 0 12px;
-  white-space: pre-line;
 }
 
 .news-link {
-  margin-top: 4px;
+  margin-top: auto;
+  align-self: flex-start;
 }
 
-.news-empty {
-  text-align: center;
-  padding: 40px 20px;
-  color: var(--muted-2);
+.news-card:not(.has-image) .news-content {
+  width: 100%;
 }
 
-/* =====================================================
-СОРТИРОВКА КАТАЛОГА
-===================================================== */
-.sort-select {
-  width: 200px;
-  flex-shrink: 0;
-}
-
-.sort-select .custom-select-trigger {
-  height: 42px;
-  padding: 0 12px;
-  border-radius: 12px;
-  background: var(--card);
-  box-shadow: var(--shadow);
-  gap: 8px;
-}
-
-/* Иконка сортировки слева */
-.sort-select .sort-icon {
-  width: 16px;
-  height: 16px;
-  flex-shrink: 0;
-  stroke: var(--accent);
-  fill: none;
-  stroke-width: 2;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.sort-select .custom-select-value {
-  font-size: 13.5px;
-  font-weight: 600;
-  flex: 1;
-}
-
-.sort-select .custom-select-arrow {
-  margin-left: 0;
-}
-
-.sort-select .custom-select-options {
-  min-width: 100%;
-  width: max-content;
-  max-width: 260px;
-}
-
-@media (max-width: 760px) {
-  .sort-select {
-    width: 170px;
+@media (max-width: 600px) {
+  .news-card {
+    flex-direction: column;
+    gap: 12px;
   }
-  .sort-select .custom-select-value {
-    font-size: 12.5px;
+  .news-image {
+    width: 100%;
+    height: 180px;
   }
-}
-
-/* На мобильных — только иконка (текст скрыт) */
-@media (max-width: 560px) {
-  .sort-select {
-    width: auto;
+  .news-link {
+    width: 100%;
   }
-  .sort-select .custom-select-trigger {
-    padding: 0 8px;
-    gap: 4px;
+  .news-link.btn {
+    width: 100%;
     justify-content: center;
-  }
-  .sort-select .custom-select-value {
-    display: none;
-  }
-  .sort-select .sort-icon {
-    width: 18px;
-    height: 18px;
-  }
-  .sort-select .custom-select-arrow {
-    width: 12px;
-    height: 12px;
-    margin-left: 0;
   }
 }
