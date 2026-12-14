@@ -516,25 +516,19 @@ function applyNewsFilters() {
     return;
   }
 
-  const q     = ($('#nf-search')?.value || '').toLowerCase().trim();
-  const tag   = getNewsFilterValue('news-tag');
-  const year  = getNewsFilterValue('news-year');
-  const month = getNewsFilterValue('news-month');
+  const tag  = getNewsFilterValue('news-tag');
+  const year = getNewsFilterValue('news-year');
 
   let list = newsData.filter(n => {
-    if (q && !((n.title + ' ' + n.text).toLowerCase().includes(q))) return false;
     if (tag && !(n.tags || []).includes(tag)) return false;
     if (year && n.date.slice(0, 4) !== year) return false;
-    if (month && n.date.slice(5, 7) !== month) return false;
     return true;
   });
 
   const arr = [...list];
   switch (newsSort) {
-    case 'date-asc':  arr.sort((a, b) => a.date.localeCompare(b.date)); break;
-    case 'title-asc': arr.sort((a, b) => a.title.localeCompare(b.title, 'ru')); break;
-    case 'title-desc':arr.sort((a, b) => b.title.localeCompare(a.title, 'ru')); break;
-    default:          arr.sort((a, b) => b.date.localeCompare(a.date));
+    case 'date-asc': arr.sort((a, b) => a.date.localeCompare(b.date)); break;
+    default:         arr.sort((a, b) => b.date.localeCompare(a.date));
   }
 
   if (newsCountNum) newsCountNum.textContent = arr.length;
@@ -551,10 +545,8 @@ function applyNewsFilters() {
 
 function updateNewsFiltersBadge() {
   const active = [
-    ($('#nf-search')?.value || '').trim(),
     getNewsFilterValue('news-tag'),
     getNewsFilterValue('news-year'),
-    getNewsFilterValue('news-month'),
   ].filter(Boolean).length;
 
   const badge = $('.news-filters-badge');
@@ -566,59 +558,14 @@ function updateNewsFiltersBadge() {
   btn?.classList.toggle('has-active', active > 0);
 }
 
-function fillNewsMonthSelect(monthNumbers) {
-  const wrapper = document.querySelector('.custom-select[data-filter="news-month"]');
-  if (!wrapper) return;
-  const optionsEl = wrapper.querySelector('.custom-select-options');
-  const trigger   = wrapper.querySelector('.custom-select-trigger');
-  const valueEl   = wrapper.querySelector('.custom-select-value');
-  optionsEl.innerHTML = '';
-
-  const allOpt = document.createElement('div');
-  allOpt.className = 'custom-option placeholder-opt selected';
-  allOpt.dataset.value = '';
-  allOpt.textContent = 'Все месяцы';
-  optionsEl.appendChild(allOpt);
-
-  monthNumbers.forEach(mn => {
-    const label = MONTHS_RU[parseInt(mn, 10) - 1] || mn;
-    const opt = document.createElement('div');
-    opt.className = 'custom-option';
-    opt.dataset.value = mn;
-    opt.textContent = label;
-    optionsEl.appendChild(opt);
-  });
-
-  trigger.addEventListener('click', (e) => {
-    e.stopPropagation();
-    document.querySelectorAll('.custom-select.open').forEach(s => {
-      if (s !== wrapper) s.classList.remove('open');
-    });
-    wrapper.classList.toggle('open');
-  });
-  optionsEl.addEventListener('click', (e) => {
-    const opt = e.target.closest('.custom-option');
-    if (!opt) return;
-    e.stopPropagation();
-    optionsEl.querySelectorAll('.custom-option').forEach(o => o.classList.remove('selected'));
-    opt.classList.add('selected');
-    valueEl.textContent = opt.textContent;
-    valueEl.classList.toggle('placeholder', opt.dataset.value === '');
-    wrapper.classList.remove('open');
-    applyNewsFilters();
-  });
-}
-
 function initNewsSelects() {
   if (typeof newsData === 'undefined' || !Array.isArray(newsData)) return;
 
-  const tags   = [...new Set(newsData.flatMap(n => n.tags || []))].sort();
-  const years  = [...new Set(newsData.map(n => n.date.slice(0, 4)))].sort();
-  const months = [...new Set(newsData.map(n => n.date.slice(5, 7)))].sort();
+  const tags  = [...new Set(newsData.flatMap(n => n.tags || []))].sort();
+  const years = [...new Set(newsData.map(n => n.date.slice(0, 4)))].sort();
 
   fillCustomSelect('news-tag',  tags,  'Все теги');
   fillCustomSelect('news-year', years, 'Все годы');
-  fillNewsMonthSelect(months);
 
   const wrapper = document.querySelector('.custom-select[data-sort="news-sort"]');
   if (wrapper) {
@@ -675,12 +622,9 @@ $('.news-filters-close')?.addEventListener('click', closeNewsFilters);
 newsFiltersOverlay?.addEventListener('click', closeNewsFilters);
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeNewsFilters(); });
 
-$('#nf-search')?.addEventListener('input', applyNewsFilters);
 $('#news-filter-reset')?.addEventListener('click', () => {
-  const s = $('#nf-search'); if (s) s.value = '';
   resetNewsSelect('news-tag');
   resetNewsSelect('news-year');
-  resetNewsSelect('news-month');
   applyNewsFilters();
 });
 

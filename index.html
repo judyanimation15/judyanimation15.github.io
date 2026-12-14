@@ -111,9 +111,9 @@
   <!-- ========== КАТАЛОГ ========== -->
   <section id="section-remasters" class="section">
     <div class="remaster-toolbar">
-      <div class="remaster-count">
+      <div class="remaster-count">   
+        <span class="count-label">Фильмов:</span>
         <span class="count-num">0</span>
-        <span class="count-label">фильмов</span>
       </div>
       <div class="toolbar-right">
 
@@ -168,6 +168,10 @@
     </div>
     <div class="filters-body">
       <div class="filter-group">
+        <label class="filter-label" for="f-search">Поиск</label>
+        <input id="f-search" class="filter-input" type="text" placeholder="Название фильма...">
+      </div>
+      <div class="filter-group">
         <label class="filter-label">Год</label>
         <div class="custom-select" data-filter="year">
           <div class="custom-select-trigger">
@@ -205,11 +209,11 @@
   <section id="section-news" class="section">
     <div class="remaster-toolbar news-toolbar">
       <div class="remaster-count">
+        <span class="count-label">Новостей:</span>
         <span class="count-num news-count-num">0</span>
-        <span class="count-label">новостей</span>
       </div>
       <div class="toolbar-right">
-        <div class="custom-select sort-select" data-sort="news-sort">
+        <div class="custom-select sort-select news-sort-select" data-sort="news-sort">
           <div class="custom-select-trigger" aria-haspopup="listbox" aria-expanded="false">
             <svg class="sort-icon" viewBox="0 0 24 24">
               <line x1="4" y1="6" x2="20" y2="6"/>
@@ -270,7 +274,6 @@
           <div class="custom-select-options"></div>
         </div>
       </div>
-     
       <button id="news-filter-reset" class="filter-reset">Сбросить фильтры</button>
     </div>
   </aside>

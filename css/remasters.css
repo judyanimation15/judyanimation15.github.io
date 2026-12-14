@@ -401,7 +401,7 @@
 
 .remaster-count {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   gap: 6px;
   font-size: 13px;
   color: var(--muted-2);
@@ -1169,4 +1169,47 @@
 
 .news-filters-panel .filters-panel-head h3 {
   color: var(--accent, #7c5cff);
+}
+
+/* ===== Панель фильтров новостей ===== */
+.news-toolbar {
+  margin-bottom: 18px;
+}
+
+.news-filters-panel .filters-panel-head h3 {
+  color: var(--accent, #7c5cff);
+}
+
+/* ===== Сворачивание сортировки в иконку на маленьких экранах ===== */
+@media (max-width: 640px) {
+  .sort-select .custom-select-trigger {
+    padding: 8px;
+    gap: 0;
+  }
+
+  /* Скрываем текст выбранного значения и стрелку */
+  .sort-select .custom-select-value,
+  .sort-select .custom-select-arrow {
+    display: none;
+  }
+
+  /* Иконка сортировки остаётся и становится кнопкой */
+  .sort-select .sort-icon {
+    width: 20px;
+    height: 20px;
+    stroke-width: 2;
+  }
+
+  /* Выпадающий список — на всю ширину экрана, чтобы удобно было тапать */
+  .sort-select .custom-select-options {
+    position: fixed;
+    left: 12px;
+    right: 12px;
+    top: auto;
+    bottom: 12px;
+    width: auto;
+    max-height: 50vh;
+    overflow-y: auto;
+    z-index: 1000;
+  }
 }
