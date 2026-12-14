@@ -5,7 +5,8 @@ const newsData = [
     title: "Запуска сайта",
     text: "Запуска сайта",
     tags: ["Сайт"],
-    //link: "movie.html?id=A-Bugs-Life",
+    image: "news/start-cover.webp"
+    //link:  "movie.html?id=A-Bugs-Life",
     //linkText: "Смотреть фильм"
   },
   {
@@ -14,14 +15,16 @@ const newsData = [
     title: "Эпик",
     text: "Новый ремастер уже на трекерах. Приятного просмотра!",
     tags: ["ремастер"],
+    image: "../remasters/Epic/Epic_Poster.webp",
     link: "movie.html?id=Epic",
     linkText: "Подробнее"
   },
-//   {
-//     id: "2026-12-02-launch",
-//     date: "2026-12-02",
-//     title: "Запуск сайта",
-//     text: "Сайт запущен. Теперь все ремастеры в одном месте.",
-//     tags: ["сайт"]
-//   }
+  //   {
+  //     id:  "2026-12-02-launch",
+  //     date:  "2026-12-02",
+  //     title: "Запуск сайта",
+  //     text:  "Сайт запущен. Теперь все ремастеры в одном месте.",
+  //     tags:  ["сайт"],
+  //     image: "news/launch-cover.webp"
+  //   }
 ];
