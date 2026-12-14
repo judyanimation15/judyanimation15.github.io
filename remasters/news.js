@@ -15,7 +15,7 @@ const newsData = [
     title: "Эпик",
     text: "Новый ремастер уже на трекерах. Приятного просмотра!",
     tags: ["ремастер"],
-    image: "images/news/epic.webp",    // путь относительно remasters/news.js
+    image: "../remasters/Epic/Epic_Poster.webp",    // путь относительно remasters/news.js
     link: "movie.html?id=Epic",
     linkText: "Подробнее"
   },
