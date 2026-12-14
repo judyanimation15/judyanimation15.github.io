@@ -14,7 +14,7 @@ const newsData = [
     date: "2026-12-04",
     title: "Эпик",
     text: "Новый ремастер уже на трекерах. Приятного просмотра!",
-    tags: ["ремастер"],
+    tags: ["Ремастер"],
     image: "../remasters/Epic/Epic_Poster.webp",    // путь относительно remasters/news.js
     link: "movie.html?id=Epic",
     linkText: "Подробнее"

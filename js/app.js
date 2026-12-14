@@ -456,25 +456,31 @@ function setView(v) {
 viewBtns.forEach(b => b.addEventListener('click', () => setView(b.dataset.view)));
 setView(localStorage.getItem('view') || 'list');
 
-// ---------- НОВОСТИ ----------
+// =====================================================
+// НОВОСТИ
+// =====================================================
 const newsListEl    = $('#news-list');
 const newsEmptyEl   = $('#news-empty');
-const newsFiltersEl = $('#news-filters');
+const newsCountNum  = $('.news-count-num');
 
-let newsActiveTag = '';
+const NEWS_SORT_OPTIONS = [
+  { value: 'date-desc', label: 'Сначала новые' },
+  { value: 'date-asc',  label: 'Сначала старые' },
+];
+
+let newsSort = localStorage.getItem('newsSort') || 'date-desc';
+if (!NEWS_SORT_OPTIONS.some(o => o.value === newsSort)) {
+  newsSort = 'date-desc';
+  localStorage.setItem('newsSort', newsSort);
+}
 
 function newsCardHTML(n) {
   const dateStr = new Date(n.date).toLocaleDateString('ru-RU', {
     day: 'numeric', month: 'long', year: 'numeric'
   });
-
-  // Блок картинки (если указана в news.js)
   const imageBlock = n.image
     ? `<div class="news-image">
-         <img src="remasters/${esc(n.image)}"
-              alt="${esc(n.title)}"
-              loading="lazy"
-              decoding="async">
+         <img src="remasters/${esc(n.image)}" alt="${esc(n.title)}" loading="lazy" decoding="async">
        </div>`
     : '';
 
@@ -484,8 +490,7 @@ function newsCardHTML(n) {
       <div class="news-card-head">
         <time class="news-date" datetime="${esc(n.date)}">${esc(dateStr)}</time>
         ${n.tags?.length
-          ? `<div class="news-tags">${n.tags.map(t =>
-              `<span class="news-tag">${esc(t)}</span>`).join('')}</div>`
+          ? `<div class="news-tags">${n.tags.map(t => `<span class="news-tag">${esc(t)}</span>`).join('')}</div>`
           : ''}
       </div>
       <h3 class="news-title">${esc(n.title)}</h3>
@@ -497,56 +502,192 @@ function newsCardHTML(n) {
   </article>`;
 }
 
-function renderNews() {
-  if (!newsListEl) return;
+function getNewsFilterValue(name) {
+  return getCustomSelectValue(name);
+}
 
+function resetNewsSelect(name) {
+  resetCustomSelect(name);
+}
+
+function applyNewsFilters() {
   if (typeof newsData === 'undefined' || !Array.isArray(newsData)) {
     console.error('newsData не найден. Подключён ли remasters/news.js?');
     return;
   }
 
-  const sorted = [...newsData].sort((a, b) => b.date.localeCompare(a.date));
-  const filtered = newsActiveTag
-    ? sorted.filter(n => (n.tags || []).includes(newsActiveTag))
-    : sorted;
+  const q     = ($('#nf-search')?.value || '').toLowerCase().trim();
+  const tag   = getNewsFilterValue('news-tag');
+  const year  = getNewsFilterValue('news-year');
+  const month = getNewsFilterValue('news-month');
 
-  if (filtered.length === 0) {
+  let list = newsData.filter(n => {
+    if (q && !((n.title + ' ' + n.text).toLowerCase().includes(q))) return false;
+    if (tag && !(n.tags || []).includes(tag)) return false;
+    if (year && n.date.slice(0, 4) !== year) return false;
+    if (month && n.date.slice(5, 7) !== month) return false;
+    return true;
+  });
+
+  const arr = [...list];
+  switch (newsSort) {
+    case 'date-asc':  arr.sort((a, b) => a.date.localeCompare(b.date)); break;
+    case 'title-asc': arr.sort((a, b) => a.title.localeCompare(b.title, 'ru')); break;
+    case 'title-desc':arr.sort((a, b) => b.title.localeCompare(a.title, 'ru')); break;
+    default:          arr.sort((a, b) => b.date.localeCompare(a.date));
+  }
+
+  if (newsCountNum) newsCountNum.textContent = arr.length;
+
+  if (arr.length === 0) {
     newsListEl.innerHTML = '';
     if (newsEmptyEl) newsEmptyEl.style.display = 'block';
-    return;
+  } else {
+    if (newsEmptyEl) newsEmptyEl.style.display = 'none';
+    newsListEl.innerHTML = arr.map(newsCardHTML).join('');
   }
-  if (newsEmptyEl) newsEmptyEl.style.display = 'none';
-  newsListEl.innerHTML = filtered.map(newsCardHTML).join('');
+  updateNewsFiltersBadge();
 }
 
-function buildNewsFilters() {
-  if (!newsFiltersEl || typeof newsData === 'undefined') return;
+function updateNewsFiltersBadge() {
+  const active = [
+    ($('#nf-search')?.value || '').trim(),
+    getNewsFilterValue('news-tag'),
+    getNewsFilterValue('news-year'),
+    getNewsFilterValue('news-month'),
+  ].filter(Boolean).length;
 
-  const tags = [...new Set(newsData.flatMap(n => n.tags || []))].sort();
+  const badge = $('.news-filters-badge');
+  const btn   = $('.news-filters-toggle');
+  if (badge) {
+    badge.textContent = active;
+    badge.style.display = active ? 'inline-flex' : 'none';
+  }
+  btn?.classList.toggle('has-active', active > 0);
+}
 
-  tags.forEach(tag => {
-    const btn = document.createElement('button');
-    btn.className = 'news-filter';
-    btn.dataset.tag = tag;
-    btn.textContent = tag;
-    newsFiltersEl.appendChild(btn);
+function fillNewsMonthSelect(monthNumbers) {
+  const wrapper = document.querySelector('.custom-select[data-filter="news-month"]');
+  if (!wrapper) return;
+  const optionsEl = wrapper.querySelector('.custom-select-options');
+  const trigger   = wrapper.querySelector('.custom-select-trigger');
+  const valueEl   = wrapper.querySelector('.custom-select-value');
+  optionsEl.innerHTML = '';
+
+  const allOpt = document.createElement('div');
+  allOpt.className = 'custom-option placeholder-opt selected';
+  allOpt.dataset.value = '';
+  allOpt.textContent = 'Все месяцы';
+  optionsEl.appendChild(allOpt);
+
+  monthNumbers.forEach(mn => {
+    const label = MONTHS_RU[parseInt(mn, 10) - 1] || mn;
+    const opt = document.createElement('div');
+    opt.className = 'custom-option';
+    opt.dataset.value = mn;
+    opt.textContent = label;
+    optionsEl.appendChild(opt);
   });
 
-  newsFiltersEl.addEventListener('click', (e) => {
-    const btn = e.target.closest('.news-filter');
-    if (!btn) return;
-    newsActiveTag = btn.dataset.tag;
-    newsFiltersEl.querySelectorAll('.news-filter')
-      .forEach(b => b.classList.toggle('active', b === btn));
-    renderNews();
+  trigger.addEventListener('click', (e) => {
+    e.stopPropagation();
+    document.querySelectorAll('.custom-select.open').forEach(s => {
+      if (s !== wrapper) s.classList.remove('open');
+    });
+    wrapper.classList.toggle('open');
+  });
+  optionsEl.addEventListener('click', (e) => {
+    const opt = e.target.closest('.custom-option');
+    if (!opt) return;
+    e.stopPropagation();
+    optionsEl.querySelectorAll('.custom-option').forEach(o => o.classList.remove('selected'));
+    opt.classList.add('selected');
+    valueEl.textContent = opt.textContent;
+    valueEl.classList.toggle('placeholder', opt.dataset.value === '');
+    wrapper.classList.remove('open');
+    applyNewsFilters();
   });
 }
 
-buildNewsFilters();
-renderNews();
+function initNewsSelects() {
+  if (typeof newsData === 'undefined' || !Array.isArray(newsData)) return;
+
+  const tags   = [...new Set(newsData.flatMap(n => n.tags || []))].sort();
+  const years  = [...new Set(newsData.map(n => n.date.slice(0, 4)))].sort();
+  const months = [...new Set(newsData.map(n => n.date.slice(5, 7)))].sort();
+
+  fillCustomSelect('news-tag',  tags,  'Все теги');
+  fillCustomSelect('news-year', years, 'Все годы');
+  fillNewsMonthSelect(months);
+
+  const wrapper = document.querySelector('.custom-select[data-sort="news-sort"]');
+  if (wrapper) {
+    const optionsEl = wrapper.querySelector('.custom-select-options');
+    const trigger   = wrapper.querySelector('.custom-select-trigger');
+    const valueEl   = wrapper.querySelector('.custom-select-value');
+    optionsEl.innerHTML = '';
+    NEWS_SORT_OPTIONS.forEach(opt => {
+      const el = document.createElement('div');
+      el.className = 'custom-option' + (opt.value === newsSort ? ' selected' : '');
+      el.dataset.value = opt.value;
+      el.textContent = opt.label;
+      optionsEl.appendChild(el);
+    });
+    const cur = NEWS_SORT_OPTIONS.find(o => o.value === newsSort) || NEWS_SORT_OPTIONS[0];
+    valueEl.textContent = cur.label;
+
+    trigger.addEventListener('click', (e) => {
+      e.stopPropagation();
+      document.querySelectorAll('.custom-select.open').forEach(s => {
+        if (s !== wrapper) s.classList.remove('open');
+      });
+      wrapper.classList.toggle('open');
+    });
+    optionsEl.addEventListener('click', (e) => {
+      const opt = e.target.closest('.custom-option');
+      if (!opt) return;
+      e.stopPropagation();
+      optionsEl.querySelectorAll('.custom-option').forEach(o => o.classList.remove('selected'));
+      opt.classList.add('selected');
+      valueEl.textContent = opt.textContent;
+      newsSort = opt.dataset.value;
+      localStorage.setItem('newsSort', newsSort);
+      wrapper.classList.remove('open');
+      applyNewsFilters();
+    });
+  }
+}
+
+// ---------- ПАНЕЛЬ ФИЛЬТРОВ НОВОСТЕЙ ----------
+const newsFiltersPanel   = $('.news-filters-panel');
+const newsFiltersOverlay = $('.news-filters-overlay');
+function openNewsFilters() {
+  newsFiltersPanel?.classList.add('open');
+  if (newsFiltersOverlay) { newsFiltersOverlay.hidden = false; newsFiltersOverlay.classList.add('show'); }
+}
+function closeNewsFilters() {
+  newsFiltersPanel?.classList.remove('open');
+  if (newsFiltersOverlay) { newsFiltersOverlay.hidden = true; newsFiltersOverlay.classList.remove('show'); }
+}
+
+$('.news-filters-toggle')?.addEventListener('click', openNewsFilters);
+$('.news-filters-close')?.addEventListener('click', closeNewsFilters);
+newsFiltersOverlay?.addEventListener('click', closeNewsFilters);
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeNewsFilters(); });
+
+$('#nf-search')?.addEventListener('input', applyNewsFilters);
+$('#news-filter-reset')?.addEventListener('click', () => {
+  const s = $('#nf-search'); if (s) s.value = '';
+  resetNewsSelect('news-tag');
+  resetNewsSelect('news-year');
+  resetNewsSelect('news-month');
+  applyNewsFilters();
+});
 
 // ---------- ЗАПУСК ----------
 routeFromHash();
 loadMoviesData();
+initNewsSelects();
+applyNewsFilters();
 
 })();

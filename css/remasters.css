@@ -1161,3 +1161,12 @@
     justify-content: center;
   }
 }
+
+/* ===== Панель фильтров новостей ===== */
+.news-toolbar {
+  margin-bottom: 18px;
+}
+
+.news-filters-panel .filters-panel-head h3 {
+  color: var(--accent, #7c5cff);
+}
