@@ -5,12 +5,14 @@ pixarincparr — главная логика сайта
 ===================================================== */
 (function () {
 'use strict';
+
 // ---------- УТИЛИТЫ ----------
 const $  = (sel, ctx = document) => ctx.querySelector(sel);
 const $$ = (sel, ctx = document) => [...ctx.querySelectorAll(sel)];
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({
   '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
 }[c]));
+
 const toastEl = $('#toast');
 function toast(msg) {
   if (!toastEl) return;
@@ -19,6 +21,7 @@ function toast(msg) {
   clearTimeout(toast._t);
   toast._t = setTimeout(() => toastEl.classList.remove('show'), 2200);
 }
+
 async function copyText(text) {
   try {
     await navigator.clipboard.writeText(text);
@@ -35,9 +38,7 @@ async function copyText(text) {
     document.body.removeChild(ta);
   }
 }
-// ---------- ГЛОБАЛЬНЫЙ МАССИВ ДАННЫХ ----------
-// remastersData приходит из remasters/remasters.js
-// (подключён в index.html перед этим файлом)
+
 // ---------- ЗАГРУЗКА ДАННЫХ ИЗ remasters.js ----------
 function loadMoviesData() {
   if (typeof remastersData === 'undefined' || !Array.isArray(remastersData)) {
@@ -48,6 +49,7 @@ function loadMoviesData() {
     }
     return;
   }
+
   // Нормализация полей (убираем лишние пробелы)
   remastersData.forEach(movie => {
     movie.id = movie.id.trim();
@@ -64,11 +66,13 @@ function loadMoviesData() {
     movie.poster = movie.poster.trim();
     movie.screenshots = movie.screenshots.map(s => s.trim());
   });
+
   initFilters();
   initSort();
   applyFilters();
   updateFiltersBadge();
 }
+
 // ---------- ТЕМА ----------
 const themeBtn = $('.theme-toggle');
 function applyTheme(t) {
@@ -85,6 +89,7 @@ themeBtn?.addEventListener('click', () => {
   localStorage.setItem('theme', next);
   applyTheme(next);
 });
+
 // ---------- БУРГЕР-МЕНЮ ----------
 const burger = $('.burger');
 const navLinks = $('.nav-links');
@@ -96,6 +101,7 @@ $$('.nav-links a').forEach(a => a.addEventListener('click', () => {
   burger?.classList.remove('open');
   navLinks?.classList.remove('open');
 }));
+
 // ---------- SPA-НАВИГАЦИЯ ----------
 const sections = {
   donate:    $('#section-donate'),
@@ -122,6 +128,7 @@ function routeFromHash() {
   else showSection('donate');
 }
 window.addEventListener('hashchange', routeFromHash);
+
 // ---------- ДОНАТ ----------
 const bankBtns = $$('.bank-btn');
 const requisites = $$('.requisites');
@@ -134,12 +141,14 @@ bankBtns.forEach(b => b.addEventListener('click', () => selectBank(b.dataset.ban
 const savedBank = localStorage.getItem('bank');
 if (savedBank && $(`.bank-btn[data-bank="${savedBank}"]`)) selectBank(savedBank);
 else if (bankBtns[0]) selectBank(bankBtns[0].dataset.bank);
+
 $$('.field-value:not(.placeholder)').forEach(f => {
   f.addEventListener('click', () => {
     const val = f.dataset.copy || f.textContent.trim();
     copyText(val);
   });
 });
+
 $$('.contact-item[data-copy]').forEach(c => {
   c.addEventListener('click', (e) => {
     if (c.tagName === 'A' && c.href.startsWith('http')) return;
@@ -148,14 +157,17 @@ $$('.contact-item[data-copy]').forEach(c => {
     copyText(c.dataset.copy);
   });
 });
+
 // ---------- КАТАЛОГ РЕМЕЙКОВ ----------
 const listEl   = $('.remaster-list');
 const countNum = $('.count-num');
 const emptyEl  = $('.remaster-empty');
 const viewBtns = $$('.view-btn');
+
 function hasTrackers(m) {
   return Boolean(m.rutracker || m.nnmclub);
 }
+
 function trackersBlock(m) {
   if (!hasTrackers(m)) {
     return `<span class="soon-release"><span class="soon-dot"></span>Скоро релиз</span>`;
@@ -166,29 +178,30 @@ function trackersBlock(m) {
   ].filter(Boolean).join('');
   return btns;
 }
+
 function cardHTML(m) {
-  return `
-<article class="remaster-card" data-id="${esc(m.id)}">
-  <a class="remaster-poster" href="movie.html?id=${encodeURIComponent(m.id)}">
-    <img src="${esc(m.poster)}" alt="Постер: ${esc(m.titleRu)}" loading="lazy" decoding="async">
-  </a>
-  <div class="remaster-info">
-    <h3 class="remaster-title">
-      <a href="movie.html?id=${encodeURIComponent(m.id)}">${esc(m.titleRu)}</a>
-    </h3>
-    <div class="remaster-title-ru">${esc(m.title)}</div>
-    <div class="remaster-meta">
-      <span class="remaster-tag year">${esc(m.year)}</span>
-      ${m.genres.map(g => `<span class="remaster-tag">${esc(g)}</span>`).join('')}
+  return `<article class="remaster-card" data-id="${esc(m.id)}">
+    <a class="remaster-poster" href="movie.html?id=${encodeURIComponent(m.id)}">
+      <img src="${esc(m.poster)}" alt="Постер: ${esc(m.titleRu)}" loading="lazy" decoding="async">
+    </a>
+    <div class="remaster-info">
+      <h3 class="remaster-title">
+        <a href="movie.html?id=${encodeURIComponent(m.id)}">${esc(m.titleRu)}</a>
+      </h3>
+      <div class="remaster-title-ru">${esc(m.title)}</div>
+      <div class="remaster-meta">
+        <span class="remaster-tag year">${esc(m.year)}</span>
+        ${m.genres.map(g => `<span class="remaster-tag">${esc(g)}</span>`).join('')}
+      </div>
+      <p class="remaster-desc">${esc(m.description)}</p>
+      <div class="remaster-actions">
+        <a class="btn btn-more" href="movie.html?id=${encodeURIComponent(m.id)}">Подробнее</a>
+        ${trackersBlock(m)}
+      </div>
     </div>
-    <p class="remaster-desc">${esc(m.description)}</p>
-    <div class="remaster-actions">
-      <a class="btn btn-more" href="movie.html?id=${encodeURIComponent(m.id)}">Подробнее</a>
-      ${trackersBlock(m)}
-    </div>
-  </div>
-</article>`;
+  </article>`;
 }
+
 function render(list) {
   if (!listEl) return;
   if (list.length === 0) {
@@ -200,6 +213,7 @@ function render(list) {
   }
   if (countNum) countNum.textContent = list.length;
 }
+
 listEl?.addEventListener('click', (e) => {
   if (e.target.closest('.btn') || e.target.closest('a')) return;
   const card = e.target.closest('.remaster-card');
@@ -207,6 +221,7 @@ listEl?.addEventListener('click', (e) => {
     location.href = `movie.html?id=${encodeURIComponent(card.dataset.id)}`;
   }
 });
+
 // ---------- КАСТОМНЫЕ DROPDOWN ----------
 function fillCustomSelect(filterName, values, placeholder) {
   const wrapper = document.querySelector(`.custom-select[data-filter="${filterName}"]`);
@@ -214,14 +229,17 @@ function fillCustomSelect(filterName, values, placeholder) {
   const optionsEl = wrapper.querySelector('.custom-select-options');
   const trigger = wrapper.querySelector('.custom-select-trigger');
   const valueEl = wrapper.querySelector('.custom-select-value');
-  // очистка на случай повторной инициализации
+
   optionsEl.innerHTML = '';
+
   const unique = [...new Set(values.filter(Boolean))].sort((a, b) => a.localeCompare(b, 'ru'));
+
   const allOpt = document.createElement('div');
   allOpt.className = 'custom-option placeholder-opt selected';
   allOpt.dataset.value = '';
   allOpt.textContent = placeholder;
   optionsEl.appendChild(allOpt);
+
   unique.forEach(v => {
     const opt = document.createElement('div');
     opt.className = 'custom-option';
@@ -229,6 +247,7 @@ function fillCustomSelect(filterName, values, placeholder) {
     opt.textContent = v;
     optionsEl.appendChild(opt);
   });
+
   trigger.addEventListener('click', (e) => {
     e.stopPropagation();
     document.querySelectorAll('.custom-select.open').forEach(s => {
@@ -236,6 +255,7 @@ function fillCustomSelect(filterName, values, placeholder) {
     });
     wrapper.classList.toggle('open');
   });
+
   optionsEl.addEventListener('click', (e) => {
     const opt = e.target.closest('.custom-option');
     if (!opt) return;
@@ -248,17 +268,20 @@ function fillCustomSelect(filterName, values, placeholder) {
     applyFilters();
   });
 }
+
 document.addEventListener('click', (e) => {
   if (!e.target.closest('.custom-select')) {
     document.querySelectorAll('.custom-select.open').forEach(s => s.classList.remove('open'));
   }
 });
+
 function getCustomSelectValue(filterName) {
   const wrapper = document.querySelector(`.custom-select[data-filter="${filterName}"]`);
   if (!wrapper) return '';
   const selected = wrapper.querySelector('.custom-option.selected');
   return selected ? selected.dataset.value : '';
 }
+
 function resetCustomSelect(filterName) {
   const wrapper = document.querySelector(`.custom-select[data-filter="${filterName}"]`);
   if (!wrapper) return;
@@ -273,6 +296,7 @@ function resetCustomSelect(filterName) {
     }
   });
 }
+
 // =====================================================
 // СОРТИРОВКА
 // =====================================================
@@ -283,18 +307,23 @@ const SORT_OPTIONS = [
   { value: 'year-desc',  label: 'Год: новые' },
   { value: 'year-asc',   label: 'Год: старые' },
 ];
+
 let currentSort = localStorage.getItem('sort') || 'default';
 if (!SORT_OPTIONS.some(o => o.value === currentSort)) {
   currentSort = 'default';
   localStorage.setItem('sort', currentSort);
 }
+
 function initSort() {
   const wrapper = document.querySelector('.custom-select[data-sort="sort"]');
   if (!wrapper) return;
+
   const optionsEl = wrapper.querySelector('.custom-select-options');
   const trigger   = wrapper.querySelector('.custom-select-trigger');
   const valueEl   = wrapper.querySelector('.custom-select-value');
+
   optionsEl.innerHTML = '';
+
   SORT_OPTIONS.forEach(opt => {
     const el = document.createElement('div');
     el.className = 'custom-option' + (opt.value === currentSort ? ' selected' : '');
@@ -302,8 +331,10 @@ function initSort() {
     el.textContent = opt.label;
     optionsEl.appendChild(el);
   });
+
   const current = SORT_OPTIONS.find(o => o.value === currentSort) || SORT_OPTIONS[0];
   valueEl.textContent = current.label;
+
   trigger.addEventListener('click', (e) => {
     e.stopPropagation();
     document.querySelectorAll('.custom-select.open').forEach(s => {
@@ -311,6 +342,7 @@ function initSort() {
     });
     wrapper.classList.toggle('open');
   });
+
   optionsEl.addEventListener('click', (e) => {
     const opt = e.target.closest('.custom-option');
     if (!opt) return;
@@ -324,6 +356,7 @@ function initSort() {
     applyFilters();
   });
 }
+
 function sortList(list) {
   const arr = [...list];
   switch (currentSort) {
@@ -339,11 +372,13 @@ function sortList(list) {
       return arr;
   }
 }
+
 function applyFilters() {
   const q       = ($('#f-search')?.value || '').toLowerCase().trim();
   const year    = getCustomSelectValue('year');
   const genre   = getCustomSelectValue('genre');
   const country = getCustomSelectValue('country');
+
   let filtered = remastersData.filter(m => {
     if (q && !(m.titleRu + ' ' + m.title).toLowerCase().includes(q)) return false;
     if (year    && m.year    !== year)    return false;
@@ -351,12 +386,16 @@ function applyFilters() {
     if (country && !m.country.includes(country)) return false;
     return true;
   });
+
   filtered = sortList(filtered);
+
   render(filtered);
   updateFiltersBadge();
 }
+
 const filtersToggle = $('.filters-toggle');
 const filtersBadge  = $('.filters-badge');
+
 function updateFiltersBadge() {
   const active = [
     ($('#f-search')?.value || '').trim(),
@@ -364,12 +403,14 @@ function updateFiltersBadge() {
     getCustomSelectValue('genre'),
     getCustomSelectValue('country'),
   ].filter(Boolean).length;
+
   if (filtersBadge) {
     filtersBadge.textContent = active;
     filtersBadge.style.display = active ? 'inline-flex' : 'none';
   }
   filtersToggle?.classList.toggle('has-active', active > 0);
 }
+
 $('#f-search')?.addEventListener('input', applyFilters);
 $('#filter-reset')?.addEventListener('click', () => {
   const searchEl = $('#f-search');
@@ -379,9 +420,11 @@ $('#filter-reset')?.addEventListener('click', () => {
   resetCustomSelect('country');
   applyFilters();
 });
+
 // ---------- ПАНЕЛЬ ФИЛЬТРОВ ----------
 const filtersPanel = $('.filters-panel');
 const filtersOverlay = $('.filters-overlay');
+
 function openFilters() {
   filtersPanel?.classList.add('open');
   if (filtersOverlay) { filtersOverlay.hidden = false; filtersOverlay.classList.add('show'); }
@@ -390,16 +433,19 @@ function closeFilters() {
   filtersPanel?.classList.remove('open');
   if (filtersOverlay) { filtersOverlay.hidden = true; filtersOverlay.classList.remove('show'); }
 }
+
 filtersToggle?.addEventListener('click', openFilters);
 $('.filters-close')?.addEventListener('click', closeFilters);
 filtersOverlay?.addEventListener('click', closeFilters);
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeFilters(); });
+
 // ---------- ИНИЦИАЛИЗАЦИЯ ФИЛЬТРОВ ----------
 function initFilters() {
   fillCustomSelect('year',    remastersData.map(m => m.year),              'Все годы');
   fillCustomSelect('genre',   remastersData.flatMap(m => m.genres),        'Все жанры');
   fillCustomSelect('country', remastersData.flatMap(m => m.country),       'Все страны');
 }
+
 // ---------- ВИД (список / сетка) ----------
 function setView(v) {
   if (!listEl) return;
@@ -409,50 +455,61 @@ function setView(v) {
 }
 viewBtns.forEach(b => b.addEventListener('click', () => setView(b.dataset.view)));
 setView(localStorage.getItem('view') || 'list');
+
 // ---------- НОВОСТИ ----------
 const newsListEl    = $('#news-list');
 const newsEmptyEl   = $('#news-empty');
 const newsFiltersEl = $('#news-filters');
+
 let newsActiveTag = '';
+
 function newsCardHTML(n) {
   const dateStr = new Date(n.date).toLocaleDateString('ru-RU', {
     day: 'numeric', month: 'long', year: 'numeric'
   });
 
-  const imageHTML = n.image
+  // Блок картинки (если указана в news.js)
+  const imageBlock = n.image
     ? `<div class="news-image">
-         <img src="${esc(n.image)}" alt="${esc(n.title)}" loading="lazy" decoding="async">
+         <img src="remasters/${esc(n.image)}"
+              alt="${esc(n.title)}"
+              loading="lazy"
+              decoding="async">
        </div>`
     : '';
 
-  return `
-<article class="news-card" id="news-${esc(n.id)}">
-  ${imageHTML}
-  <div class="news-card-head">
-    <time class="news-date" datetime="${esc(n.date)}">${esc(dateStr)}</time>
-    ${n.tags?.length ? `
-      <div class="news-tags">
-        ${n.tags.map(t => `<span class="news-tag">${esc(t)}</span>`).join('')}
+  return `<article class="news-card${n.image ? ' has-image' : ''}" id="news-${esc(n.id)}">
+    ${imageBlock}
+    <div class="news-content">
+      <div class="news-card-head">
+        <time class="news-date" datetime="${esc(n.date)}">${esc(dateStr)}</time>
+        ${n.tags?.length
+          ? `<div class="news-tags">${n.tags.map(t =>
+              `<span class="news-tag">${esc(t)}</span>`).join('')}</div>`
+          : ''}
       </div>
-    ` : ''}
-  </div>
-  <h3 class="news-title">${esc(n.title)}</h3>
-  <p class="news-text">${esc(n.text)}</p>
-  ${n.link ? `
-    <a class="btn btn-more news-link" href="${esc(n.link)}">${esc(n.linkText || 'Подробнее')}</a>
-  ` : ''}
-</article>`;
+      <h3 class="news-title">${esc(n.title)}</h3>
+      <p class="news-text">${esc(n.text)}</p>
+      ${n.link
+        ? `<a class="btn btn-more news-link" href="${esc(n.link)}">${esc(n.linkText || 'Подробнее')}</a>`
+        : ''}
+    </div>
+  </article>`;
 }
+
 function renderNews() {
   if (!newsListEl) return;
+
   if (typeof newsData === 'undefined' || !Array.isArray(newsData)) {
     console.error('newsData не найден. Подключён ли remasters/news.js?');
     return;
   }
+
   const sorted = [...newsData].sort((a, b) => b.date.localeCompare(a.date));
   const filtered = newsActiveTag
     ? sorted.filter(n => (n.tags || []).includes(newsActiveTag))
     : sorted;
+
   if (filtered.length === 0) {
     newsListEl.innerHTML = '';
     if (newsEmptyEl) newsEmptyEl.style.display = 'block';
@@ -461,9 +518,12 @@ function renderNews() {
   if (newsEmptyEl) newsEmptyEl.style.display = 'none';
   newsListEl.innerHTML = filtered.map(newsCardHTML).join('');
 }
+
 function buildNewsFilters() {
   if (!newsFiltersEl || typeof newsData === 'undefined') return;
+
   const tags = [...new Set(newsData.flatMap(n => n.tags || []))].sort();
+
   tags.forEach(tag => {
     const btn = document.createElement('button');
     btn.className = 'news-filter';
@@ -471,6 +531,7 @@ function buildNewsFilters() {
     btn.textContent = tag;
     newsFiltersEl.appendChild(btn);
   });
+
   newsFiltersEl.addEventListener('click', (e) => {
     const btn = e.target.closest('.news-filter');
     if (!btn) return;
@@ -480,9 +541,12 @@ function buildNewsFilters() {
     renderNews();
   });
 }
+
 buildNewsFilters();
 renderNews();
+
 // ---------- ЗАПУСК ----------
 routeFromHash();
 loadMoviesData();
+
 })();
