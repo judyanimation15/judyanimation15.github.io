@@ -484,7 +484,7 @@ function newsCardHTML(n) {
        </div>`
     : '';
 
-  return `<article class="news-card${n.image ? ' has-image' : ''}" id="news-${esc(n.id)}">
+  return `<article class="news-card${n.image ? ' has-image' : ''}${n.link ? ' is-clickable' : ''}" id="news-${esc(n.id)}"${n.link ? ` data-link="${esc(n.link)}"` : ''}>
     ${imageBlock}
     <div class="news-content">
       <div class="news-card-head">
@@ -501,6 +501,15 @@ function newsCardHTML(n) {
     </div>
   </article>`;
 }
+
+newsListEl?.addEventListener('click', (e) => {
+  if (e.target.closest('.btn') || e.target.closest('a')) return;
+  const card = e.target.closest('.news-card[data-link]');
+  if (card && card.dataset.link) {
+    location.href = card.dataset.link;
+  }
+});
+
 
 function getNewsFilterValue(name) {
   return getCustomSelectValue(name);
