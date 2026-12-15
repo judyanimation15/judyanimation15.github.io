@@ -223,7 +223,7 @@ listEl?.addEventListener('click', (e) => {
 });
 
 // ---------- КАСТОМНЫЕ DROPDOWN ----------
-function fillCustomSelect(filterName, values, placeholder) {
+function fillCustomSelect(filterName, values, placeholder, onChange = applyFilters) {
   const wrapper = document.querySelector(`.custom-select[data-filter="${filterName}"]`);
   if (!wrapper) return;
   const optionsEl = wrapper.querySelector('.custom-select-options');
@@ -265,9 +265,10 @@ function fillCustomSelect(filterName, values, placeholder) {
     valueEl.textContent = opt.textContent;
     valueEl.classList.toggle('placeholder', opt.dataset.value === '');
     wrapper.classList.remove('open');
-    applyFilters();
+    onChange();
   });
 }
+
 
 document.addEventListener('click', (e) => {
   if (!e.target.closest('.custom-select')) {
@@ -573,8 +574,8 @@ function initNewsSelects() {
   const tags  = [...new Set(newsData.flatMap(n => n.tags || []))].sort();
   const years = [...new Set(newsData.map(n => n.date.slice(0, 4)))].sort();
 
-  fillCustomSelect('news-tag',  tags,  'Все теги');
-  fillCustomSelect('news-year', years, 'Все годы');
+  fillCustomSelect('news-tag',  tags,  'Все теги', applyNewsFilters);
+  fillCustomSelect('news-year', years, 'Все годы', applyNewsFilters);
 
   const wrapper = document.querySelector('.custom-select[data-sort="news-sort"]');
   if (wrapper) {
