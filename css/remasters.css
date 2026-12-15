@@ -1181,9 +1181,17 @@
 }
 
 /* ===== Сворачивание сортировки в иконку на маленьких экранах ===== */
+/* ===== Сворачивание сортировки в иконку на маленьких экранах ===== */
 @media (max-width: 640px) {
+  .sort-select {
+    width: auto; /* Снимаем фиксированную ширину 160px */
+  }
+
   .sort-select .custom-select-trigger {
-    padding: 8px;
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    justify-content: center;
     gap: 0;
   }
 
@@ -1193,23 +1201,23 @@
     display: none;
   }
 
-  /* Иконка сортировки остаётся и становится кнопкой */
+  /* Иконка сортировки остаётся по центру кнопки */
   .sort-select .sort-icon {
-    width: 20px;
-    height: 20px;
-    stroke-width: 2;
+    width: 18px;
+    height: 18px;
+    margin-right: 0;
   }
 
-  /* Выпадающий список — на всю ширину экрана, чтобы удобно было тапать */
+  /* Выпадающий список открывается прямо под кнопкой, а не снизу экрана */
   .sort-select .custom-select-options {
-    position: fixed;
-    left: 12px;
-    right: 12px;
-    top: auto;
-    bottom: 12px;
-    width: auto;
-    max-height: 50vh;
-    overflow-y: auto;
-    z-index: 1000;
+    position: absolute;
+    top: calc(100% + 6px);
+    right: 0;
+    left: auto;
+    bottom: auto;
+    min-width: 180px;
+    width: max-content;
+    max-width: calc(100vw - 32px);
+    z-index: 200;
   }
 }

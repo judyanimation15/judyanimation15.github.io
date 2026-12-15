@@ -5,7 +5,7 @@ const newsData = [
     title: "Запуска сайта",
     text: "Запуска сайта",
     tags: ["Сайт"],
-    image: "images/news/start.webp",   // путь относительно remasters/news.js
+    image: "../icons/site.png",   // путь относительно remasters/news.js
     //link: "movie.html?id=A-Bugs-Life",
     //linkText: "Смотреть фильм"
   },
