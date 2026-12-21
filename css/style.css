@@ -314,6 +314,7 @@ body.light .theme-toggle .icon-moon { display: none; }
   letter-spacing: -.02em;
   margin-bottom: 6px;
   color: var(--text);
+  padding: 20px 0;
 }
 
 .donate-card > p {
@@ -539,12 +540,15 @@ body.light .theme-toggle .icon-moon { display: none; }
 .qr-slot b { color: var(--text); }
 
 .qr-slot img {
-  width: 160px;
-  height: 160px;
+  width: 100%;
+  height: 100%;
+  max-width: 160px;
+  max-height: 160px;
   object-fit: contain;
   border-radius: 10px;
   background: #fff;
   padding: 6px;
+  
 }
 
 .hint {
