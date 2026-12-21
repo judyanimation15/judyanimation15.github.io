@@ -4,6 +4,7 @@ const libraryData = [
     "title": "A Bug's Life",
     "titleRu": "Приключение Флика",
     "year": "1998",
+    "quality": "UHD 2160p",
     "remaster": true,
     "country": [
       "США"
@@ -46,6 +47,7 @@ const libraryData = [
     "title": "A Christmas Carol",
     "titleRu": "Рождественская история",
     "year": "2009",
+    "quality": "UHD 2160p",
     "remaster": true,
     "country": [
       "США"
@@ -89,6 +91,7 @@ const libraryData = [
     "title": "Astérix & Obélix: Mission Cléopâtre",
     "titleRu": "Астерикс и Обеликс: Миссия Клеопатра",
     "year": "2002",
+    "quality": "UHD 2160p",
     "remaster": true,
     "country": [
       "Германия",
@@ -130,6 +133,7 @@ const libraryData = [
     "title": "Asterix et Obelix contre Cesar",
     "titleRu": "Астерикс и Обеликс против Цезаря",
     "year": "1999",
+    "quality": "UHD 2160p",
     "remaster": true,
     "country": [
       "Германия",
@@ -173,6 +177,7 @@ const libraryData = [
     "title": "Bee Movie",
     "titleRu": "Би Муви: Медовый заговор",
     "year": "2007",
+    "quality": "UHD 2160p",
     "remaster": true,
     "country": [
       "США",
@@ -215,6 +220,7 @@ const libraryData = [
     "title": "The Boxtrolls",
     "titleRu": "Семейка монстров",
     "year": "2014",
+    "quality": "UHD 2160p",
     "remaster": true,
     "country": [
       "США"
@@ -258,6 +264,7 @@ const libraryData = [
     "title": "The Cat in the Hat",
     "titleRu": "Кот",
     "year": "2003",
+    "quality": "UHD 2160p",
     "remaster": true,
     "country": [
       "США",
@@ -340,6 +347,7 @@ const libraryData = [
     "title": "Diary of a Wimpy Kid",
     "titleRu": "Дневник слабака",
     "year": "2010",
+    "quality": "UHD 2160p",
     "remaster": true,
     "country": [
       "США",
@@ -381,6 +389,7 @@ const libraryData = [
     "title": "Edward Scissorhands",
     "titleRu": "Эдвард руки-ножницы",
     "year": "1990",
+    "quality": "UHD 2160p",
     "remaster": true,
     "country": [
       "США"
@@ -420,6 +429,7 @@ const libraryData = [
     "title": "Elf",
     "titleRu": "Эльф",
     "year": "2003",
+    "quality": "UHD 2160p",
     "remaster": true,
     "country": [
       "США"
@@ -462,6 +472,7 @@ const libraryData = [
     "title": "Epic",
     "titleRu": "Эпик",
     "year": "2013",
+    "quality": "UHD 2160p",
     "remaster": true,
     "country": [
       "США",
@@ -505,6 +516,7 @@ const libraryData = [
     "title": "Good Burger",
     "titleRu": "Отличный гамбургер",
     "year": "1997",
+    "quality": "UHD 2160p",
     "remaster": true,
     "country": [
       "США"
@@ -590,6 +602,7 @@ const libraryData = [
     "title": "Happy Feet Two",
     "titleRu": "Делай ноги 2",
     "year": "2011",
+    "quality": "UHD 2160p",
     "remaster": true,
     "country": [
       "Австралия",
@@ -805,6 +818,7 @@ const libraryData = [
     "title": "Monsters vs. Aliens",
     "titleRu": "Монстры против пришельцев",
     "year": "2009",
+    "quality": "UHD 2160p",
     "remaster": true,
     "country": [
       "США"
@@ -973,6 +987,7 @@ const libraryData = [
     "title": "Surf's Up",
     "titleRu": "Лови волну!",
     "year": "2007",
+    "quality": "UHD 2160p",
     "remaster": true,
     "country": [
       "США",
@@ -1016,6 +1031,7 @@ const libraryData = [
     "title": "The Great Mouse Detective",
     "titleRu": "Великий мышиный сыщик",
     "year": "1986",
+    "quality": "UHD 2160p",
     "remaster": true,
     "country": [
       "США"
@@ -1060,6 +1076,7 @@ const libraryData = [
     "title": "Toy Story of Terror!",
     "titleRu": "История игрушек и ужасов!",
     "year": "2013",
+    "quality": "UHD 2160p",
     "remaster": true,
     "country": [
       "США"
@@ -1102,6 +1119,7 @@ const libraryData = [
     "title": "Toy Story That Time Forgot",
     "titleRu": "История игрушек, забытая временем",
     "year": "2014",
+    "quality": "UHD 2160p",
     "remaster": true,
     "country": [
       "США"
@@ -1145,6 +1163,7 @@ const libraryData = [
     "title": "Toy Story Toons: Hawaiian Vacation",
     "titleRu": "История игрушек: Гавайские каникулы",
     "year": "2011",
+    "quality": "UHD 2160p",
     "remaster": true,
     "country": [
       "США"
@@ -1187,6 +1206,7 @@ const libraryData = [
     "title": "Toy Story Toons: Partysaurus Rex",
     "titleRu": "Веселозавр Рекс",
     "year": "2012",
+    "quality": "UHD 2160p",
     "remaster": true,
     "country": [
       "США"
@@ -1231,6 +1251,7 @@ const libraryData = [
     "title": "Toy Story Toons: Small Fry",
     "titleRu": "История игрушек: Самозванец",
     "year": "2011",
+    "quality": "UHD 2160p",
     "remaster": true,
     "country": [
       "США"
