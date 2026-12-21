@@ -307,6 +307,7 @@ const libraryData = [
     "title": "Coraline",
     "titleRu": "Коралина в Cтране Кошмаров",
     "year": "2009",
+    "quality": "UHD 2160p",
     "remaster": true,
     "country": [
       "США"
@@ -556,6 +557,7 @@ const libraryData = [
     "title": "Happy Feet",
     "titleRu": "Делай ноги",
     "year": "2006",
+    "quality": "UHD 2160p",
     "remaster": true,
     "country": [
       "США",
@@ -648,6 +650,7 @@ const libraryData = [
     "title": "How the Grinch Stole Christmas",
     "titleRu": "Гринч — похититель Рождества",
     "year": "2000",
+    "quality": "UHD 2160p",
     "remaster": true,
     "country": [
       "Германия",
@@ -689,6 +692,7 @@ const libraryData = [
     "title": "Matilda",
     "titleRu": "Матильда",
     "year": "1996",
+    "quality": "UHD 2160p",
     "remaster": true,
     "country": [
       "США"
@@ -729,6 +733,7 @@ const libraryData = [
     "title": "Megamind",
     "titleRu": "Мегамозг",
     "year": "2010",
+    "quality": "UHD 2160p",
     "remaster": true,
     "country": [
       "США"
@@ -774,6 +779,7 @@ const libraryData = [
     "title": "Monsters, Inc.",
     "titleRu": "Корпорация монстров",
     "year": "2001",
+    "quality": "UHD 2160p",
     "remaster": true,
     "country": [
       "США"
@@ -861,6 +867,7 @@ const libraryData = [
     "title": "Pee-wee's Big Adventure",
     "titleRu": "Большое приключение Пи-Ви",
     "year": "1985",
+    "quality": "UHD 2160p",
     "remaster": true,
     "country": [
       "США"
@@ -901,6 +908,7 @@ const libraryData = [
     "title": "Robots",
     "titleRu": "Роботы",
     "year": "2005",
+    "quality": "UHD 2160p",
     "remaster": true,
     "country": [
       "США",
@@ -945,6 +953,7 @@ const libraryData = [
     "title": "Смешарики. Начало",
     "titleRu": "Смешарики. Начало",
     "year": "2011",
+    "quality": "UHD 2160p",
     "remaster": true,
     "country": [
       "Россия"

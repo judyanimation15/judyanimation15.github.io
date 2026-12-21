@@ -177,6 +177,10 @@
   font-size: 12px;
   margin-bottom: 6px;
 }
+.remaster-list.view-grid .remaster-quality {
+  font-size: 12px;
+  margin-bottom: 6px;
+}
 .remaster-list.view-grid .remaster-meta {
   gap: 4px;
   margin-bottom: 6px;

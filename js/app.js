@@ -148,6 +148,7 @@ function applyCatalogMode() {
   resetCustomSelect('year');
   resetCustomSelect('genre');
   resetCustomSelect('country');
+  resetCustomSelect('quality');
   applyCatalogFilters();
 }
 
@@ -171,6 +172,7 @@ function cardHTML(m) {
   <div class="remaster-info">
     <h3 class="remaster-title"><a href="${href}">${esc(m.titleRu)}</a></h3>
     <div class="remaster-title-ru">${esc(m.title)}</div>
+    <div class="remaster-quality">Качество: ${esc(m.quality)}</div>
     <div class="remaster-meta">
       <span class="remaster-tag year">${esc(m.year)}</span>
       ${(m.genres || []).map(g => `<span class="remaster-tag">${esc(g)}</span>`).join('')}
@@ -339,11 +341,13 @@ function applyCatalogFilters() {
   const year    = getCustomSelectValue('year');
   const genre   = getCustomSelectValue('genre');
   const country = getCustomSelectValue('country');
+  const quality = getCustomSelectValue('quality');
   let filtered = base.filter(m => {
     if (q && !(m.titleRu + ' ' + m.title).toLowerCase().includes(q)) return false;
     if (year    && String(m.year) !== year) return false;
     if (genre   && !(m.genres || []).includes(genre)) return false;
     if (country && !(m.country || []).includes(country)) return false;
+    if (quality && !(m.quality || []).includes(quality)) return false;
     return true;
   });
   filtered = sortList(filtered, 'catalogSort');
@@ -359,6 +363,7 @@ function updateCatalogBadge() {
     getCustomSelectValue('year'),
     getCustomSelectValue('genre'),
     getCustomSelectValue('country'),
+    getCustomSelectValue('quality'),
   ].filter(Boolean).length;
   if (filtersBadge) { filtersBadge.textContent = active; filtersBadge.style.display = active ? 'inline-flex' : 'none'; }
   filtersToggle?.classList.toggle('has-active', active > 0);
@@ -367,7 +372,10 @@ function updateCatalogBadge() {
 $('#f-search')?.addEventListener('input', applyCatalogFilters);
 $('#filter-reset')?.addEventListener('click', () => {
   const searchEl = $('#f-search'); if (searchEl) searchEl.value = '';
-  resetCustomSelect('year'); resetCustomSelect('genre'); resetCustomSelect('country');
+  resetCustomSelect('year');
+  resetCustomSelect('genre');
+  resetCustomSelect('country');
+  resetCustomSelect('quality');
   applyCatalogFilters();
 });
 
@@ -387,6 +395,7 @@ function initCatalogFilters() {
   fillCustomSelect('year',    base.map(m => m.year),        'Все годы', applyCatalogFilters);
   fillCustomSelect('genre',   base.flatMap(m => m.genres),  'Все жанры', applyCatalogFilters);
   fillCustomSelect('country', base.flatMap(m => m.country), 'Все страны', applyCatalogFilters);
+  fillCustomSelect('quality', base.map(m => m.quality), 'Все качество', applyCatalogFilters);
 }
 
 function setView(v) {
