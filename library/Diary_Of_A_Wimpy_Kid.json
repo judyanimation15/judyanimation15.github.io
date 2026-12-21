@@ -3,6 +3,7 @@
   "title": "Diary of a Wimpy Kid",
   "titleRu": "Дневник слабака",
   "year": "2010",
+  "remaster": true,
   "country": ["США", "Великобритания"],
   "genres": ["Драма", "Комедия", "Семейный"],
   "director": ["Тор Фройденталь"],

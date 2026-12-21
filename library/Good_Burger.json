@@ -3,6 +3,7 @@
   "title": "Good Burger",
   "titleRu": "Отличный гамбургер",
   "year": "1997",
+  "remaster": true,
   "country": ["США"],
   "genres": ["Комедия", "Семейный"],
   "director": ["Брайан Роббинс"],

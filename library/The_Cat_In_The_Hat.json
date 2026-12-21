@@ -3,6 +3,7 @@
   "title": "The Cat in the Hat",
   "titleRu": "Кот",
   "year": "2003",
+  "remaster": true,
   "country": ["США", "Канада"],
   "genres": ["Фэнтези", "Комедия", "Приключения", "Семейный"],
   "director": ["Бо Уэлш"],

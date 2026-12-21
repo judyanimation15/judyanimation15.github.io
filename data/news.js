@@ -23,7 +23,7 @@ const newsData = [
     text: "Новый ремастер уже на трекерах. Приятного просмотра!",
     tags: ["Ремастер"],
     image: "images/screenshots/Epic/Epic_Poster.webp",
-    link: "movie.html?id=Epic",
+    link: "movie.html?id=Epic&from=remasters",
     linkText: "Подробнее"
   },
 ];

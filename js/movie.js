@@ -1,24 +1,33 @@
-/* =====================================================
-pixarincparr — страница фильма
-Источник данных выбирается по ?source=library | remasters
-Оба массива (libraryData / remastersData) должны быть подключены в movie.html
-===================================================== */
 (function () {
 'use strict';
 
-// ---------- Утилиты ----------
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({
-  '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
+  '&': '&amp;',
+  '<': '&lt;',
+  '>': '&gt;',
+  '"': '&quot;',
+  "'": '&#39;'
 }[c]));
 
-// ---------- Тема ----------
+function cleanKeys(o) {
+  if (!o || typeof o !== 'object') return;
+  const keys = Object.keys(o);
+  const renames = [];
+  for (const k of keys) {
+    const t = k.trim();
+    if (t !== k) renames.push([k, t]);
+    if (typeof o[k] === 'string') o[k] = o[k].trim();
+    else if (Array.isArray(o[k])) o[k] = o[k].map(x => typeof x === 'string' ? x.trim() : x);
+  }
+  for (const [oldK, newK] of renames) { o[newK] = o[oldK]; delete o[oldK]; }
+}
+
 const themeBtn = document.querySelector('.theme-toggle');
 function applyTheme(t) {
   document.body.classList.toggle('light', t === 'light');
   themeBtn?.setAttribute('aria-label', t === 'light' ? 'Включить тёмную тему' : 'Включить светлую тему');
 }
-const savedTheme = localStorage.getItem('theme') ||
-  (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+const savedTheme = localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
 applyTheme(savedTheme);
 themeBtn?.addEventListener('click', () => {
   const next = document.body.classList.contains('light') ? 'dark' : 'light';
@@ -26,60 +35,40 @@ themeBtn?.addEventListener('click', () => {
   applyTheme(next);
 });
 
-// ---------- Бургер ----------
 const burger = document.querySelector('.burger');
 const navLinks = document.querySelector('.nav-links');
-burger?.addEventListener('click', () => {
-  burger.classList.toggle('open');
-  navLinks?.classList.toggle('open');
-});
-document.querySelectorAll('.nav-links a').forEach(a => a.addEventListener('click', () => {
-  burger?.classList.remove('open');
-  navLinks?.classList.remove('open');
-}));
+burger?.addEventListener('click', () => { burger.classList.toggle('open'); navLinks?.classList.toggle('open'); });
+document.querySelectorAll('.nav-links a').forEach(a => a.addEventListener('click', () => { burger?.classList.remove('open'); navLinks?.classList.remove('open'); }));
 
-// ---------- Параметры и источник ----------
 const params = new URLSearchParams(location.search);
 const id = params.get('id');
-const source = params.get('source') || 'remasters';
+const from = params.get('from'); // 'remasters' | 'library' | null
 const root = document.getElementById('movie-content');
 
-function getDataSource() {
-  if (source === 'library') {
-    return (typeof libraryData !== 'undefined' && Array.isArray(libraryData))
-      ? libraryData : null;
-  }
-  return (typeof remastersData !== 'undefined' && Array.isArray(remastersData))
-    ? remastersData : null;
+function getBackUrl(movie) {
+  if (from === 'library')   return 'index.html#library';
+  if (from === 'remasters') return 'index.html#remasters';
+  // fallback — по полю remaster
+  return movie && movie.remaster ? 'index.html#remasters' : 'index.html#library';
+}
+function getBackLabel(movie) {
+  if (from === 'library')   return 'К библиотеке';
+  if (from === 'remasters') return 'К ремастерам';
+  return movie && movie.remaster ? 'К ремастерам' : 'К библиотеке';
 }
 
-function getBackUrl() {
-  return source === 'library'
-    ? 'library.html'
-    : 'index.html#remasters';
-}
-
-// ---------- Загрузка и рендер ----------
 function loadAndRenderMovie() {
-  if (!id) {
-    showNotFound();
+  if (!id) { showNotFound(null); return; }
+  if (typeof libraryData === 'undefined' || !Array.isArray(libraryData)) {
+    console.error('libraryData не найден. Подключён ли data/library.js?');
+    showNotFound(null);
     return;
   }
+  libraryData.forEach(cleanKeys);
 
-  const data = getDataSource();
-  if (!data) {
-    console.error('Данные не найдены. Подключён ли data/' + source + '.js?');
-    showNotFound();
-    return;
-  }
+  const movie = libraryData.find(m => m.id === id);
+  if (!movie) { showNotFound(null); return; }
 
-  const movie = data.find(m => m.id === id);
-  if (!movie) {
-    showNotFound();
-    return;
-  }
-
-  // Нормализация
   movie.title = String(movie.title ?? '').trim();
   movie.titleRu = String(movie.titleRu ?? '').trim();
   movie.year = String(movie.year ?? '').trim();
@@ -92,56 +81,43 @@ function loadAndRenderMovie() {
   if (movie.nnmclub) movie.nnmclub = String(movie.nnmclub).trim();
   movie.poster = String(movie.poster ?? '').trim();
   movie.screenshots = (movie.screenshots || []).map(s => String(s).trim());
+  movie.remaster = Boolean(movie.remaster);
 
   renderMovie(movie);
 }
 
-function showNotFound() {
+function showNotFound(movie) {
+  const backUrl = getBackUrl(movie);
+  const backLabel = getBackLabel(movie);
   root.innerHTML = `<div class="stub-card">
-    <div class="stub-icon">
-      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-    </div>
-    <h2>Фильм не найден</h2>
-    <p>Возможно, он был удалён или ссылка устарела.</p>
-    <a class="btn btn-more" href="${getBackUrl()}" style="margin-top:18px;display:inline-flex">← Вернуться</a>
-  </div>`;
+  <div class="stub-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></div>
+  <h2>Фильм не найден</h2>
+  <p>Возможно, он был удалён или ссылка устарела.</p>
+  <a class="btn btn-more" href="${backUrl}" style="margin-top:18px;display:inline-flex">← ${backLabel}</a>
+</div>`;
   document.title = 'Фильм не найден — pixarincparr';
 }
 
 function renderMovie(movie) {
   document.title = `${movie.titleRu} (${movie.year}) — pixarincparr`;
-
   const setMeta = (name, content, prop = false) => {
     let el = document.querySelector(prop ? `meta[property="${name}"]` : `meta[name="${name}"]`);
-    if (!el) {
-      el = document.createElement('meta');
-      if (prop) el.setAttribute('property', name); else el.setAttribute('name', name);
-      document.head.appendChild(el);
-    }
+    if (!el) { el = document.createElement('meta'); if (prop) el.setAttribute('property', name); else el.setAttribute('name', name); document.head.appendChild(el); }
     el.setAttribute('content', content);
   };
   setMeta('description', movie.description.slice(0, 160));
-  setMeta('og:title',       `${movie.titleRu} (${movie.year})`, true);
-  setMeta('og:description', movie.description.slice(0, 160),    true);
-  setMeta('og:image',       movie.poster,                       true);
+  setMeta('og:title', `${movie.titleRu} (${movie.year})`, true);
+  setMeta('og:description', movie.description.slice(0, 160), true);
+  setMeta('og:image', movie.poster, true);
 
   const hasTrackers = Boolean(movie.rutracker || movie.nnmclub);
   const trackersHTML = hasTrackers
-    ? `<div class="movie-trackers">
-        ${movie.rutracker ? `<a class="btn btn-tracker" href="${esc(movie.rutracker)}" target="_blank" rel="noopener">rutracker</a>` : ''}
-        ${movie.nnmclub   ? `<a class="btn btn-tracker" href="${esc(movie.nnmclub)}" target="_blank" rel="noopener">nnmclub</a>`   : ''}
-      </div>`
-    : `<div class="movie-trackers">
-        <span class="soon-release soon-release-page">
-          <span class="soon-dot"></span> Скоро релиз — трекеры будут добавлены позже
-        </span>
-      </div>`;
+    ? `<div class="movie-trackers">${movie.rutracker ? `<a class="btn btn-tracker" href="${esc(movie.rutracker)}" target="_blank" rel="noopener">rutracker</a>` : ''}${movie.nnmclub ? `<a class="btn btn-tracker" href="${esc(movie.nnmclub)}" target="_blank" rel="noopener">nnmclub</a>` : ''}</div>`
+    : `<div class="movie-trackers"><span class="soon-release soon-release-page"><span class="soon-dot"></span> Скоро релиз — трекеры будут добавлены позже</span></div>`;
 
   root.innerHTML = `
     <div class="movie-hero">
-      <div class="movie-poster">
-        <img src="${esc(movie.poster)}" alt="Постер: ${esc(movie.titleRu)}" loading="eager">
-      </div>
+      <div class="movie-poster"><img src="${esc(movie.poster)}" alt="Постер: ${esc(movie.titleRu)}" loading="eager"></div>
       <div>
         <h1 class="movie-title">${esc(movie.titleRu)}</h1>
         <div class="movie-title-ru">${esc(movie.title)}</div>
@@ -159,24 +135,18 @@ function renderMovie(movie) {
     ${movie.screenshots?.length ? `
       <h2 class="movie-shots-title">Кадры из фильма</h2>
       <div class="movie-shots">
-        ${movie.screenshots.map((s, i) => `
-          <a class="movie-shot" href="${esc(s)}" target="_blank" rel="noopener">
-            <img src="${esc(s)}" alt="Кадр ${i + 1} — ${esc(movie.titleRu)}" loading="lazy" decoding="async">
-          </a>
-        `).join('')}
+        ${movie.screenshots.map((s, i) => `<a class="movie-shot" href="${esc(s)}" target="_blank" rel="noopener"><img src="${esc(s)}" alt="Кадр ${i + 1} — ${esc(movie.titleRu)}" loading="lazy" decoding="async"></a>`).join('')}
       </div>
     ` : ''}
   `;
 
-  // Обновляем ссылку «К каталогу» под источник
   const backLink = document.querySelector('.movie-back');
   if (backLink) {
-    backLink.setAttribute('href', getBackUrl());
+    backLink.setAttribute('href', getBackUrl(movie));
     const label = backLink.querySelector('span');
-    if (label) label.textContent = source === 'library' ? 'К библиотеке' : 'К ремастерам';
+    if (label) label.textContent = getBackLabel(movie);
   }
 }
 
 loadAndRenderMovie();
-
 })();
