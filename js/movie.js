@@ -1,6 +1,7 @@
 /* =====================================================
 pixarincparr — страница фильма
-Данные берутся из remasters/remasters.js (глобальный массив remastersData)
+Источник данных выбирается по ?source=library | remasters
+Оба массива (libraryData / remastersData) должны быть подключены в movie.html
 ===================================================== */
 (function () {
 'use strict';
@@ -32,43 +33,65 @@ burger?.addEventListener('click', () => {
   burger.classList.toggle('open');
   navLinks?.classList.toggle('open');
 });
+document.querySelectorAll('.nav-links a').forEach(a => a.addEventListener('click', () => {
+  burger?.classList.remove('open');
+  navLinks?.classList.remove('open');
+}));
 
-// ---------- Рендер фильма ----------
+// ---------- Параметры и источник ----------
 const params = new URLSearchParams(location.search);
 const id = params.get('id');
+const source = params.get('source') || 'remasters';
 const root = document.getElementById('movie-content');
 
+function getDataSource() {
+  if (source === 'library') {
+    return (typeof libraryData !== 'undefined' && Array.isArray(libraryData))
+      ? libraryData : null;
+  }
+  return (typeof remastersData !== 'undefined' && Array.isArray(remastersData))
+    ? remastersData : null;
+}
+
+function getBackUrl() {
+  return source === 'library'
+    ? 'library.html'
+    : 'index.html#remasters';
+}
+
+// ---------- Загрузка и рендер ----------
 function loadAndRenderMovie() {
   if (!id) {
     showNotFound();
     return;
   }
 
-  if (typeof remastersData === 'undefined' || !Array.isArray(remastersData)) {
-    console.error('remastersData не найден. Подключён ли remasters/remasters.js?');
+  const data = getDataSource();
+  if (!data) {
+    console.error('Данные не найдены. Подключён ли data/' + source + '.js?');
     showNotFound();
     return;
   }
 
-  const movie = remastersData.find(m => m.id === id);
+  const movie = data.find(m => m.id === id);
   if (!movie) {
     showNotFound();
     return;
   }
 
-  // Нормализация (на случай пробелов в данных)
-  movie.title = movie.title.trim();
-  movie.titleRu = movie.titleRu.trim();
-  movie.year = movie.year.trim();
-  movie.description = movie.description.trim();
-  movie.country = movie.country.map(c => c.trim());
-  movie.genres = movie.genres.map(g => g.trim());
-  movie.director = movie.director.map(d => d.trim());
-  movie.actors = movie.actors.map(a => a.trim());
-  if (movie.rutracker) movie.rutracker = movie.rutracker.trim();
-  if (movie.nnmclub) movie.nnmclub = movie.nnmclub.trim();
-  movie.poster = movie.poster.trim();
-  movie.screenshots = movie.screenshots.map(s => s.trim());
+  // Нормализация
+  movie.title = String(movie.title ?? '').trim();
+  movie.titleRu = String(movie.titleRu ?? '').trim();
+  movie.year = String(movie.year ?? '').trim();
+  movie.description = String(movie.description ?? '').trim();
+  movie.country = (movie.country || []).map(c => String(c).trim());
+  movie.genres = (movie.genres || []).map(g => String(g).trim());
+  movie.director = (movie.director || []).map(d => String(d).trim());
+  movie.actors = (movie.actors || []).map(a => String(a).trim());
+  if (movie.rutracker) movie.rutracker = String(movie.rutracker).trim();
+  if (movie.nnmclub) movie.nnmclub = String(movie.nnmclub).trim();
+  movie.poster = String(movie.poster ?? '').trim();
+  movie.screenshots = (movie.screenshots || []).map(s => String(s).trim());
 
   renderMovie(movie);
 }
@@ -80,13 +103,14 @@ function showNotFound() {
     </div>
     <h2>Фильм не найден</h2>
     <p>Возможно, он был удалён или ссылка устарела.</p>
-    <a class="btn btn-more" href="index.html#remasters" style="margin-top:18px;display:inline-flex">← Вернуться в каталог</a>
+    <a class="btn btn-more" href="${getBackUrl()}" style="margin-top:18px;display:inline-flex">← Вернуться</a>
   </div>`;
   document.title = 'Фильм не найден — pixarincparr';
 }
 
 function renderMovie(movie) {
   document.title = `${movie.titleRu} (${movie.year}) — pixarincparr`;
+
   const setMeta = (name, content, prop = false) => {
     let el = document.querySelector(prop ? `meta[property="${name}"]` : `meta[name="${name}"]`);
     if (!el) {
@@ -143,6 +167,14 @@ function renderMovie(movie) {
       </div>
     ` : ''}
   `;
+
+  // Обновляем ссылку «К каталогу» под источник
+  const backLink = document.querySelector('.movie-back');
+  if (backLink) {
+    backLink.setAttribute('href', getBackUrl());
+    const label = backLink.querySelector('span');
+    if (label) label.textContent = source === 'library' ? 'К библиотеке' : 'К ремастерам';
+  }
 }
 
 loadAndRenderMovie();

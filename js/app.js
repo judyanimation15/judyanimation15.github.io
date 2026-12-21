@@ -1,7 +1,7 @@
 /* =====================================================
 pixarincparr — главная логика сайта
-Данные берутся из remasters/remasters.js (глобальный массив remastersData)
-Новости — из remasters/news.js (глобальный массив newsData)
+Данные берутся из data/remasters.js (remastersData)
+и data/news.js (newsData)
 ===================================================== */
 (function () {
 'use strict';
@@ -37,40 +37,6 @@ async function copyText(text) {
     catch { toast('Не удалось скопировать'); }
     document.body.removeChild(ta);
   }
-}
-
-// ---------- ЗАГРУЗКА ДАННЫХ ИЗ remasters.js ----------
-function loadMoviesData() {
-  if (typeof remastersData === 'undefined' || !Array.isArray(remastersData)) {
-    console.error('remastersData не найден. Подключён ли remasters/remasters.js?');
-    if (emptyEl) {
-      emptyEl.style.display = 'block';
-      emptyEl.innerHTML = '<div class="remaster-empty-icon">⚠️</div><p>Не удалось загрузить каталог фильмов</p>';
-    }
-    return;
-  }
-
-  // Нормализация полей (убираем лишние пробелы)
-  remastersData.forEach(movie => {
-    movie.id = movie.id.trim();
-    movie.title = movie.title.trim();
-    movie.titleRu = movie.titleRu.trim();
-    movie.year = movie.year.trim();
-    movie.description = movie.description.trim();
-    movie.country = movie.country.map(c => c.trim());
-    movie.genres = movie.genres.map(g => g.trim());
-    movie.director = movie.director.map(d => d.trim());
-    movie.actors = movie.actors.map(a => a.trim());
-    if (movie.rutracker) movie.rutracker = movie.rutracker.trim();
-    if (movie.nnmclub) movie.nnmclub = movie.nnmclub.trim();
-    movie.poster = movie.poster.trim();
-    movie.screenshots = movie.screenshots.map(s => s.trim());
-  });
-
-  initFilters();
-  initSort();
-  applyFilters();
-  updateFiltersBadge();
 }
 
 // ---------- ТЕМА ----------
@@ -110,6 +76,7 @@ const sections = {
   contacts:  $('#section-contacts'),
 };
 const navItems = $$('.nav-links a[data-section]');
+
 function showSection(name) {
   Object.entries(sections).forEach(([k, el]) => {
     if (!el) return;
@@ -122,6 +89,7 @@ function showSection(name) {
   });
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
+
 function routeFromHash() {
   const hash = (location.hash || '#donate').replace('#', '');
   if (sections[hash]) showSection(hash);
@@ -132,12 +100,15 @@ window.addEventListener('hashchange', routeFromHash);
 // ---------- ДОНАТ ----------
 const bankBtns = $$('.bank-btn');
 const requisites = $$('.requisites');
+
 function selectBank(id) {
   bankBtns.forEach(b => b.classList.toggle('active', b.dataset.bank === id));
   requisites.forEach(r => r.classList.toggle('show', r.dataset.bank === id));
   if (id) localStorage.setItem('bank', id);
 }
+
 bankBtns.forEach(b => b.addEventListener('click', () => selectBank(b.dataset.bank)));
+
 const savedBank = localStorage.getItem('bank');
 if (savedBank && $(`.bank-btn[data-bank="${savedBank}"]`)) selectBank(savedBank);
 else if (bankBtns[0]) selectBank(bankBtns[0].dataset.bank);
@@ -158,11 +129,13 @@ $$('.contact-item[data-copy]').forEach(c => {
   });
 });
 
-// ---------- КАТАЛОГ РЕМЕЙКОВ ----------
-const listEl   = $('.remaster-list');
-const countNum = $('.count-num');
-const emptyEl  = $('.remaster-empty');
-const viewBtns = $$('.view-btn');
+// =====================================================
+// ИИ-РЕМАСТЕРЫ
+// =====================================================
+const listEl   = $('#remaster-list');
+const countNum = $('#count-num');
+const emptyEl  = $('#remaster-empty');
+const viewBtns = $$('#view-switch .view-btn');
 
 function hasTrackers(m) {
   return Boolean(m.rutracker || m.nnmclub);
@@ -231,7 +204,6 @@ function fillCustomSelect(filterName, values, placeholder, onChange = applyFilte
   const valueEl = wrapper.querySelector('.custom-select-value');
 
   optionsEl.innerHTML = '';
-
   const unique = [...new Set(values.filter(Boolean))].sort((a, b) => a.localeCompare(b, 'ru'));
 
   const allOpt = document.createElement('div');
@@ -269,7 +241,6 @@ function fillCustomSelect(filterName, values, placeholder, onChange = applyFilte
   });
 }
 
-
 document.addEventListener('click', (e) => {
   if (!e.target.closest('.custom-select')) {
     document.querySelectorAll('.custom-select.open').forEach(s => s.classList.remove('open'));
@@ -298,9 +269,7 @@ function resetCustomSelect(filterName) {
   });
 }
 
-// =====================================================
-// СОРТИРОВКА
-// =====================================================
+// ---------- СОРТИРОВКА РЕМЕЙКОВ ----------
 const SORT_OPTIONS = [
   { value: 'default',    label: 'По умолчанию' },
   { value: 'title-asc',  label: 'Название А→Я' },
@@ -318,13 +287,11 @@ if (!SORT_OPTIONS.some(o => o.value === currentSort)) {
 function initSort() {
   const wrapper = document.querySelector('.custom-select[data-sort="sort"]');
   if (!wrapper) return;
-
   const optionsEl = wrapper.querySelector('.custom-select-options');
   const trigger   = wrapper.querySelector('.custom-select-trigger');
   const valueEl   = wrapper.querySelector('.custom-select-value');
 
   optionsEl.innerHTML = '';
-
   SORT_OPTIONS.forEach(opt => {
     const el = document.createElement('div');
     el.className = 'custom-option' + (opt.value === currentSort ? ' selected' : '');
@@ -361,20 +328,18 @@ function initSort() {
 function sortList(list) {
   const arr = [...list];
   switch (currentSort) {
-    case 'title-asc':
-      return arr.sort((a, b) => a.titleRu.localeCompare(b.titleRu, 'ru'));
-    case 'title-desc':
-      return arr.sort((a, b) => b.titleRu.localeCompare(a.titleRu, 'ru'));
-    case 'year-desc':
-      return arr.sort((a, b) => b.year.localeCompare(a.year, 'ru'));
-    case 'year-asc':
-      return arr.sort((a, b) => a.year.localeCompare(b.year, 'ru'));
-    default:
-      return arr;
+    case 'title-asc':  return arr.sort((a, b) => a.titleRu.localeCompare(b.titleRu, 'ru'));
+    case 'title-desc': return arr.sort((a, b) => b.titleRu.localeCompare(a.titleRu, 'ru'));
+    case 'year-desc':  return arr.sort((a, b) => b.year.localeCompare(a.year, 'ru'));
+    case 'year-asc':   return arr.sort((a, b) => a.year.localeCompare(b.year, 'ru'));
+    default:           return arr;
   }
 }
 
+// ---------- ФИЛЬТРЫ РЕМЕЙКОВ ----------
 function applyFilters() {
+  if (typeof remastersData === 'undefined' || !Array.isArray(remastersData)) return;
+
   const q       = ($('#f-search')?.value || '').toLowerCase().trim();
   const year    = getCustomSelectValue('year');
   const genre   = getCustomSelectValue('genre');
@@ -389,13 +354,12 @@ function applyFilters() {
   });
 
   filtered = sortList(filtered);
-
   render(filtered);
   updateFiltersBadge();
 }
 
-const filtersToggle = $('.filters-toggle');
-const filtersBadge  = $('.filters-badge');
+const filtersToggle = $('#filters-toggle');
+const filtersBadge  = $('#filters-badge');
 
 function updateFiltersBadge() {
   const active = [
@@ -422,26 +386,28 @@ $('#filter-reset')?.addEventListener('click', () => {
   applyFilters();
 });
 
-// ---------- ПАНЕЛЬ ФИЛЬТРОВ ----------
-const filtersPanel = $('.filters-panel');
-const filtersOverlay = $('.filters-overlay');
+// ---------- ПАНЕЛЬ ФИЛЬТРОВ РЕМЕЙКОВ ----------
+const filtersPanel   = $('#filters-panel');
+const filtersOverlay = $('#filters-overlay');
 
 function openFilters() {
   filtersPanel?.classList.add('open');
   if (filtersOverlay) { filtersOverlay.hidden = false; filtersOverlay.classList.add('show'); }
 }
+
 function closeFilters() {
   filtersPanel?.classList.remove('open');
   if (filtersOverlay) { filtersOverlay.hidden = true; filtersOverlay.classList.remove('show'); }
 }
 
 filtersToggle?.addEventListener('click', openFilters);
-$('.filters-close')?.addEventListener('click', closeFilters);
+$('#filters-close')?.addEventListener('click', closeFilters);
 filtersOverlay?.addEventListener('click', closeFilters);
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeFilters(); });
 
-// ---------- ИНИЦИАЛИЗАЦИЯ ФИЛЬТРОВ ----------
+// ---------- ИНИЦИАЛИЗАЦИЯ ФИЛЬТРОВ РЕМЕЙКОВ ----------
 function initFilters() {
+  if (typeof remastersData === 'undefined' || !Array.isArray(remastersData)) return;
   fillCustomSelect('year',    remastersData.map(m => m.year),              'Все годы');
   fillCustomSelect('genre',   remastersData.flatMap(m => m.genres),        'Все жанры');
   fillCustomSelect('country', remastersData.flatMap(m => m.country),       'Все страны');
@@ -454,15 +420,49 @@ function setView(v) {
   viewBtns.forEach(b => b.classList.toggle('active', b.dataset.view === v));
   localStorage.setItem('view', v);
 }
+
 viewBtns.forEach(b => b.addEventListener('click', () => setView(b.dataset.view)));
 setView(localStorage.getItem('view') || 'list');
+
+// ---------- ЗАГРУЗКА ДАННЫХ РЕМЕЙКОВ ----------
+function loadMoviesData() {
+  if (typeof remastersData === 'undefined' || !Array.isArray(remastersData)) {
+    console.error('remastersData не найден. Подключён ли data/remasters.js?');
+    if (emptyEl) {
+      emptyEl.style.display = 'block';
+      emptyEl.innerHTML = '<div class="remaster-empty-icon">⚠️</div><p>Не удалось загрузить каталог фильмов</p>';
+    }
+    return;
+  }
+
+  remastersData.forEach(movie => {
+    movie.id = movie.id.trim();
+    movie.title = movie.title.trim();
+    movie.titleRu = movie.titleRu.trim();
+    movie.year = movie.year.trim();
+    movie.description = movie.description.trim();
+    movie.country = movie.country.map(c => c.trim());
+    movie.genres = movie.genres.map(g => g.trim());
+    movie.director = movie.director.map(d => d.trim());
+    movie.actors = movie.actors.map(a => a.trim());
+    if (movie.rutracker) movie.rutracker = movie.rutracker.trim();
+    if (movie.nnmclub) movie.nnmclub = movie.nnmclub.trim();
+    movie.poster = movie.poster.trim();
+    movie.screenshots = movie.screenshots.map(s => s.trim());
+  });
+
+  initFilters();
+  initSort();
+  applyFilters();
+  updateFiltersBadge();
+}
 
 // =====================================================
 // НОВОСТИ
 // =====================================================
 const newsListEl    = $('#news-list');
 const newsEmptyEl   = $('#news-empty');
-const newsCountNum  = $('.news-count-num');
+const newsCountNum  = $('#news-count-num');
 
 const NEWS_SORT_OPTIONS = [
   { value: 'date-desc', label: 'Сначала новые' },
@@ -479,10 +479,9 @@ function newsCardHTML(n) {
   const dateStr = new Date(n.date).toLocaleDateString('ru-RU', {
     day: 'numeric', month: 'long', year: 'numeric'
   });
+
   const imageBlock = n.image
-    ? `<div class="news-image">
-         <img src="remasters/${esc(n.image)}" alt="${esc(n.title)}" loading="lazy" decoding="async">
-       </div>`
+    ? `<div class="news-image"><img src="${esc(n.image)}" alt="${esc(n.title)}" loading="lazy" decoding="async"></div>`
     : '';
 
   return `<article class="news-card${n.image ? ' has-image' : ''}${n.link ? ' is-clickable' : ''}" id="news-${esc(n.id)}"${n.link ? ` data-link="${esc(n.link)}"` : ''}>
@@ -490,15 +489,11 @@ function newsCardHTML(n) {
     <div class="news-content">
       <div class="news-card-head">
         <time class="news-date" datetime="${esc(n.date)}">${esc(dateStr)}</time>
-        ${n.tags?.length
-          ? `<div class="news-tags">${n.tags.map(t => `<span class="news-tag">${esc(t)}</span>`).join('')}</div>`
-          : ''}
+        ${n.tags?.length ? `<div class="news-tags">${n.tags.map(t => `<span class="news-tag">${esc(t)}</span>`).join('')}</div>` : ''}
       </div>
       <h3 class="news-title">${esc(n.title)}</h3>
       <p class="news-text">${esc(n.text)}</p>
-      ${n.link
-        ? `<a class="btn btn-more news-link" href="${esc(n.link)}">${esc(n.linkText || 'Подробнее')}</a>`
-        : ''}
+      ${n.link ? `<a class="btn btn-more news-link" href="${esc(n.link)}">${esc(n.linkText || 'Подробнее')}</a>` : ''}
     </div>
   </article>`;
 }
@@ -511,7 +506,6 @@ newsListEl?.addEventListener('click', (e) => {
   }
 });
 
-
 function getNewsFilterValue(name) {
   return getCustomSelectValue(name);
 }
@@ -522,7 +516,7 @@ function resetNewsSelect(name) {
 
 function applyNewsFilters() {
   if (typeof newsData === 'undefined' || !Array.isArray(newsData)) {
-    console.error('newsData не найден. Подключён ли remasters/news.js?');
+    console.error('newsData не найден. Подключён ли data/news.js?');
     return;
   }
 
@@ -550,6 +544,7 @@ function applyNewsFilters() {
     if (newsEmptyEl) newsEmptyEl.style.display = 'none';
     newsListEl.innerHTML = arr.map(newsCardHTML).join('');
   }
+
   updateNewsFiltersBadge();
 }
 
@@ -559,8 +554,9 @@ function updateNewsFiltersBadge() {
     getNewsFilterValue('news-year'),
   ].filter(Boolean).length;
 
-  const badge = $('.news-filters-badge');
-  const btn   = $('.news-filters-toggle');
+  const badge = $('#news-filters-badge');
+  const btn   = $('#news-filters-toggle');
+
   if (badge) {
     badge.textContent = active;
     badge.style.display = active ? 'inline-flex' : 'none';
@@ -582,6 +578,7 @@ function initNewsSelects() {
     const optionsEl = wrapper.querySelector('.custom-select-options');
     const trigger   = wrapper.querySelector('.custom-select-trigger');
     const valueEl   = wrapper.querySelector('.custom-select-value');
+
     optionsEl.innerHTML = '';
     NEWS_SORT_OPTIONS.forEach(opt => {
       const el = document.createElement('div');
@@ -590,6 +587,7 @@ function initNewsSelects() {
       el.textContent = opt.label;
       optionsEl.appendChild(el);
     });
+
     const cur = NEWS_SORT_OPTIONS.find(o => o.value === newsSort) || NEWS_SORT_OPTIONS[0];
     valueEl.textContent = cur.label;
 
@@ -600,6 +598,7 @@ function initNewsSelects() {
       });
       wrapper.classList.toggle('open');
     });
+
     optionsEl.addEventListener('click', (e) => {
       const opt = e.target.closest('.custom-option');
       if (!opt) return;
@@ -616,19 +615,21 @@ function initNewsSelects() {
 }
 
 // ---------- ПАНЕЛЬ ФИЛЬТРОВ НОВОСТЕЙ ----------
-const newsFiltersPanel   = $('.news-filters-panel');
-const newsFiltersOverlay = $('.news-filters-overlay');
+const newsFiltersPanel   = $('#news-filters-panel');
+const newsFiltersOverlay = $('#news-filters-overlay');
+
 function openNewsFilters() {
   newsFiltersPanel?.classList.add('open');
   if (newsFiltersOverlay) { newsFiltersOverlay.hidden = false; newsFiltersOverlay.classList.add('show'); }
 }
+
 function closeNewsFilters() {
   newsFiltersPanel?.classList.remove('open');
   if (newsFiltersOverlay) { newsFiltersOverlay.hidden = true; newsFiltersOverlay.classList.remove('show'); }
 }
 
-$('.news-filters-toggle')?.addEventListener('click', openNewsFilters);
-$('.news-filters-close')?.addEventListener('click', closeNewsFilters);
+$('#news-filters-toggle')?.addEventListener('click', openNewsFilters);
+$('#news-filters-close')?.addEventListener('click', closeNewsFilters);
 newsFiltersOverlay?.addEventListener('click', closeNewsFilters);
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeNewsFilters(); });
 
