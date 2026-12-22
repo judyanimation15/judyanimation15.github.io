@@ -904,7 +904,6 @@
 }
 @media (max-width: 560px) {
   .remaster-list.view-grid {
-    grid-template-columns: 1fr;
     gap: 10px;   
   }
   .remaster-list.view-grid .remaster-card {

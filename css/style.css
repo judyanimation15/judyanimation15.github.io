@@ -292,6 +292,11 @@ body.light .theme-toggle .icon-moon { display: none; }
 /* =====================================================
 КАРТОЧКА ДОНАТА
 ===================================================== */
+.donate-text {
+  color: rgba(232, 0, 84, 1);
+}
+
+
 .donate-card {
   background: var(--card);
   border: 1px solid var(--field-border);
