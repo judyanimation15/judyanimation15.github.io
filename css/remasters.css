@@ -23,6 +23,9 @@
   border-color: var(--accent);
   box-shadow: 0 16px 34px -16px rgba(139,92,246,.55);
 }
+.remaster-quality {
+  margin-bottom: 10px;
+}
 .remaster-poster {
   width: 100px;
   height: 150px;
@@ -141,6 +144,7 @@
   background: rgba(139,92,246,.1);
   transform: translateY(-1px);
 }
+
 /* =====================================================
 ВИД СЕТКОЙ (плитка)
 ===================================================== */
@@ -211,6 +215,7 @@
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
 /* =====================================================
 СТРАНИЦА ФИЛЬМА (movie.html)
 ===================================================== */
@@ -334,6 +339,7 @@
   border-color: var(--accent);
   transform: translateY(-2px);
 }
+
 /* =====================================================
 ТУЛБАР + КНОПКА ФИЛЬТРОВ + ВИД
 ===================================================== */
@@ -343,7 +349,7 @@
   justify-content: space-between;
   margin-bottom: 16px;
   gap: 10px;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
 }
 .remaster-count {
   display: flex;
@@ -364,6 +370,7 @@
   align-items: center;
   gap: 10px;
 }
+
 /* --- Сортировка --- */
 .sort-select {
   min-width: 170px;
@@ -391,6 +398,7 @@
   flex: 1;
   text-align: left;
 }
+
 /* --- Переключатель вид (список/сетка) --- */
 .view-switch {
   display: flex;
@@ -433,8 +441,10 @@
   background: var(--field-bg);
   box-shadow: 0 2px 5px rgba(0,0,0,.2);
 }
+
 /* --- Фильтры --- */
 .filters-toggle {
+  position: relative;              /* якорь для абсолютного бейджа */
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -454,6 +464,7 @@
 .filters-toggle svg {
   width: 16px;
   height: 16px;
+  flex-shrink: 0;                  /* иконка больше не схлопывается */
   stroke: currentColor;
   fill: none;
   stroke-width: 2;
@@ -469,19 +480,42 @@
   border-color: rgba(139,92,246,.55);
   background: linear-gradient(135deg, rgba(139,92,246,.18), rgba(6,182,212,.18));
 }
+
+/* Бейдж вынесен из потока — не отнимает место у иконки */
 .filters-badge {
-  display: inline-flex;
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+  display: none;
   align-items: center;
   justify-content: center;
-  min-width: 20px;
-  height: 20px;
-  padding: 0 6px;
-  font-size: 11px;
-  font-weight: 800;
-  color: #fff;
-  background: var(--accent);
-  border-radius: 10px;
+  font-size: 12px;
+  pointer-events: none;
+  z-index: 1;
 }
+.filters-toggle.has-active .filters-badge,
+.filters-badge[style*="display: inline"],
+.filters-badge[style*="display: flex"],
+.filters-badge[style*="display: block"] {
+  display: inline-flex;
+}
+.filters-badge-count {
+  position: static;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  color: #fff;
+  font-weight: 800;
+  background-color: var(--accent);
+  border-radius: 50%;
+  line-height: 1;
+}
+
 /* =====================================================
 ВЫДВИЖНАЯ ПАНЕЛЬ ФИЛЬТРОВ
 ===================================================== */
@@ -624,6 +658,7 @@
   from { opacity: 0; }
   to   { opacity: 1; }
 }
+
 /* =====================================================
 ПУСТОЕ СОСТОЯНИЕ
 ===================================================== */
@@ -644,6 +679,7 @@
   font-size: 15px;
   line-height: 1.5;
 }
+
 /* =====================================================
 «СКОРО РЕЛИЗ»
 ===================================================== */
@@ -705,6 +741,7 @@
   width: 100%;
   justify-content: center;
 }
+
 /* =====================================================
 КАСТОМНЫЙ DROPDOWN (вместо нативного <select>)
 ===================================================== */
@@ -834,8 +871,6 @@
   padding: 20px 10px;
 }
 
-
-
 /* =====================================================
 МОБИЛЬНЫЕ (КАТАЛОГ И ФИЛЬМ)
 ===================================================== */
@@ -870,11 +905,12 @@
 @media (max-width: 560px) {
   .remaster-list.view-grid {
     grid-template-columns: 1fr;
-    gap: 10px;
+    gap: 10px;   
   }
   .remaster-list.view-grid .remaster-card {
     padding: 8px;
     gap: 8px;
+    text-align: center;
   }
   .remaster-list.view-grid .remaster-title {
     font-size: 13px;
@@ -911,14 +947,20 @@
   .filters-toggle svg {
     width: 17px;
     height: 17px;
+    flex-shrink: 0;
   }
   .filters-badge {
-    min-width: 18px;
+    top: -6px;
+    right: -6px;
+    width: 18px;
     height: 18px;
-    padding: 0 5px;
+    min-width: 18px;
+  }
+  .filters-badge-count {
     font-size: 10px;
   }
 }
+
 /* =====================================================
 НОВОСТИ (КАРТОЧКИ С КАРТИНКОЙ)
 ===================================================== */
@@ -1085,5 +1127,14 @@
     width: max-content;
     max-width: calc(100vw - 32px);
     z-index: 200;
+  }
+}
+
+@media (max-width: 320px) {
+  .remaster-toolbar {
+    justify-content: center;  
+  }
+  .toolbar-right {  
+    gap: 4px;
   }
 }

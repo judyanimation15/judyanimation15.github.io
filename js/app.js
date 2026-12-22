@@ -365,7 +365,15 @@ function updateCatalogBadge() {
     getCustomSelectValue('country'),
     getCustomSelectValue('quality'),
   ].filter(Boolean).length;
-  if (filtersBadge) { filtersBadge.textContent = active; filtersBadge.style.display = active ? 'inline-flex' : 'none'; }
+  if (filtersBadge) {
+    const countEl = filtersBadge.querySelector('.filters-badge-count');
+    if (countEl) {
+      countEl.textContent = active;
+    } else {
+      filtersBadge.textContent = active; // запасной вариант, если вложенного span нет
+    }
+    filtersBadge.style.display = active ? 'block' : 'none';
+  }
   filtersToggle?.classList.toggle('has-active', active > 0);
 }
 
