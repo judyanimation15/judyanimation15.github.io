@@ -1081,6 +1081,49 @@ const libraryData = [
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1892792"
   },
   {
+    "id": "Toy-Story",
+    "title": "Toy Story",
+    "titleRu": "История игрушек",
+    "year": "1995",
+    "quality": "UHD 2160p",
+    "remaster": false,
+    "country": [
+      "США"
+    ],
+    "genres": [
+      "Мультфильм",
+      "Фэнтези",
+      "Комедия",
+      "Приключения",
+      "Семейный"
+    ],
+    "director": [
+      "Джон Лассетер"
+    ],
+    "actors": [
+      "Том Хэнкс",
+      "Тим Аллен",
+      "Дон Риклз",
+      "Джим Варни",
+      "Уоллес Шоун",
+      "Джон Ратценбергер",
+      "Энни Поттс",
+      "Джон Моррис",
+      "Эрик фон Деттен",
+      "Лори Меткаф"
+    ],
+    "description": "Игрушки Энди начинают жить своей жизнью, как только он выходит из комнаты. В день рождения мальчика царит паника — все боятся появления новой игрушки, которая перетянет внимание на себя. И только любимчик Энди, ковбой Вуди, ни о чем не переживает. Но когда мальчик получает в подарок астронавта Базза Лайтера, Вуди очень быстро оказывается забыт. И тогда ковбой решает вернуть себе первое место в сердце Энди.",
+    "poster": "images/screenshots/Toy_Story/Toy_Story_Poster.webp",
+    "screenshots": [
+      "images/screenshots/Toy_Story/Toy_Story_1.png",
+      "images/screenshots/Toy_Story/Toy_Story_2.png",
+      "images/screenshots/Toy_Story/Toy_Story_3.png",
+      "images/screenshots/Toy_Story/Toy_Story_4.png"
+    ],
+    "rutracker": "",
+    "nnmclub": ""
+  },
+  {
     "id": "Toy-Story-of-Terror",
     "title": "Toy Story of Terror!",
     "titleRu": "История игрушек и ужасов!",
@@ -1339,6 +1382,51 @@ const libraryData = [
       "images/screenshots/Wreck_It_Ralph/Wreck_It_Ralph_2.png",
       "images/screenshots/Wreck_It_Ralph/Wreck_It_Ralph_3.png",
       "images/screenshots/Wreck_It_Ralph/Wreck_It_Ralph_4.png"
+    ],
+    "rutracker": "",
+    "nnmclub": ""
+  },
+  {
+    "id": "Zootopia",
+    "title": "Zootopia",
+    "titleRu": "Зверополис",
+    "year": "2016",
+    "quality": "FullHD 1080p",
+    "remaster": false,
+    "country": [
+      "США"
+    ],
+    "genres": [
+      "Мультфильм",
+      "Комедия",
+      "Детектив",
+      "Приключения",
+      "Семейный"
+    ],
+    "director": [
+      "Байрон Ховард",
+      "Рич Мур",
+      "Джаред Буш"
+    ],
+    "actors": [
+      "Джиннифер Гудвин",
+      "Джейсон Бейтман",
+      "Идрис Эльба",
+      "Дженни Слейт",
+      "Нейт Торренс",
+      "Бонни Хант",
+      "Дон Лейк",
+      "Томми Чонг",
+      "Дж.К. Симмонс",
+      "Октавия Спенсер"
+    ],
+    "description": "Добро пожаловать в Зверополис – современный город, населенный самыми разными животными, от огромных слонов до крошечных мышек. Зверополис разделен на районы, полностью повторяющие естественную среду обитания разных жителей – здесь есть и элитный район Площадь Сахары и неприветливый Тундратаун. В этом городе появляется новый офицер полиции, жизнерадостная зайчиха Джуди Хоппс, которая с первых дней работы понимает, как сложно быть маленькой и пушистой среди больших и сильных полицейских. Джуди хватается за первую же возможность проявить себя, несмотря на то, что ее партнером будет болтливый хитрый лис Ник Уайлд. Вдвоем им предстоит раскрыть сложное дело, от которого будет зависеть судьба всех обитателей Зверополиса.",
+    "poster": "images/screenshots/Zootopia/Zootopia_Poster.webp",
+    "screenshots": [
+      "images/screenshots/Zootopia/Zootopia_1.png",
+      "images/screenshots/Zootopia/Zootopia_2.png",
+      "images/screenshots/Zootopia/Zootopia_3.png",
+      "images/screenshots/Zootopia/Zootopia_4.png"
     ],
     "rutracker": "",
     "nnmclub": ""
