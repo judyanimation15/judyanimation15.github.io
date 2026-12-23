@@ -111,9 +111,13 @@ function renderMovie(movie) {
   setMeta('og:image', movie.poster, true);
 
   const hasTrackers = Boolean(movie.rutracker || movie.nnmclub);
-  const trackersHTML = hasTrackers
-    ? `<div class="movie-trackers">${movie.rutracker ? `<a class="btn btn-tracker" href="${esc(movie.rutracker)}" target="_blank" rel="noopener">rutracker</a>` : ''}${movie.nnmclub ? `<a class="btn btn-tracker" href="${esc(movie.nnmclub)}" target="_blank" rel="noopener">nnmclub</a>` : ''}</div>`
-    : `<div class="movie-trackers"><span class="soon-release soon-release-page"><span class="soon-dot"></span> Скоро релиз — трекеры будут добавлены позже</span></div>`;
+  let trackersHTML = '';
+
+  if (hasTrackers) {
+    trackersHTML = `<div class="movie-trackers">${movie.rutracker ? `<a class="btn btn-tracker" href="${esc(movie.rutracker)}" target="_blank" rel="noopener">rutracker</a>` : ''}${movie.nnmclub ? `<a class="btn btn-tracker" href="${esc(movie.nnmclub)}" target="_blank" rel="noopener">nnmclub</a>` : ''}</div>`;
+  } else if (from === 'remasters') {
+    trackersHTML = `<div class="movie-trackers"><span class="soon-release soon-release-page"><span class="soon-dot"></span> Скоро релиз — трекеры будут добавлены позже</span></div>`;
+  }
 
   root.innerHTML = `
     <div class="movie-hero">

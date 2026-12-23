@@ -155,11 +155,15 @@ function applyCatalogMode() {
 function hasTrackers(m) { return Boolean(m.rutracker || m.nnmclub); }
 
 function trackersBlock(m) {
-  if (!hasTrackers(m)) return `<span class="soon-release"><span class="soon-dot"></span>Скоро релиз</span>`;
-  return [
-    m.rutracker ? `<a class="btn btn-tracker" href="${esc(m.rutracker)}" target="_blank" rel="noopener">rutracker</a>` : '',
-    m.nnmclub   ? `<a class="btn btn-tracker" href="${esc(m.nnmclub)}" target="_blank" rel="noopener">nnmclub</a>`   : '',
-  ].filter(Boolean).join('');
+  if (hasTrackers(m)) {
+    return [
+      m.rutracker ? `<a class="btn btn-tracker" href="${esc(m.rutracker)}" target="_blank" rel="noopener">rutracker</a>` : '',
+      m.nnmclub   ? `<a class="btn btn-tracker" href="${esc(m.nnmclub)}" target="_blank" rel="noopener">nnmclub</a>`   : '',
+    ].filter(Boolean).join('');
+  }
+  return catalogMode === 'remasters'
+    ? `<span class="soon-release"><span class="soon-dot"></span>Скоро релиз</span>`
+    : '';
 }
 
 function cardHTML(m) {
@@ -370,7 +374,7 @@ function updateCatalogBadge() {
     if (countEl) {
       countEl.textContent = active;
     } else {
-      filtersBadge.textContent = active; // запасной вариант, если вложенного span нет
+      filtersBadge.textContent = active;
     }
     filtersBadge.style.display = active ? 'block' : 'none';
   }
