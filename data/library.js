@@ -893,7 +893,7 @@ const libraryData = [
       "Пол Рубенс"
     ],
     "description": "Пи-Ви, симпатичнейший бездельник, отправляется в дорогу, где ему предстоит встретить самых неожиданных людей: жуликов, хулиганов, ковбоев, экстравагантных официанток и многих других...",
-    "poster": "images/screenshots/Pee_Wee_Big_Adventure/Pee_wees_Big_Adventure_Poster.webp",
+    "poster": "images/screenshots/Pee_Wee_Big_Adventure/Pee_Wee_Big_Adventure_Poster.webp",
     "screenshots": [
       "images/screenshots/Pee_Wee_Big_Adventure/Pee_Wee_Big_Adventure 1.webp",
       "images/screenshots/Pee_Wee_Big_Adventure/Pee_Wee_Big_Adventure 2.webp",
