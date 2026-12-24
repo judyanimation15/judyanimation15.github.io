@@ -48,7 +48,6 @@ const root = document.getElementById('movie-content');
 function getBackUrl(movie) {
   if (from === 'library')   return 'index.html#library';
   if (from === 'remasters') return 'index.html#remasters';
-  // fallback — по полю remaster
   return movie && movie.remaster ? 'index.html#remasters' : 'index.html#library';
 }
 function getBackLabel(movie) {
@@ -105,9 +104,10 @@ function renderMovie(movie) {
     if (!el) { el = document.createElement('meta'); if (prop) el.setAttribute('property', name); else el.setAttribute('name', name); document.head.appendChild(el); }
     el.setAttribute('content', content);
   };
-  setMeta('description', movie.description.slice(0, 160));
+  const plainDesc = (movie.description || '').replace(/\s+/g, ' ').trim();
+  setMeta('description', plainDesc.slice(0, 160));
   setMeta('og:title', `${movie.titleRu} (${movie.year})`, true);
-  setMeta('og:description', movie.description.slice(0, 160), true);
+  setMeta('og:description', plainDesc.slice(0, 160), true);
   setMeta('og:image', movie.poster, true);
 
   const hasTrackers = Boolean(movie.rutracker || movie.nnmclub);
@@ -118,6 +118,13 @@ function renderMovie(movie) {
   } else if (from === 'remasters') {
     trackersHTML = `<div class="movie-trackers"><span class="soon-release soon-release-page"><span class="soon-dot"></span> Скоро релиз — трекеры будут добавлены позже</span></div>`;
   }
+
+  const descHtml = (movie.description || '')
+    .split('\n')
+    .map(line => line.trim())
+    .filter(line => line.length > 0)
+    .map(line => `<p class="desc movie-desc">${esc(line)}</p>`)
+    .join('');
 
   root.innerHTML = `
     <div class="movie-hero">
@@ -130,7 +137,7 @@ function renderMovie(movie) {
           ${movie.country.map(c => `<span class="remaster-tag">${esc(c)}</span>`).join('')}
           ${movie.genres.map(g => `<span class="remaster-tag">${esc(g)}</span>`).join('')}
         </div>
-        <p class="movie-desc">${esc(movie.description)}</p>
+        ${descHtml}
         ${trackersHTML}
       </div>
     </div>

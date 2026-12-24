@@ -94,6 +94,17 @@
   border-color: rgba(139,92,246,.45);
   background: rgba(139,92,246,.12);
 }
+
+/* =====================================================
+ОБЩИЕ СТИЛИ ДЛЯ АБЗАЦЕВ ОПИСАНИЯ (.desc)
+===================================================== */
+.desc {
+  margin: 0;
+}
+.desc + .desc {
+  margin-top: 6px;
+}
+
 .remaster-desc {
   font-size: 12.5px;
   line-height: 1.5;
@@ -303,6 +314,9 @@
   line-height: 1.6;
   color: var(--muted-2);
 }
+.movie-desc + .movie-desc {
+  margin-top: 8px;
+}
 .movie-desc span { font-weight: bold; }
 .movie-director { line-height: 2.6; color: var(--muted-2); }
 .movie-director span { font-weight: bold; }
@@ -444,7 +458,7 @@
 
 /* --- Фильтры --- */
 .filters-toggle {
-  position: relative;              /* якорь для абсолютного бейджа */
+  position: relative;
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -464,7 +478,7 @@
 .filters-toggle svg {
   width: 16px;
   height: 16px;
-  flex-shrink: 0;                  /* иконка больше не схлопывается */
+  flex-shrink: 0;
   stroke: currentColor;
   fill: none;
   stroke-width: 2;
@@ -480,8 +494,6 @@
   border-color: rgba(139,92,246,.55);
   background: linear-gradient(135deg, rgba(139,92,246,.18), rgba(6,182,212,.18));
 }
-
-/* Бейдж вынесен из потока — не отнимает место у иконки */
 .filters-badge {
   position: absolute;
   top: -8px;
@@ -783,7 +795,6 @@
   color: var(--muted);
   font-weight: 400;
 }
-/* РАЗДЕЛЁННЫЕ СТИЛИ — было объединено через запятую, что ломало иконку */
 .custom-select-arrow {
   width: 16px;
   height: 16px;
@@ -1089,14 +1100,12 @@
     justify-content: center;
   }
 }
-/* ===== Панель фильтров новостей ===== */
 .news-toolbar {
   margin-bottom: 18px;
 }
 .news-filters-panel .filters-panel-head h3 {
   color: var(--accent, #7c5cff);
 }
-/* ===== Сворачивание сортировки в иконку на маленьких экранах ===== */
 @media (max-width: 640px) {
   .sort-select {
     min-width: 42px;

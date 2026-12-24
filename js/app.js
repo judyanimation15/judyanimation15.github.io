@@ -169,24 +169,33 @@ function trackersBlock(m) {
 function cardHTML(m) {
   const from = catalogMode === 'remasters' ? 'remasters' : 'library';
   const href = `movie.html?id=${encodeURIComponent(m.id)}&from=${from}`;
+
+  // Разбиваем описание по переносам строк на отдельные абзацы с общим классом .desc
+  const descHtml = (m.description || '')
+    .split('\n')
+    .map(line => line.trim())
+    .filter(line => line.length > 0)
+    .map(line => `<p class="desc remaster-desc">${esc(line)}</p>`)
+    .join('');
+
   return `<article class="remaster-card" data-id="${esc(m.id)}">
-  <a class="remaster-poster" href="${href}">
-    <img src="${esc(m.poster)}" alt="Постер: ${esc(m.titleRu)}" loading="lazy" decoding="async">
-  </a>
-  <div class="remaster-info">
-    <h3 class="remaster-title"><a href="${href}">${esc(m.titleRu)}</a></h3>
-    <div class="remaster-title-ru">${esc(m.title)}</div>
-    <div class="remaster-quality">Качество: ${esc(m.quality)}</div>
-    <div class="remaster-meta">
-      <span class="remaster-tag year">${esc(m.year)}</span>
-      ${(m.genres || []).map(g => `<span class="remaster-tag">${esc(g)}</span>`).join('')}
-    </div>
-    <p class="remaster-desc">${esc(m.description)}</p>
-    <div class="remaster-actions">
-      <a class="btn btn-more" href="${href}">Подробнее</a>
-      ${trackersBlock(m)}
-    </div>
+<a class="remaster-poster" href="${href}">
+  <img src="${esc(m.poster)}" alt="Постер: ${esc(m.titleRu)}" loading="lazy" decoding="async">
+</a>
+<div class="remaster-info">
+  <h3 class="remaster-title"><a href="${href}">${esc(m.titleRu)}</a></h3>
+  <div class="remaster-title-ru">${esc(m.title)}</div>
+  <div class="remaster-quality">Качество: ${esc(m.quality)}</div>
+  <div class="remaster-meta">
+    <span class="remaster-tag year">${esc(m.year)}</span>
+    ${(m.genres || []).map(g => `<span class="remaster-tag">${esc(g)}</span>`).join('')}
   </div>
+  ${descHtml}
+  <div class="remaster-actions">
+    <a class="btn btn-more" href="${href}">Подробнее</a>
+    ${trackersBlock(m)}
+  </div>
+</div>
 </article>`;
 }
 
