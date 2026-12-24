@@ -57,7 +57,7 @@ body {
   align-items: center;
   background: var(--bg);
   color: var(--text);
-  padding: 100px 20px 40px;
+  padding: 70px 20px 40px;
   position: relative;
   overflow-x: hidden;
   transition: background .35s ease, color .35s ease;
