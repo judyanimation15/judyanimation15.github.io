@@ -34,10 +34,10 @@ const libraryData = [
     "description": "Вместе с забавным муравьём Фликом вы совершите путешествие в поисках храброго отряда воинов! Флик ищет добровольцев, готовых помочь ему победить агрессивных кузнечиков, угрожающих покою его большой семьи. Когда вместо воинов Флик находит лишь неуклюжую труппу цирковых жуков, единственной его надеждой на победу остаётся крепкая дружба и потрясающая сила воображения.",
     "poster": "images/screenshots/A_Bugs_Life/A_Bugs_Life_Poster.webp",
     "screenshots": [
-      "images/screenshots/A_Bugs_Life/A_Bugs_Life_1.png",
-      "images/screenshots/A_Bugs_Life/A_Bugs_Life_2.png",
-      "images/screenshots/A_Bugs_Life/A_Bugs_Life_3.png",
-      "images/screenshots/A_Bugs_Life/A_Bugs_Life_4.png"
+      "images/screenshots/A_Bugs_Life/A_Bugs_Life_1.webp",
+      "images/screenshots/A_Bugs_Life/A_Bugs_Life_2.webp",
+      "images/screenshots/A_Bugs_Life/A_Bugs_Life_3.webp",
+      "images/screenshots/A_Bugs_Life/A_Bugs_Life_4.webp"
     ],
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1893395"
@@ -78,10 +78,10 @@ const libraryData = [
     "description": "Это викторианская поучительная история о старом и ожесточившемся скупердяе Эбенезере Скрудже, который в течение одной ночи переживает испытание глубокого очищения. Мистер Скрудж — финансист/денежный меняла, который посвятил всю свою жизнь накоплению богатства. Он презирает всё, кроме денег, включая дружбу, любовь и рождественские праздники.",
     "poster": "images/screenshots/A_Christmas_Carol/A_Christmas_Carol_Poster.webp",
     "screenshots": [
-      "images/screenshots/A_Christmas_Carol/A_Christmas_Carol_1.png",
-      "images/screenshots/A_Christmas_Carol/A_Christmas_Carol_2.png",
-      "images/screenshots/A_Christmas_Carol/A_Christmas_Carol_3.png",
-      "images/screenshots/A_Christmas_Carol/A_Christmas_Carol_4.png"
+      "images/screenshots/A_Christmas_Carol/A_Christmas_Carol_1.webp",
+      "images/screenshots/A_Christmas_Carol/A_Christmas_Carol_2.webp",
+      "images/screenshots/A_Christmas_Carol/A_Christmas_Carol_3.webp",
+      "images/screenshots/A_Christmas_Carol/A_Christmas_Carol_4.webp"
     ],
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1897723"
@@ -120,10 +120,10 @@ const libraryData = [
     "description": "Царица Египта Клеопатра заключает пари с римским императором Юлием Цезарем о том, что её подданные смогут всего за три месяца построить для него грандиозный дворец. Великой чести руководить строительством удостоен архитектор Нумеробис, которого в случае неудачи бросят на растерзание крокодилам. Понимая, что в такие краткие сроки ему не уложиться, Нумеробис вызывает на помощь своего старого друга друида Панорамикса с зельем, дарующим сверхъестественную силу. А весёлые и находчивые друзья Астерикс и Обеликс сопровождают старца в Египет, чтобы помешать проискам Цезаря, не желающего проигрывать Клеопатре.",
     "poster": "images/screenshots/Asterix_And_Obelix_Mission_Cleopatra/Asterix_And_Obelix_Mission_Cleopatra_Poster.webp",
     "screenshots": [
-      "images/screenshots/Asterix_And_Obelix_Mission_Cleopatra/Asterix_And_Obelix_Mission_Cleopatra_1.png",
-      "images/screenshots/Asterix_And_Obelix_Mission_Cleopatra/Asterix_And_Obelix_Mission_Cleopatra_2.png",
-      "images/screenshots/Asterix_And_Obelix_Mission_Cleopatra/Asterix_And_Obelix_Mission_Cleopatra_3.png",
-      "images/screenshots/Asterix_And_Obelix_Mission_Cleopatra/Asterix_And_Obelix_Mission_Cleopatra_4.png"
+      "images/screenshots/Asterix_And_Obelix_Mission_Cleopatra/Asterix_And_Obelix_Mission_Cleopatra_1.webp",
+      "images/screenshots/Asterix_And_Obelix_Mission_Cleopatra/Asterix_And_Obelix_Mission_Cleopatra_2.webp",
+      "images/screenshots/Asterix_And_Obelix_Mission_Cleopatra/Asterix_And_Obelix_Mission_Cleopatra_3.webp",
+      "images/screenshots/Asterix_And_Obelix_Mission_Cleopatra/Asterix_And_Obelix_Mission_Cleopatra_4.webp"
     ],
     "rutracker": "https://rutracker.org/forum/viewtopic.php?t=6618101",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1891663"
@@ -164,10 +164,10 @@ const libraryData = [
     "description": "В 50-м году до нашей эры римский император Юлий Цезарь покорил Галлию. Только жители одной маленькой деревеньки отказались платить налоги римлянам, ведь у них есть волшебный напиток, с помощью которого они с лёгкостью могут дать отпор римским легионам. А однажды неразлучные друзья Астерикс и Обеликс и вовсе бросают вызов самому Цезарю.",
     "poster": "images/screenshots/Asterix_And_Obelix_Vs_Cesar/Asterix_And_Obelix_Vs_Cesar_Poster.webp",
     "screenshots": [
-      "images/screenshots/Asterix_And_Obelix_Vs_Cesar/Asterix_And_Obelix_Vs_Cesar_1.png",
-      "images/screenshots/Asterix_And_Obelix_Vs_Cesar/Asterix_And_Obelix_Vs_Cesar_2.png",
-      "images/screenshots/Asterix_And_Obelix_Vs_Cesar/Asterix_And_Obelix_Vs_Cesar_3.png",
-      "images/screenshots/Asterix_And_Obelix_Vs_Cesar/Asterix_And_Obelix_Vs_Cesar_4.png"
+      "images/screenshots/Asterix_And_Obelix_Vs_Cesar/Asterix_And_Obelix_Vs_Cesar_1.webp",
+      "images/screenshots/Asterix_And_Obelix_Vs_Cesar/Asterix_And_Obelix_Vs_Cesar_2.webp",
+      "images/screenshots/Asterix_And_Obelix_Vs_Cesar/Asterix_And_Obelix_Vs_Cesar_3.webp",
+      "images/screenshots/Asterix_And_Obelix_Vs_Cesar/Asterix_And_Obelix_Vs_Cesar_4.webp"
     ],
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1751661"
@@ -207,10 +207,10 @@ const libraryData = [
     "description": "Барри Би Нельсон — пчелка, только что закончившая колледж и весьма разочарованная дальнейшей карьерой. Ведь единственный выбор, открывающийся перед ней — сбор меда. Отправившись куда глаза глядят, Барри попадает в передрягу, из которой его вызволяет Ванесса, нью-йоркская цветочница. Барри немедленно влюбляется в спасительницу, и перебирается жить поближе к ней. Именно в Нью-Йорке он узнает, что мед, который с таким трудом добывают пчелы, люди съедают. И Барри решает предъявить человечеству иск.",
     "poster": "images/screenshots/Bee_Movie/Bee_Movie_Poster.webp",
     "screenshots": [
-      "images/screenshots/Bee_Movie/Bee_Movie_1.png",
-      "images/screenshots/Bee_Movie/Bee_Movie_2.png",
-      "images/screenshots/Bee_Movie/Bee_Movie_3.png",
-      "images/screenshots/Bee_Movie/Bee_Movie_4.png"
+      "images/screenshots/Bee_Movie/Bee_Movie_1.webp",
+      "images/screenshots/Bee_Movie/Bee_Movie_2.webp",
+      "images/screenshots/Bee_Movie/Bee_Movie_3.webp",
+      "images/screenshots/Bee_Movie/Bee_Movie_4.webp"
     ],
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1875097"
@@ -251,10 +251,10 @@ const libraryData = [
     "description": "Вместе с семейкой забавных монстров мальчик-сиротка живет в подземных катакомбах. Одежду ему теперь заменяет обычная коробка, зато каждую ночь он может разгуливать по тёмному городу и внушать страх обычным жителям. Однажды парень встречает очаровательную девчушку, которая поможет монстрам справиться со злобным аристократом, объявившем на них охоту.",
     "poster": "images/screenshots/The_Boxtrolls/The_Boxtrolls_Poster.webp",
     "screenshots": [
-      "images/screenshots/The_Boxtrolls/The_Boxtrolls_1.png",
-      "images/screenshots/The_Boxtrolls/The_Boxtrolls_2.png",
-      "images/screenshots/The_Boxtrolls/The_Boxtrolls_3.png",
-      "images/screenshots/The_Boxtrolls/The_Boxtrolls_4.png"
+      "images/screenshots/The_Boxtrolls/The_Boxtrolls_1.webp",
+      "images/screenshots/The_Boxtrolls/The_Boxtrolls_2.webp",
+      "images/screenshots/The_Boxtrolls/The_Boxtrolls_3.webp",
+      "images/screenshots/The_Boxtrolls/The_Boxtrolls_4.webp"
     ],
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1884494"
@@ -294,10 +294,10 @@ const libraryData = [
     "description": "Конрад и Салли Валден дома со своей рыбкой одни. На улице дождь и делать решительно нечего. Пока не появляется Кот в Шляпе. Он знакомит детей с их воображением. Поначалу это игры и развлечения, но затем всё выходит из-под контроля, и ему надо исчезнуть до прихода родителей…",
     "poster": "images/screenshots/The_Cat_In_The_Hat/The_Cat_In_The_Hat_Poster.webp",
     "screenshots": [
-      "images/screenshots/The_Cat_In_The_Hat/The_Cat_In_The_Hat_1.png",
-      "images/screenshots/The_Cat_In_The_Hat/The_Cat_In_The_Hat_2.png",
-      "images/screenshots/The_Cat_In_The_Hat/The_Cat_In_The_Hat_3.png",
-      "images/screenshots/The_Cat_In_The_Hat/The_Cat_In_The_Hat_4.png"
+      "images/screenshots/The_Cat_In_The_Hat/The_Cat_In_The_Hat_1.webp",
+      "images/screenshots/The_Cat_In_The_Hat/The_Cat_In_The_Hat_2.webp",
+      "images/screenshots/The_Cat_In_The_Hat/The_Cat_In_The_Hat_3.webp",
+      "images/screenshots/The_Cat_In_The_Hat/The_Cat_In_The_Hat_4.webp"
     ],
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1883438"
@@ -335,10 +335,10 @@ const libraryData = [
     "description": "Коралина, маленькая девочка, попадает в другой мир, скрытый за секретной дверцей. Этот мир — ее альтернативная жизнь, которая не перестает ее радовать, все здесь хорошо, но только до поры до времени. Однажды она понимает, что ее настоящим родителям за ее проделки угрожает смертельная опасность. Коралине придется найти выход из мира, наполненного призраками, в реальную жизнь…",
     "poster": "images/screenshots/Coraline/Coraline.webp",
     "screenshots": [
-      "images/screenshots/Coraline/Coraline_1.png",
-      "images/screenshots/Coraline/Coraline_2.png",
-      "images/screenshots/Coraline/Coraline_3.png",
-      "images/screenshots/Coraline/Coraline_4.png"
+      "images/screenshots/Coraline/Coraline_1.webp",
+      "images/screenshots/Coraline/Coraline_2.webp",
+      "images/screenshots/Coraline/Coraline_3.webp",
+      "images/screenshots/Coraline/Coraline_4.webp"
     ],
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1873455"
@@ -377,10 +377,10 @@ const libraryData = [
     "description": "Экранизация популярной серии книг Джеффа Кинни, повествующей о приключениях вполне себе среднего ученика такой же средней школы, Грега Хеффли и его лучшего друга Роули Джефферсона.",
     "poster": "images/screenshots/Diary_Of_A_Wimpy_Kid/Diary_Of_A_Wimpy_Kid_Poster.webp",
     "screenshots": [
-      "images/screenshots/Diary_Of_A_Wimpy_Kid/Diary_Of_A_Wimpy_Kid_1.png",
-      "images/screenshots/Diary_Of_A_Wimpy_Kid/Diary_Of_A_Wimpy_Kid_2.png",
-      "images/screenshots/Diary_Of_A_Wimpy_Kid/Diary_Of_A_Wimpy_Kid_3.png",
-      "images/screenshots/Diary_Of_A_Wimpy_Kid/Diary_Of_A_Wimpy_Kid_4.png"
+      "images/screenshots/Diary_Of_A_Wimpy_Kid/Diary_Of_A_Wimpy_Kid_1.webp",
+      "images/screenshots/Diary_Of_A_Wimpy_Kid/Diary_Of_A_Wimpy_Kid_2.webp",
+      "images/screenshots/Diary_Of_A_Wimpy_Kid/Diary_Of_A_Wimpy_Kid_3.webp",
+      "images/screenshots/Diary_Of_A_Wimpy_Kid/Diary_Of_A_Wimpy_Kid_4.webp"
     ],
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1897163"
@@ -417,10 +417,10 @@ const libraryData = [
     "description": "Старый и одинокий учёный создал человеческое существо. Но не успел доделать его до конца и умер. У сотворённого им молодого человека не хватает рук — вместо них у него нечто вроде ножниц, и он вынужден жить в заброшенном доме в полном одиночестве. Однажды его обнаруживает женщина-коммивояжер и берет к себе жить. В новом доме Эдвард пытается социализироваться.",
     "poster": "images/screenshots/Edward_Scissorhands/Edward_Scissorhands_Poster.webp",
     "screenshots": [
-      "images/screenshots/Edward_Scissorhands/Edward_Scissorhands_1.png",
-      "images/screenshots/Edward_Scissorhands/Edward_Scissorhands_2.png",
-      "images/screenshots/Edward_Scissorhands/Edward_Scissorhands_3.png",
-      "images/screenshots/Edward_Scissorhands/Edward_Scissorhands_4.png"
+      "images/screenshots/Edward_Scissorhands/Edward_Scissorhands_1.webp",
+      "images/screenshots/Edward_Scissorhands/Edward_Scissorhands_2.webp",
+      "images/screenshots/Edward_Scissorhands/Edward_Scissorhands_3.webp",
+      "images/screenshots/Edward_Scissorhands/Edward_Scissorhands_4.webp"
     ],
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1865022"
@@ -460,10 +460,10 @@ const libraryData = [
     "description": "Много лет назад игривый малыш спрятался в мешке Санта-Клауса и отправился на далёкий Северный полюс. Очутившись среди эльфов, бедный мальчуган был усыновлён одним из них, получил имя Бадди, и теперь, спустя годы, он пытается утвердиться в сложном мире волшебных пигмеев. Одна проблема — слишком уж он высок и заметен, чтобы стать настоящим эльфом.",
     "poster": "images/screenshots/Elf/Elf_Poster.webp",
     "screenshots": [
-      "images/screenshots/Elf/Elf_1.png",
-      "images/screenshots/Elf/Elf_2.png",
-      "images/screenshots/Elf/Elf_3.png",
-      "images/screenshots/Elf/Elf_4.png"
+      "images/screenshots/Elf/Elf_1.webp",
+      "images/screenshots/Elf/Elf_2.webp",
+      "images/screenshots/Elf/Elf_3.webp",
+      "images/screenshots/Elf/Elf_4.webp"
     ],
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1899015"
@@ -504,10 +504,10 @@ const libraryData = [
     "description": "После долгой разлуки юная Мэри Кэтрин возвращается в дом, где отшельником живет ее отец, безумный профессор Бомба. Однако тот совсем не обращает внимания на дочь и одержим лишь одной идеей — изучить скрытый от посторонних глаз таинственный лесной мир. Девушка отказывается верить, что под ногами человечества идет вечная борьба между армиями, воюющими на сторонах добра и зла. Чудесным образом Мэри Кэтрин уменьшается в размерах и знакомится с маленькими воинами. Теперь от нее зависит спасение не только волшебного лесного, но и реального человеческого мира…",
     "poster": "images/screenshots/Epic/Epic_Poster.webp",
     "screenshots": [
-      "images/screenshots/Epic/Epic_1.png",
-      "images/screenshots/Epic/Epic_2.png",
-      "images/screenshots/Epic/Epic_3.png",
-      "images/screenshots/Epic/Epic_4.png"
+      "images/screenshots/Epic/Epic_1.webp",
+      "images/screenshots/Epic/Epic_2.webp",
+      "images/screenshots/Epic/Epic_3.webp",
+      "images/screenshots/Epic/Epic_4.webp"
     ],
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1903075"
@@ -544,10 +544,10 @@ const libraryData = [
     "description": "Старшеклассник Декстер Рид вынужден устроиться на летнюю работу в кафе быстрого питания «Отличный гамбургер» после того, как он случайно разбил автомобиль школьного учителя, мистера Уита. Усердно работая, мальчик рассчитывает выплатить долг за ремонт автомобиля, но из-за открытия нового заведения гигантской сети быстрого питания «Мондо гамбургер» ситуация значительно ухудшается. Когда становится очевидным, что кафе, в котором работает подросток, закроется, Декстер и его новый друг Эд решают разработать особенно вкусный соус, чтобы привлечь внимание посетителей «Мондо гамбургер».",
     "poster": "images/screenshots/Good_Burger/Good_Burger_Poster.webp",
     "screenshots": [
-      "images/screenshots/Good_Burger/Good_Burger_1.png",
-      "images/screenshots/Good_Burger/Good_Burger_2.png",
-      "images/screenshots/Good_Burger/Good_Burger_3.png",
-      "images/screenshots/Good_Burger/Good_Burger_4.png"
+      "images/screenshots/Good_Burger/Good_Burger_1.webp",
+      "images/screenshots/Good_Burger/Good_Burger_2.webp",
+      "images/screenshots/Good_Burger/Good_Burger_3.webp",
+      "images/screenshots/Good_Burger/Good_Burger_4.webp"
     ],
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1897164"
@@ -591,10 +591,10 @@ const libraryData = [
     "description": "В музыкальном мире императорских пингвинов, которые находят себе пару благодаря пению, рождается пингвинёнок по имени Мамбл, который не может издать ни одной ноты… зато может отплясывать ту ещё чечетку. Его родители, Норма Джин и Мемфис, в отчаянии, но надеются, что их лишённый музыкального слуха малыш перерастёт своё нелепое танцевальное увлечение. Однако пытаясь пропеть хоть какую-то мелодию, он не может перестать отбивать чечётку даже ради того, чтобы завоевать любовь своей возлюбленной Глории.",
     "poster": "images/screenshots/Happy_Feet/Happy_Feet_Poster.webp",
     "screenshots": [
-      "images/screenshots/Happy_Feet/Happy_Feet_1.png",
-      "images/screenshots/Happy_Feet/Happy_Feet_2.png",
-      "images/screenshots/Happy_Feet/Happy_Feet_3.png",
-      "images/screenshots/Happy_Feet/Happy_Feet_4.png"
+      "images/screenshots/Happy_Feet/Happy_Feet_1.webp",
+      "images/screenshots/Happy_Feet/Happy_Feet_2.webp",
+      "images/screenshots/Happy_Feet/Happy_Feet_3.webp",
+      "images/screenshots/Happy_Feet/Happy_Feet_4.webp"
     ],
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1877199"
@@ -637,10 +637,10 @@ const libraryData = [
     "description": "Неутомимый пингвин Мамбл, некогда покоривший своим блестящим танцорским талантом целое племя императорских пингвинов, стал отцом. Его малыш — Эрик, в точности такой же свободолюбивый и независимый, как и папа, но в своих амбициях и авантюрах, несмотря на свой юный возраст, уже способен дать хорошую фору отцу и всем окружающим. Кумиром малыша становится Могучий Свен — пингвин, умеющий летать. Во всём следуя и подражая ему, Эрик ни в какую не собирается учиться танцевать, вопреки планам и убеждениям Мамбла. Однако настоящие трудности и проблемы состоят в другом, и чтобы таковые преодолеть не без успеха, Мамблу и Эрику предстоит забыть о предрассудках и разногласиях, встав на защиту общих интересов и идеалов...",
     "poster": "images/screenshots/Happy_Feet_Two/Happy_Feet_Two_Poster.webp",
     "screenshots": [
-      "images/screenshots/Happy_Feet_Two/Happy_Feet_Two_1.png",
-      "images/screenshots/Happy_Feet_Two/Happy_Feet_Two_2.png",
-      "images/screenshots/Happy_Feet_Two/Happy_Feet_Two_3.png",
-      "images/screenshots/Happy_Feet_Two/Happy_Feet_Two_4.png"
+      "images/screenshots/Happy_Feet_Two/Happy_Feet_Two_1.webp",
+      "images/screenshots/Happy_Feet_Two/Happy_Feet_Two_2.webp",
+      "images/screenshots/Happy_Feet_Two/Happy_Feet_Two_3.webp",
+      "images/screenshots/Happy_Feet_Two/Happy_Feet_Two_4.webp"
     ],
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1879390"
@@ -679,10 +679,10 @@ const libraryData = [
     "description": "Жил-был в городе Ктограде человечек, и звали его Гринч. Был он весь зеленый и волосатый, никто его не любил. Обиделся Гринч на ктовичей и ушел жить на одинокую, обдуваемую всеми ветрами гору. Сидел там в своей пещере и злился на весь свет. Больше всего Гринч ненавидел Рождество. В то время, как все население Ктограда веселилось от души, барометр и без того всегда плохого настроения Гринча показывал нечто ужасное. Каждое Рождество становилось для зеленого отшельника страшной пыткой. И вот однажды злобный житель горы решил покончить с этим праздником раз и навсегда. Пока беззаботные ктовичи сладко спали в предпраздничную ночь, вероломный Гринч решил украсть у горожан их Рождество.",
     "poster": "images/screenshots/How_The_Grinch_Stole_Christmas/How_The_Grinch_Stole_Christmas_Poster.webp",
     "screenshots": [
-      "images/screenshots/How_The_Grinch_Stole_Christmas/How_The_Grinch_Stole_Christmas_1.png",
-      "images/screenshots/How_The_Grinch_Stole_Christmas/How_The_Grinch_Stole_Christmas_2.png",
-      "images/screenshots/How_The_Grinch_Stole_Christmas/How_The_Grinch_Stole_Christmas_3.png",
-      "images/screenshots/How_The_Grinch_Stole_Christmas/How_The_Grinch_Stole_Christmas_4.png"
+      "images/screenshots/How_The_Grinch_Stole_Christmas/How_The_Grinch_Stole_Christmas_1.webp",
+      "images/screenshots/How_The_Grinch_Stole_Christmas/How_The_Grinch_Stole_Christmas_2.webp",
+      "images/screenshots/How_The_Grinch_Stole_Christmas/How_The_Grinch_Stole_Christmas_3.webp",
+      "images/screenshots/How_The_Grinch_Stole_Christmas/How_The_Grinch_Stole_Christmas_4.webp"
     ],
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1901709"
@@ -720,10 +720,10 @@ const libraryData = [
     "description": "Матильда — очень необычная девочка. Ну посудите сами — умножать в голове огромные числа, двигать взглядом предметы и делать ещё много чего сверхъестественного — это что, по-вашему, нормально? Но её родители равнодушны к ней — их не только не поражают способности Матильды, им даже не интересно, как живёт их дочь...",
     "poster": "images/screenshots/Matilda/Matilda_Poster.webp",
     "screenshots": [
-      "images/screenshots/Matilda/Matilda_1.png",
-      "images/screenshots/Matilda/Matilda_2.png",
-      "images/screenshots/Matilda/Matilda_3.png",
-      "images/screenshots/Matilda/Matilda_4.png"
+      "images/screenshots/Matilda/Matilda_1.webp",
+      "images/screenshots/Matilda/Matilda_2.webp",
+      "images/screenshots/Matilda/Matilda_3.webp",
+      "images/screenshots/Matilda/Matilda_4.webp"
     ],
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1891108"
@@ -766,10 +766,10 @@ const libraryData = [
     "description": "Мегамозг — самый гениальный и самый неудачливый злодей в мире. Вот уже много лет он пытается покорить Метро-Сити самыми разнообразными способами. Но каждая такая попытка кончается провалом по вине супергероя по имени Метро-Мэн. Но злодей убивает супергероя, и внезапно Мегамозг лишается цели в жизни. Суперзлодей без супергероя. Единственный выход — создать нового супергероя, которого он называет Титаном. Но Титан решает, что быть злодеем куда интереснее. Вот только ему не хочется править миром, он желает его уничтожить. Мегамозгу предстоит непростой выбор. Сможет ли злой гений стать героем — спасителем человечества.",
     "poster": "images/screenshots/Megamind/Megamind_Poster.webp",
     "screenshots": [
-      "images/screenshots/Megamind/Megamind_1.png",
-      "images/screenshots/Megamind/Megamind_2.png",
-      "images/screenshots/Megamind/Megamind_3.png",
-      "images/screenshots/Megamind/Megamind_4.png"
+      "images/screenshots/Megamind/Megamind_1.webp",
+      "images/screenshots/Megamind/Megamind_2.webp",
+      "images/screenshots/Megamind/Megamind_3.webp",
+      "images/screenshots/Megamind/Megamind_4.webp"
     ],
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1887118"
@@ -811,10 +811,10 @@ const libraryData = [
     "description": "Склизкий гад в сливном бачке, мохнатый зверь, похожий на чудовище из «Аленького цветочка», гигантские мокрицы под кроватью — все они существуют на самом деле. Все, что им нужно — пугать детей, потому что из детских криков они получают электричество. Полнометражный мультфильм рассказывает о кризисах в мире монстров, их жизни. Но однажды вся мирная жизнь монстров оказывается под угрозой: в их мир попадает ребенок. А с детьми столько хлопот, что они могут довести даже монстров.",
     "poster": "images/screenshots/Monsters_Inc/Monsters_Inc_Poster.webp",
     "screenshots": [
-      "images/screenshots/Monsters_Inc/Monsters_Inc_1.png",
-      "images/screenshots/Monsters_Inc/Monsters_Inc_2.png",
-      "images/screenshots/Monsters_Inc/Monsters_Inc_3.png",
-      "images/screenshots/Monsters_Inc/Monsters_Inc_4.png"
+      "images/screenshots/Monsters_Inc/Monsters_Inc_1.webp",
+      "images/screenshots/Monsters_Inc/Monsters_Inc_2.webp",
+      "images/screenshots/Monsters_Inc/Monsters_Inc_3.webp",
+      "images/screenshots/Monsters_Inc/Monsters_Inc_4.webp"
     ],
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1893989"
@@ -854,10 +854,10 @@ const libraryData = [
     "description": "В Сюзан Мёрфи, девушку из Калифорнии, прямо в день ее свадьбы попадает метеорит, полный всякой дряни из космоса, в результате чего она вдруг начинает расти и вырастает до пятнадцати метров. Встревоженные появлением нового монстра, военные сразу берутся за дело: Сюзан отлавливают и увозят на секретную правительственную базу. Там её переименовывают в Гигантику и запирают вместе с другими монстрами: гениальным, но насекомоголовым доктором наук Тараканом; брутальным рыбочеловеком по кличке Недостающее Звено; желеподобным и неубиваемым Б. О. Бом и стометровым Насекомозавром. Правда, их тюремное заключение длится недолго: на Землю нападает инопланетный робот, и отчаявшийся Президент, поддавшись уговорам генерала Воякера, отправляет разношерстную команду монстров на спасение планеты от неминуемой гибели.",
     "poster": "images/screenshots/Monsters_Vs_Aliens/Monsters_Vs_Aliens_Poster.webp",
     "screenshots": [
-      "images/screenshots/Monsters_Vs_Aliens/Monsters_Vs_Aliens_1.png",
-      "images/screenshots/Monsters_Vs_Aliens/Monsters_Vs_Aliens_2.png",
-      "images/screenshots/Monsters_Vs_Aliens/Monsters_Vs_Aliens_3.png",
-      "images/screenshots/Monsters_Vs_Aliens/Monsters_Vs_Aliens_4.png"
+      "images/screenshots/Monsters_Vs_Aliens/Monsters_Vs_Aliens_1.webp",
+      "images/screenshots/Monsters_Vs_Aliens/Monsters_Vs_Aliens_2.webp",
+      "images/screenshots/Monsters_Vs_Aliens/Monsters_Vs_Aliens_3.webp",
+      "images/screenshots/Monsters_Vs_Aliens/Monsters_Vs_Aliens_4.webp"
     ],
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1886688"
@@ -893,12 +893,12 @@ const libraryData = [
       "Пол Рубенс"
     ],
     "description": "Пи-Ви, симпатичнейший бездельник, отправляется в дорогу, где ему предстоит встретить самых неожиданных людей: жуликов, хулиганов, ковбоев, экстравагантных официанток и многих других...",
-    "poster": "images/screenshots/Pee_wees_Big_Adventure/Pee_wees_Big_Adventure_Poster.jpg",
+    "poster": "images/screenshots/Pee_Wee_Big_Adventure/Pee_wees_Big_Adventure_Poster.webp",
     "screenshots": [
-      "images/screenshots/Pee_wees_Big_Adventure/Pee_wees_Big_Adventure 1.jpg",
-      "images/screenshots/Pee_wees_Big_Adventure/Pee_wees_Big_Adventure 2.jpg",
-      "images/screenshots/Pee_wees_Big_Adventure/Pee_wees_Big_Adventure 3.jpg",
-      "images/screenshots/Pee_wees_Big_Adventure/Pee_wees_Big_Adventure 4.jpg"
+      "images/screenshots/Pee_Wee_Big_Adventure/Pee_Wee_Big_Adventure 1.webp",
+      "images/screenshots/Pee_Wee_Big_Adventure/Pee_Wee_Big_Adventure 2.webp",
+      "images/screenshots/Pee_Wee_Big_Adventure/Pee_Wee_Big_Adventure 3.webp",
+      "images/screenshots/Pee_Wee_Big_Adventure/Pee_Wee_Big_Adventure 4.webp"
     ],
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1784480"
@@ -940,10 +940,10 @@ const libraryData = [
     "description": "Амбициозный молодой изобретатель Родни мечтает работать на Бигвелда, чья компания производит запасные части для роботов. Однако сейчас ею руководит злодей Поршень, который хочет заставить всех роботов пройти дорогостоящие принудительные обновления. Родни и его друг Тормоз решают остановить Поршня.",
     "poster": "images/screenshots/Robots/Robots_Poster.webp",
     "screenshots": [
-      "images/screenshots/Robots/Robots_1.png",
-      "images/screenshots/Robots/Robots_2.png",
-      "images/screenshots/Robots/Robots_3.png",
-      "images/screenshots/Robots/Robots_4.png"
+      "images/screenshots/Robots/Robots_1.webp",
+      "images/screenshots/Robots/Robots_2.webp",
+      "images/screenshots/Robots/Robots_3.webp",
+      "images/screenshots/Robots/Robots_4.webp"
     ],
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1884025"
@@ -983,10 +983,10 @@ const libraryData = [
     "description": "Такую экстремальную историю про Смешариков вы не могли себе представить: покинув свою уютную страну, Смешарики оказываются в современном мегаполисе в роли супергероев! Зачем? Они приняли очень важное для себя решение — спасти мир от нависшей угрозы. Этот «ответственный» шаг приводит к самому захватывающему приключению в их жизни!",
     "poster": "images/screenshots/Smeshariki_Nachalo/Smeshariki_Nachalo_Poster.webp",
     "screenshots": [
-      "images/screenshots/Smeshariki_Nachalo/Smeshariki_Nachalo_1.png",
-      "images/screenshots/Smeshariki_Nachalo/Smeshariki_Nachalo_2.png",
-      "images/screenshots/Smeshariki_Nachalo/Smeshariki_Nachalo_3.png",
-      "images/screenshots/Smeshariki_Nachalo/Smeshariki_Nachalo_4.png"
+      "images/screenshots/Smeshariki_Nachalo/Smeshariki_Nachalo_1.webp",
+      "images/screenshots/Smeshariki_Nachalo/Smeshariki_Nachalo_2.webp",
+      "images/screenshots/Smeshariki_Nachalo/Smeshariki_Nachalo_3.webp",
+      "images/screenshots/Smeshariki_Nachalo/Smeshariki_Nachalo_4.webp"
     ],
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1892199"
@@ -1027,10 +1027,10 @@ const libraryData = [
     "description": "Команда пингвинов-документалистов приглашает зрителей взглянуть за кулисы самого спортивного, драматичного и опасного соревнования серфингистов на планете — Ежегодного Пингвиньего чемпионата мира по серфингу.",
     "poster": "images/screenshots/Surfs_up/Surfs_up_Poster.webp",
     "screenshots": [
-      "images/screenshots/Surfs_up/Surf's Up 1.png",
-      "images/screenshots/Surfs_up/Surf's Up 2.png",
-      "images/screenshots/Surfs_up/Surf's Up 3.png",
-      "images/screenshots/Surfs_up/Surf's Up 4.png"
+      "images/screenshots/Surfs_up/Surf's Up 1.webp",
+      "images/screenshots/Surfs_up/Surf's Up 2.webp",
+      "images/screenshots/Surfs_up/Surf's Up 3.webp",
+      "images/screenshots/Surfs_up/Surf's Up 4.webp"
     ],
     "rutracker": "https://rutracker.org/forum/viewtopic.php?t=6550075",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1726935"
@@ -1072,10 +1072,10 @@ const libraryData = [
     "description": "Оливия обращается за помощью к Базилю с Бэйкер-стрит. Она просит найти исчезнувшего отца. Базиль, его друг и соратник доктор Доусон, а также пес Тоби берутся за расследование. Следы ведут к профессору Ратигану, крупному преступнику, которому Базилю и придется противостоять.",
     "poster": "images/screenshots/The_Great_Mouse_Detective/The_Great_Mouse_Detective_Poster.webp",
     "screenshots": [
-      "images/screenshots/The_Great_Mouse_Detective/The_Great_Mouse_Detective_1.png",
-      "images/screenshots/The_Great_Mouse_Detective/The_Great_Mouse_Detective_2.png",
-      "images/screenshots/The_Great_Mouse_Detective/The_Great_Mouse_Detective_3.png",
-      "images/screenshots/The_Great_Mouse_Detective/The_Great_Mouse_Detective_4.png"
+      "images/screenshots/The_Great_Mouse_Detective/The_Great_Mouse_Detective_1.webp",
+      "images/screenshots/The_Great_Mouse_Detective/The_Great_Mouse_Detective_2.webp",
+      "images/screenshots/The_Great_Mouse_Detective/The_Great_Mouse_Detective_3.webp",
+      "images/screenshots/The_Great_Mouse_Detective/The_Great_Mouse_Detective_4.webp"
     ],
     "rutracker": "https://rutracker.org/forum/viewtopic.php?t=6916598",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1892792"
@@ -1115,10 +1115,10 @@ const libraryData = [
     "description": "Игрушки Энди начинают жить своей жизнью, как только он выходит из комнаты. В день рождения мальчика царит паника — все боятся появления новой игрушки, которая перетянет внимание на себя. И только любимчик Энди, ковбой Вуди, ни о чем не переживает. Но когда мальчик получает в подарок астронавта Базза Лайтера, Вуди очень быстро оказывается забыт. И тогда ковбой решает вернуть себе первое место в сердце Энди.",
     "poster": "images/screenshots/Toy_Story/Toy_Story_Poster.webp",
     "screenshots": [
-      "images/screenshots/Toy_Story/Toy_Story_1.png",
-      "images/screenshots/Toy_Story/Toy_Story_2.png",
-      "images/screenshots/Toy_Story/Toy_Story_3.png",
-      "images/screenshots/Toy_Story/Toy_Story_4.png"
+      "images/screenshots/Toy_Story/Toy_Story_1.webp",
+      "images/screenshots/Toy_Story/Toy_Story_2.webp",
+      "images/screenshots/Toy_Story/Toy_Story_3.webp",
+      "images/screenshots/Toy_Story/Toy_Story_4.webp"
     ],
     "rutracker": "",
     "nnmclub": ""
@@ -1158,10 +1158,10 @@ const libraryData = [
     "description": "Вуди, Джесси, Баз, Рекс и другие знакомые и незнакомые персонажи проведут ночь в мотеле. Им придется столкнуться с настоящим чудовищем и другими опасностями в ожидании рассвета..",
     "poster": "images/screenshots/Toy_Story_Of_Terror/Toy_Story_Of_Terror_Poster.webp",
     "screenshots": [
-      "images/screenshots/Toy_Story_Of_Terror/Toy_Story_Of_Terror_1.png",
-      "images/screenshots/Toy_Story_Of_Terror/Toy_Story_Of_Terror_2.png",
-      "images/screenshots/Toy_Story_Of_Terror/Toy_Story_Of_Terror_3.png",
-      "images/screenshots/Toy_Story_Of_Terror/Toy_Story_Of_Terror_4.png"
+      "images/screenshots/Toy_Story_Of_Terror/Toy_Story_Of_Terror_1.webp",
+      "images/screenshots/Toy_Story_Of_Terror/Toy_Story_Of_Terror_2.webp",
+      "images/screenshots/Toy_Story_Of_Terror/Toy_Story_Of_Terror_3.webp",
+      "images/screenshots/Toy_Story_Of_Terror/Toy_Story_Of_Terror_4.webp"
     ],
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1891127"
@@ -1202,10 +1202,10 @@ const libraryData = [
     "description": "На Рождество Бони отправилась к своему другу в гости. Она прихватила с собой свои игрушки, но Мэйсону было не до них, ведь ему подарили новую видеоигру. Пока дети увлеклись игрой, Вуди с друзьями решили проведать старых знакомых. На их удивление мальчик полностью сменил свою коллекцию игрушек на воинозавров, которые совсем недружелюбно встретили наших героев.",
     "poster": "images/screenshots/Toy_Story_That_Time_Forgot/Toy_Story_That_Time_Forgot_Poster.webp",
     "screenshots": [
-      "images/screenshots/Toy_Story_That_Time_Forgot/Toy_Story_That_Time_Forgot_1.png",
-      "images/screenshots/Toy_Story_That_Time_Forgot/Toy_Story_That_Time_Forgot_2.png",
-      "images/screenshots/Toy_Story_That_Time_Forgot/Toy_Story_That_Time_Forgot_3.png",
-      "images/screenshots/Toy_Story_That_Time_Forgot/Toy_Story_That_Time_Forgot_4.png"
+      "images/screenshots/Toy_Story_That_Time_Forgot/Toy_Story_That_Time_Forgot_1.webp",
+      "images/screenshots/Toy_Story_That_Time_Forgot/Toy_Story_That_Time_Forgot_2.webp",
+      "images/screenshots/Toy_Story_That_Time_Forgot/Toy_Story_That_Time_Forgot_3.webp",
+      "images/screenshots/Toy_Story_That_Time_Forgot/Toy_Story_That_Time_Forgot_4.webp"
     ],
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1891124"
@@ -1245,10 +1245,10 @@ const libraryData = [
     "description": "Кен и Барби планируют романтический побег в тропический рай, но удастся ли им осуществить задуманное?..",
     "poster": "images/screenshots/Toy_Story_Toons_Hawaiian_Vacation/Toy_Story_Toons_Hawaiian_Vacation_Poster.webp",
     "screenshots": [
-      "images/screenshots/Toy_Story_Toons_Hawaiian_Vacation/Toy_Story_Toons_Hawaiian_Vacation_1.png",
-      "images/screenshots/Toy_Story_Toons_Hawaiian_Vacation/Toy_Story_Toons_Hawaiian_Vacation_2.png",
-      "images/screenshots/Toy_Story_Toons_Hawaiian_Vacation/Toy_Story_Toons_Hawaiian_Vacation_3.png",
-      "images/screenshots/Toy_Story_Toons_Hawaiian_Vacation/Toy_Story_Toons_Hawaiian_Vacation_4.png"
+      "images/screenshots/Toy_Story_Toons_Hawaiian_Vacation/Toy_Story_Toons_Hawaiian_Vacation_1.webp",
+      "images/screenshots/Toy_Story_Toons_Hawaiian_Vacation/Toy_Story_Toons_Hawaiian_Vacation_2.webp",
+      "images/screenshots/Toy_Story_Toons_Hawaiian_Vacation/Toy_Story_Toons_Hawaiian_Vacation_3.webp",
+      "images/screenshots/Toy_Story_Toons_Hawaiian_Vacation/Toy_Story_Toons_Hawaiian_Vacation_4.webp"
     ],
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1891119"
@@ -1290,10 +1290,10 @@ const libraryData = [
     "description": "Бедный Рекс. Другие игрушки думают, что он унылый и портит все вечеринки. Но когда Бонни решает поиграть с ним во время вечернего купания, из зануды он в одно мгновение превращается в… Веселозавра Рекса! Когда заразительное веселье, царящее в ванной, захватывает Базза, Вуди и других персонажей из «Истории игрушек», они вынуждены признать, что Рекс – настоящий король этой пенной вечеринки!",
     "poster": "images/screenshots/Toy_Story_Toons_Partysaurus_Rex/Toy_Story_Toons_Partysaurus_Rex_Poster.webp",
     "screenshots": [
-      "images/screenshots/Toy_Story_Toons_Partysaurus_Rex/Toy_Story_Toons_Partysaurus_Rex_1.png",
-      "images/screenshots/Toy_Story_Toons_Partysaurus_Rex/Toy_Story_Toons_Partysaurus_Rex_2.png",
-      "images/screenshots/Toy_Story_Toons_Partysaurus_Rex/Toy_Story_Toons_Partysaurus_Rex_3.png",
-      "images/screenshots/Toy_Story_Toons_Partysaurus_Rex/Toy_Story_Toons_Partysaurus_Rex_4.png"
+      "images/screenshots/Toy_Story_Toons_Partysaurus_Rex/Toy_Story_Toons_Partysaurus_Rex_1.webp",
+      "images/screenshots/Toy_Story_Toons_Partysaurus_Rex/Toy_Story_Toons_Partysaurus_Rex_2.webp",
+      "images/screenshots/Toy_Story_Toons_Partysaurus_Rex/Toy_Story_Toons_Partysaurus_Rex_3.webp",
+      "images/screenshots/Toy_Story_Toons_Partysaurus_Rex/Toy_Story_Toons_Partysaurus_Rex_4.webp"
     ],
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1891111"
@@ -1333,10 +1333,10 @@ const libraryData = [
     "description": "История о том, как игрушечного космонавта Базза берет в заложники его миниатюрная копия. Согласно сюжету, уменьшенная версия Базза прилагалась в качестве бонуса к детским обедам в некой закусочной.",
     "poster": "images/screenshots/Toy_Story_Toons_Small_Fry/Toy_Story_Toons_Small_Fry_Poster.webp",
     "screenshots": [
-      "images/screenshots/Toy_Story_Toons_Small_Fry/Toy_Story_Toons_Small_Fry_1.png",
-      "images/screenshots/Toy_Story_Toons_Small_Fry/Toy_Story_Toons_Small_Fry_2.png",
-      "images/screenshots/Toy_Story_Toons_Small_Fry/Toy_Story_Toons_Small_Fry_3.png",
-      "images/screenshots/Toy_Story_Toons_Small_Fry/Toy_Story_Toons_Small_Fry_4.png"
+      "images/screenshots/Toy_Story_Toons_Small_Fry/Toy_Story_Toons_Small_Fry_1.webp",
+      "images/screenshots/Toy_Story_Toons_Small_Fry/Toy_Story_Toons_Small_Fry_2.webp",
+      "images/screenshots/Toy_Story_Toons_Small_Fry/Toy_Story_Toons_Small_Fry_3.webp",
+      "images/screenshots/Toy_Story_Toons_Small_Fry/Toy_Story_Toons_Small_Fry_4.webp"
     ],
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1891122"
@@ -1378,10 +1378,10 @@ const libraryData = [
     "description": "Ральф – второстепенный персонаж восьмибитной компьютерной игры, и ему надоело находиться в тени главного героя, мастера на все руки Феликса, который всегда появляется, чтобы «исправить» ситуацию! После тридцати лет добросовестной работы в роли злодея, в течение которых все похвалы выпадали на долю Феликса, Ральф больше не хочет быть плохим.\n\nОн решает отправиться в путешествие по аркадным играм разных жанров, чтобы доказать всем, что и он тоже может быть героем. На своем пути Ральф встречает героев разных игр - хладнокровную сержанта Калхун из игры Hero’s Duty, оберегающую планету от нашествия инопланетных захватчиков, и сладкую на вид, но острую на язычок Сластену фон Дю, чье существование в гоночном симуляторе Sugar Rush внезапно оказывается под угрозой. Наконец-то Ральфу выпадает шанс показать, что он умеет не только разрушать!",
     "poster": "images/screenshots/Wreck_It_Ralph/Wreck_It_Ralph_Poster.webp",
     "screenshots": [
-      "images/screenshots/Wreck_It_Ralph/Wreck_It_Ralph_1.png",
-      "images/screenshots/Wreck_It_Ralph/Wreck_It_Ralph_2.png",
-      "images/screenshots/Wreck_It_Ralph/Wreck_It_Ralph_3.png",
-      "images/screenshots/Wreck_It_Ralph/Wreck_It_Ralph_4.png"
+      "images/screenshots/Wreck_It_Ralph/Wreck_It_Ralph_1.webp",
+      "images/screenshots/Wreck_It_Ralph/Wreck_It_Ralph_2.webp",
+      "images/screenshots/Wreck_It_Ralph/Wreck_It_Ralph_3.webp",
+      "images/screenshots/Wreck_It_Ralph/Wreck_It_Ralph_4.webp"
     ],
     "rutracker": "",
     "nnmclub": ""
@@ -1423,10 +1423,10 @@ const libraryData = [
     "description": "Добро пожаловать в Зверополис – современный город, населенный самыми разными животными, от огромных слонов до крошечных мышек. Зверополис разделен на районы, полностью повторяющие естественную среду обитания разных жителей – здесь есть и элитный район Площадь Сахары и неприветливый Тундратаун. В этом городе появляется новый офицер полиции, жизнерадостная зайчиха Джуди Хоппс, которая с первых дней работы понимает, как сложно быть маленькой и пушистой среди больших и сильных полицейских. Джуди хватается за первую же возможность проявить себя, несмотря на то, что ее партнером будет болтливый хитрый лис Ник Уайлд. Вдвоем им предстоит раскрыть сложное дело, от которого будет зависеть судьба всех обитателей Зверополиса.",
     "poster": "images/screenshots/Zootopia/Zootopia_Poster.webp",
     "screenshots": [
-      "images/screenshots/Zootopia/Zootopia_1.png",
-      "images/screenshots/Zootopia/Zootopia_2.png",
-      "images/screenshots/Zootopia/Zootopia_3.png",
-      "images/screenshots/Zootopia/Zootopia_4.png"
+      "images/screenshots/Zootopia/Zootopia_1.webp",
+      "images/screenshots/Zootopia/Zootopia_2.webp",
+      "images/screenshots/Zootopia/Zootopia_3.webp",
+      "images/screenshots/Zootopia/Zootopia_4.webp"
     ],
     "rutracker": "",
     "nnmclub": ""
