@@ -3,15 +3,29 @@
   "title": "",
   "titleRu": "",
   "year": "",
-  "quality": "",
   "remaster": false,
   "country": [],
   "genres": [],
   "director": [],
   "actors": [],
   "description": "",
+
   "poster": "",
   "screenshots": [],
+
+  "video": {
+    "resolution": "",
+    "codec": "",
+    "bitrate": "",
+    "colorSpace": "",
+    "hdr": ""
+  },
+  "audio": {
+    "codec": "",
+    "bitrate": "",
+    "channels": ""
+  },
+
   "rutracker": "",
   "nnmclub": ""
 }

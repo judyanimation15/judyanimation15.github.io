@@ -1,26 +1,26 @@
 /**
- * Snowfall Effect — оптимизированная версия
+ * Snowfall Effect — оптимизированная версия с поддержкой светлой и тёмной темы
  * Подключение: <script src="snow.js"></script> (в конце body или с defer)
- * Работает автоматически, создаёт canvas поверх страницы.
  */
 (function () {
   'use strict';
 
   // Настройки
   const CONFIG = {
-    count: 120,          // количество снежинок (регулируй под производительность)
+    count: 120,
     minSize: 1.5,
     maxSize: 4.5,
     minSpeed: 0.4,
     maxSpeed: 1.6,
-    wind: 0.3,           // горизонтальный ветер
-    windVariation: 0.2,  // колебания ветра
-    color: '255, 255, 255',
-    opacity: 0.85,
-    maxDPR: 2            // ограничение devicePixelRatio для производительности
+    wind: 0.3,
+    windVariation: 0.2,
+    darkColor: '255, 255, 255',   // цвет для тёмной темы (белый)
+    lightColor: '110, 130, 165',  // цвет для светлой темы (холодный серо-голубой)
+    darkOpacity: 0.85,
+    lightOpacity: 0.75,
+    maxDPR: 2
   };
 
-  // Проверка поддержки canvas
   const canvas = document.createElement('canvas');
   if (!canvas.getContext) return;
 
@@ -38,10 +38,29 @@
   let rafId = null;
   let running = true;
 
+  // Текущий цвет и прозрачность в зависимости от темы
+  let currentColor = CONFIG.darkColor;
+  let currentOpacity = CONFIG.darkOpacity;
+
+  function updateThemeColor() {
+    const isLight = document.body.classList.contains('light');
+    currentColor = isLight ? CONFIG.lightColor : CONFIG.darkColor;
+    currentOpacity = isLight ? CONFIG.lightOpacity : CONFIG.darkOpacity;
+  }
+
+  // Отслеживаем переключение класса .light на <body> в реальном времени
+  const themeObserver = new MutationObserver(updateThemeColor);
+  themeObserver.observe(document.body, {
+    attributes: true,
+    attributeFilter: ['class']
+  });
+  updateThemeColor();
+
   // Уважение к prefers-reduced-motion
   const reducedMotion = window.matchMedia &&
     window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (reducedMotion) {
+    themeObserver.disconnect();
     canvas.remove();
     return;
   }
@@ -66,7 +85,6 @@
       y: randomY ? Math.random() * height : -size * 2,
       size: size,
       speed: CONFIG.minSpeed + Math.random() * (CONFIG.maxSpeed - CONFIG.minSpeed),
-      // горизонтальное смещение для лёгкого покачивания
       drift: (Math.random() - 0.5) * CONFIG.windVariation,
       phase: Math.random() * Math.PI * 2,
       phaseSpeed: 0.005 + Math.random() * 0.01,
@@ -78,7 +96,7 @@
     snowflakes = [];
     const count = Math.min(
       CONFIG.count,
-      Math.floor((width * height) / 12000) // адаптация к размеру экрана
+      Math.floor((width * height) / 12000)
     );
     for (let i = 0; i < count; i++) {
       snowflakes.push(createFlake(true));
@@ -86,7 +104,6 @@
   }
 
   function update(dt) {
-    // dt — множитель времени (1 при 60fps)
     for (let i = 0; i < snowflakes.length; i++) {
       const f = snowflakes[i];
 
@@ -94,7 +111,6 @@
       f.y += f.speed * dt;
       f.x += (CONFIG.wind + f.drift + Math.sin(f.phase) * 0.5) * dt;
 
-      // Респавн снежинки, ушедшей за пределы экрана
       if (f.y - f.size > height) {
         snowflakes[i] = createFlake(false);
         snowflakes[i].x = Math.random() * width;
@@ -111,7 +127,7 @@
       const f = snowflakes[i];
       ctx.beginPath();
       ctx.arc(f.x, f.y, f.size, 0, Math.PI * 2);
-      ctx.fillStyle = `rgba(${CONFIG.color}, ${f.alpha * CONFIG.opacity})`;
+      ctx.fillStyle = `rgba(${currentColor}, ${f.alpha * currentOpacity})`;
       ctx.fill();
     }
   }
@@ -122,7 +138,6 @@
     if (!running) return;
 
     if (!lastTime) lastTime = time;
-    // Ограничиваем dt, чтобы не было "прыжков" при возврате на вкладку
     const dt = Math.min((time - lastTime) / 16.667, 3);
     lastTime = time;
 
@@ -148,7 +163,6 @@
     }
   }
 
-  // Обработчики
   let resizeTimer = null;
   function onResize() {
     clearTimeout(resizeTimer);
@@ -166,16 +180,15 @@
     }
   }
 
-  // Инициализация
   resize();
   initFlakes();
 
   window.addEventListener('resize', onResize, { passive: true });
   document.addEventListener('visibilitychange', onVisibilityChange);
 
-  // Останавливаем при уничтожении страницы (для SPA)
   window.addEventListener('pagehide', function () {
     stop();
+    themeObserver.disconnect();
     window.removeEventListener('resize', onResize);
     document.removeEventListener('visibilitychange', onVisibilityChange);
     if (canvas.parentNode) canvas.remove();

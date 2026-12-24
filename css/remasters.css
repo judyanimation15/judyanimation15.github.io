@@ -903,6 +903,110 @@
 }
 
 /* =====================================================
+СПОЙЛЕР ТЕХНИЧЕСКИХ ДАННЫХ
+===================================================== */
+.movie-details {
+  margin: 20px 0;
+  background: var(--card);
+  border: 1px solid var(--field-border);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  transition: border-color .25s ease, background .35s ease;
+}
+
+.movie-details:hover,
+.movie-details[open] {
+  border-color: rgba(139, 92, 246, .45);
+}
+
+.movie-details summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 18px;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--text);
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+  transition: background .2s ease, color .2s ease;
+}
+
+.movie-details summary::-webkit-details-marker {
+  display: none;
+}
+
+.movie-details summary:hover {
+  background: var(--card-hover);
+  color: var(--accent);
+}
+
+/* Акцентная полоска при открытии, как у активных вкладок */
+.movie-details[open] summary {
+  background: linear-gradient(135deg, rgba(139, 92, 246, .14), rgba(6, 182, 212, .14));
+  border-bottom: 1px solid var(--field-border);
+}
+
+/* Стрелка справа (в стиле твоего custom-select) */
+.movie-details summary::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid var(--accent);
+  border-bottom: 2px solid var(--accent);
+  transform: rotate(45deg);
+  transition: transform .25s ease;
+  margin-right: 4px;
+}
+
+.movie-details[open] summary::after {
+  transform: rotate(-135deg);
+}
+
+/* Внутренний контент */
+.movie-details-content {
+  padding: 18px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  animation: sectionIn .25s ease;
+}
+
+/* Заголовки «Видео» и «Аудио» */
+.movie-details-content h3 {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+
+/* Строки параметров */
+.movie-details-content p {
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--muted-2);
+  margin-bottom: 4px;
+}
+
+.movie-details-content p strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+/* Адаптив под мобильные экраны */
+@media (max-width: 560px) {
+  .movie-details-content {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 16px;
+  }
+}
+
+/* =====================================================
 МОБИЛЬНЫЕ (КАТАЛОГ И ФИЛЬМ)
 ===================================================== */
 @media (max-width: 600px) {

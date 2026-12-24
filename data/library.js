@@ -4,7 +4,6 @@ const libraryData = [
     "title": "A Bug's Life",
     "titleRu": "Приключение Флика",
     "year": "1998",
-    "quality": "UHD 2160p",
     "remaster": true,
     "country": [
       "США"
@@ -39,6 +38,18 @@ const libraryData = [
       "images/screenshots/A_Bugs_Life/A_Bugs_Life_3.webp",
       "images/screenshots/A_Bugs_Life/A_Bugs_Life_4.webp"
     ],
+    "video": {
+      "resolution": "3840x1632",
+      "codec": "H.265 HEVC",
+      "bitrate": "12.2 Mbps",
+      "colorSpace": "BT.709",
+      "hdr": null
+    },
+    "audio": {
+      "codec": "AC-3",
+      "bitrate": "448 kpbs",
+      "channels": "6"
+    },
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1893395"
   },
@@ -47,7 +58,6 @@ const libraryData = [
     "title": "A Christmas Carol",
     "titleRu": "Рождественская история",
     "year": "2009",
-    "quality": "UHD 2160p",
     "remaster": true,
     "country": [
       "США"
@@ -83,6 +93,18 @@ const libraryData = [
       "images/screenshots/A_Christmas_Carol/A_Christmas_Carol_3.webp",
       "images/screenshots/A_Christmas_Carol/A_Christmas_Carol_4.webp"
     ],
+    "video": {
+      "resolution": "3840x1600",
+      "codec": "H.265 HEVC",
+      "bitrate": "16.2 Mbps",
+      "colorSpace": "BT.709",
+      "hdr": ""
+    },
+    "audio": {
+      "codec": "AC-3",
+      "bitrate": "640 kbps",
+      "channels": "6"
+    },
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1897723"
   },

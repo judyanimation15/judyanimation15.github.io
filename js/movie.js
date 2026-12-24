@@ -9,6 +9,8 @@ const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({
   "'": '&#39;'
 }[c]));
 
+const EMPTY_TEXT = 'Данные не указаны';
+
 function cleanKeys(o) {
   if (!o || typeof o !== 'object') return;
   const keys = Object.keys(o);
@@ -18,6 +20,7 @@ function cleanKeys(o) {
     if (t !== k) renames.push([k, t]);
     if (typeof o[k] === 'string') o[k] = o[k].trim();
     else if (Array.isArray(o[k])) o[k] = o[k].map(x => typeof x === 'string' ? x.trim() : x);
+    else if (o[k] && typeof o[k] === 'object') cleanKeys(o[k]);
   }
   for (const [oldK, newK] of renames) { o[newK] = o[oldK]; delete o[oldK]; }
 }
@@ -97,6 +100,29 @@ function showNotFound(movie) {
   document.title = 'Фильм не найден — pixarincparr';
 }
 
+// Возвращает очищенное значение или «Данные не указаны»
+function valOrEmpty(value) {
+  const str = String(value ?? '').trim();
+  return str ? esc(str) : EMPTY_TEXT;
+}
+
+// Определяет HDR / SDR или «Данные не указаны», если данных по видео нет
+function getDynamicRange(video) {
+  if (typeof video.hdr === 'string' && video.hdr.trim()) {
+    return esc(video.hdr.trim());
+  }
+  if (video.hdr === false || video.hdr === null) {
+    return 'SDR';
+  }
+  // Если поле hdr не указано, но есть другие параметры видео — считаем что это SDR
+  const hasOtherVideo = Boolean(
+    String(video.resolution ?? '').trim() ||
+    String(video.codec ?? '').trim() ||
+    String(video.bitrate ?? '').trim()
+  );
+  return hasOtherVideo ? 'SDR' : EMPTY_TEXT;
+}
+
 function renderMovie(movie) {
   document.title = `${movie.titleRu} (${movie.year}) — pixarincparr`;
   const setMeta = (name, content, prop = false) => {
@@ -126,6 +152,10 @@ function renderMovie(movie) {
     .map(line => `<p class="desc movie-desc">${esc(line)}</p>`)
     .join('');
 
+  const video = (movie.video && typeof movie.video === 'object') ? movie.video : {};
+  const rawAudio = Array.isArray(movie.audio) ? movie.audio[0] : movie.audio;
+  const audio = (rawAudio && typeof rawAudio === 'object') ? rawAudio : {};
+
   root.innerHTML = `
     <div class="movie-hero">
       <div class="movie-poster"><img src="${esc(movie.poster)}" alt="Постер: ${esc(movie.titleRu)}" loading="eager"></div>
@@ -142,8 +172,28 @@ function renderMovie(movie) {
         <p class="movie-warning">Нужен файл? <a href="index.html#contacts">Напиши мне!</a></p>
       </div>
     </div>
-    <p class="movie-director"><span>Режиссёр:</span> ${movie.director.map(esc).join(', ')}</p>
-    <p class="movie-actors"><span>В ролях:</span> ${movie.actors.map(esc).join(', ')}</p>
+
+    <details class="movie-details">
+      <summary>Технические данные</summary>
+      <div class="movie-details-content">
+        <div>
+          <h3>Видео</h3>
+          <p><strong>Разрешение:</strong> ${valOrEmpty(video.resolution)}</p>
+          <p><strong>Динамический диапазон:</strong> ${getDynamicRange(video)}</p>
+          <p><strong>Кодек:</strong> ${valOrEmpty(video.codec)}</p>
+          <p><strong>Битрейт:</strong> ${valOrEmpty(video.bitrate)}</p>
+        </div>
+        <div>
+          <h3>Аудио</h3>
+          <p><strong>Кодек:</strong> ${valOrEmpty(audio.codec)}</p>
+          <p><strong>Битрейт:</strong> ${valOrEmpty(audio.bitrate)}</p>
+          <p><strong>Каналов:</strong> ${valOrEmpty(audio.channels)}</p>
+        </div>
+      </div>
+    </details>
+
+    <p class="movie-director"><span>Режиссёр:</span> ${movie.director.length ? movie.director.map(esc).join(', ') : EMPTY_TEXT}</p>
+    <p class="movie-actors"><span>В ролях:</span> ${movie.actors.length ? movie.actors.map(esc).join(', ') : EMPTY_TEXT}</p>
     
     ${movie.screenshots?.length ? `
       <h2 class="movie-shots-title">Кадры из фильма</h2>
