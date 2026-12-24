@@ -101,9 +101,6 @@
 .desc {
   margin: 0;
 }
-.desc + .desc {
-  margin-top: 6px;
-}
 
 .remaster-desc {
   font-size: 12.5px;
@@ -353,6 +350,29 @@
   border-color: var(--accent);
   transform: translateY(-2px);
 }
+.movie-warning {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #ff6b6b; /* мягкий коралловый вместо едкого красного */
+}
+
+.movie-warning a {
+  color: #a389ff; /* светло-фиолетовый, хорошо читается на тёмном */
+  font-weight: 500;
+  text-decoration: none;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: rgba(124, 92, 255, 0.14);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.movie-warning a:hover {
+  color: #ffffff;
+  background: #7c5cff;
+}
+
 
 /* =====================================================
 ТУЛБАР + КНОПКА ФИЛЬТРОВ + ВИД

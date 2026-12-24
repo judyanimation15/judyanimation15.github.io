@@ -139,10 +139,12 @@ function renderMovie(movie) {
         </div>
         ${descHtml}
         ${trackersHTML}
+        <p class="movie-warning">Нужен файл? <a href="index.html#contacts">Напиши мне!</a></p>
       </div>
     </div>
     <p class="movie-director"><span>Режиссёр:</span> ${movie.director.map(esc).join(', ')}</p>
     <p class="movie-actors"><span>В ролях:</span> ${movie.actors.map(esc).join(', ')}</p>
+    
     ${movie.screenshots?.length ? `
       <h2 class="movie-shots-title">Кадры из фильма</h2>
       <div class="movie-shots">
