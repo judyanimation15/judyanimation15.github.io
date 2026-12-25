@@ -11,15 +11,16 @@ from pathlib import Path
 # КОНСТАНТЫ ВАЛИДАЦИИ
 # ──────────────────────────────────────────────────────────────────────────────
 
-# Обязательные поля: если хоть одно отсутствует или пустое — фиксируется ошибка.
-REQUIRED_FIELDS = ["id", "title", "titleRu", "year", "quality", "description", "poster"]
+# Обязательные поля. quality убран — в данных его нет.
+REQUIRED_FIELDS = ["id", "title", "titleRu", "year", "description", "poster"]
 
-# Поля, которые должны быть массивами. Если поле отсутствует/None — заменяется на [],
-# а если имеет неверный тип — фиксируется ошибка и поле тоже заменяется на [].
+# Поля, которые должны быть массивами.
 ARRAY_FIELDS = ["country", "genres", "director", "actors", "screenshots"]
 
-# Необязательные поля со значениями по умолчанию (ссылки на торрент-трекеры).
-# Если поле отсутствует или None — подставляется пустая строка.
+# Поля, которые должны быть объектом (мягкая проверка).
+OBJECT_FIELDS = ["video"]
+
+# Необязательные поля со значениями по умолчанию.
 OPTIONAL_FIELDS = {"rutracker": "", "nnmclub": ""}
 
 
@@ -28,7 +29,7 @@ OPTIONAL_FIELDS = {"rutracker": "", "nnmclub": ""}
 # ──────────────────────────────────────────────────────────────────────────────
 
 def clean_keys(data):
-    """Рекурсивно убирает пробелы из ключей и значений.
+    """Рекурсивно убирает пробелы из ключей и строковых значений.
 
     Работает со словарями, списками и строками:
     - ключи словаря: strip() (пробелы по краям)
@@ -36,15 +37,11 @@ def clean_keys(data):
     - вложенные структуры обрабатываются рекурсивно
     """
     if isinstance(data, dict):
-        # Для каждого ключа/значения: чистим ключ и рекурсивно чистим значение
         return {k.strip(): clean_keys(v) for k, v in data.items()}
     if isinstance(data, list):
-        # Рекурсивно чистим каждый элемент списка
         return [clean_keys(i) for i in data]
     if isinstance(data, str):
-        # Строку просто обрезаем по краям
         return data.strip()
-    # Числа, булевы значения, None — возвращаем как есть
     return data
 
 
@@ -54,22 +51,15 @@ def resolve_image_path(images_root, folder_name, raw_path, errors, json_path):
 
     Логика:
     1. Если путь пустой — вернуть пустую строку.
-    2. Если путь уже начинается с 'images/' — вернуть как есть (уже нормализован).
+    2. Если путь уже начинается с 'images/' — вернуть как есть.
     3. Иначе взять только имя файла (Path.name) и искать его в папке
-       images_root / folder_name (где folder_name — имя JSON-файла без расширения).
+       images_root / folder_name.
     4. Если папка не найдена — попытаться найти папку с таким же именем
        без учёта регистра среди подпапок images_root.
     5. Если папка так и не найдена — записать ошибку и вернуть предполагаемый путь.
     6. Если файл не найден — попытаться найти файл с таким же именем
        без учёта регистра внутри папки.
     7. Если файл не найден — записать ошибку, но всё равно вернуть путь.
-
-    Параметры:
-        images_root — Path к корню images/screenshots
-        folder_name — имя папки (обычно stem JSON-файла)
-        raw_path    — исходное значение поля poster/screenshot из JSON
-        errors      — список для накопления ошибок (path, message)
-        json_path   — Path к текущему JSON-файлу (для сообщений об ошибках)
     """
     if not raw_path:
         return ""
@@ -127,6 +117,7 @@ def validate_item(data, json_path, errors):
     - Приводит поля-массивы (ARRAY_FIELDS) к списку.
     - Заполняет необязательные поля (OPTIONAL_FIELDS) значениями по умолчанию.
     - Нормализует поле 'remaster' к булеву значению (по умолчанию False).
+    - Мягко проверяет типы video (объект) и audio (массив).
 
     Все проблемы записываются в errors как (json_path, сообщение).
     Функция изменяет data на месте.
@@ -139,10 +130,8 @@ def validate_item(data, json_path, errors):
     # Нормализация полей-массивов
     for k in ARRAY_FIELDS:
         if k not in data or data[k] is None:
-            # Поля нет или None — ставим пустой список
             data[k] = []
         elif not isinstance(data[k], list):
-            # Поле есть, но это не список — ошибка и замена на []
             errors.append((json_path, f"Поле '{k}' не массив — заменено на []"))
             data[k] = []
 
@@ -151,7 +140,6 @@ def validate_item(data, json_path, errors):
         if k not in data or data[k] is None:
             data[k] = default
         else:
-            # Приводим к строке и обрезаем пробелы
             data[k] = str(data[k]).strip()
 
     # Поле remaster: если его нет или None — False, иначе приводим к bool
@@ -159,6 +147,15 @@ def validate_item(data, json_path, errors):
         data["remaster"] = False
     else:
         data["remaster"] = bool(data["remaster"])
+
+    # Мягкая проверка video: должен быть dict
+    for k in OBJECT_FIELDS:
+        if k in data and data[k] is not None and not isinstance(data[k], dict):
+            errors.append((json_path, f"Поле '{k}' не объект — оставлено как есть"))
+
+    # Мягкая проверка audio: должен быть list
+    if "audio" in data and data["audio"] is not None and not isinstance(data["audio"], list):
+        errors.append((json_path, "Поле 'audio' не массив — оставлено как есть"))
 
 
 # ──────────────────────────────────────────────────────────────────────────────
@@ -173,22 +170,6 @@ def build_library(script_dir, source_dir, images_dir, output_file):
         source_dir  — Path к папке с JSON-файлами (library/)
         images_dir  — Path к папке images/screenshots
         output_file — Path к выходному файлу (data/library.js)
-
-    Алгоритм:
-    1. Создаёт нужные каталоги.
-    2. Находит все *.json в source_dir, кроме index.json, сортирует по имени.
-    3. Если JSON нет — пишет пустой массив и выходит.
-    4. Для каждого JSON:
-       - читает (utf-8-sig — допускает BOM),
-       - чистит ключи/значения,
-       - валидирует,
-       - проверяет уникальность id,
-       - разрешает пути к poster и screenshots,
-       - добавляет элемент в список.
-    5. Сортирует элементы по id/title (без учёта регистра).
-    6. Формирует JS-код 'const libraryData = [...];' с отступами.
-    7. Пишет выходной файл.
-    8. Выводит статистику и список ошибок.
     """
     # Создаём каталоги, если их нет
     source_dir.mkdir(parents=True, exist_ok=True)
@@ -207,9 +188,6 @@ def build_library(script_dir, source_dir, images_dir, output_file):
         print(f"⚠️  Нет JSON в {source_dir.name}/ — создан пустой {output_file.relative_to(script_dir)}")
         return
 
-    # items — список собранных элементов
-    # errors — список ошибок (path, message)
-    # seen_ids — словарь id -> путь к JSON (для проверки дублей)
     items, errors, seen_ids = [], [], {}
 
     for json_path in json_files:
@@ -253,17 +231,14 @@ def build_library(script_dir, source_dir, images_dir, output_file):
             print(f"{mark} {json_path.relative_to(script_dir)}  (remaster={data['remaster']})")
 
         except json.JSONDecodeError as e:
-            # Ошибка парсинга JSON — фиксируем и продолжаем
             errors.append((json_path, f"Ошибка JSON: {e}"))
         except Exception as e:
-            # Любая другая ошибка — фиксируем и продолжаем
             errors.append((json_path, f"Ошибка: {e}"))
 
     # Сортируем элементы по id (или title), без учёта регистра
     items.sort(key=lambda x: (x.get("id") or x.get("title") or "").lower())
 
-    # Формируем тело JS-массива: каждый элемент — JSON с отступом 2 пробела,
-    # дополнительно сдвинутый на 2 пробела для вложенности в массив
+    # Формируем тело JS-массива
     body = ",\n".join(
         "  " + json.dumps(item, ensure_ascii=False, indent=2).replace("\n", "\n  ")
         for item in items
@@ -293,29 +268,20 @@ def build_library(script_dir, source_dir, images_dir, output_file):
 
 def main():
     """Точка входа: настраивает кодировку вывода и запускает сборку."""
-    # Если stdout не в UTF-8 — пытаемся переключить (важно для Windows-консоли)
     if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
         try:
             sys.stdout.reconfigure(encoding="utf-8")
         except Exception:
             pass
 
-    # Каталог скрипта (абсолютный путь)
     script_dir = Path(__file__).parent.resolve()
-
-    # Пути к ключевым каталогам
     images_dir = script_dir / "images" / "screenshots"
     data_dir   = script_dir / "data"
 
-    # Создаём data/, если его нет
     data_dir.mkdir(parents=True, exist_ok=True)
 
-    # Запускаем сборку:
-    #   source_dir  = library/
-    #   output_file = data/library.js
     build_library(script_dir, script_dir / "library", images_dir, data_dir / "library.js")
 
 
-# Запуск только при непосредственном выполнении файла (не при импорте)
 if __name__ == "__main__":
     main()

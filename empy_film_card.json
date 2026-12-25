@@ -3,6 +3,7 @@
   "title": "",
   "titleRu": "",
   "year": "",
+  "quality": "",
   "remaster": false,
   "country": [],
   "genres": [],
@@ -20,11 +21,9 @@
     "colorSpace": "",
     "hdr": ""
   },
-  "audio": {
-    "codec": "",
-    "bitrate": "",
-    "channels": ""
-  },
+  "audio": [
+    ["codec", 0, 0, "dubType", "dubStudio", "language"]
+  ],
 
   "rutracker": "",
   "nnmclub": ""

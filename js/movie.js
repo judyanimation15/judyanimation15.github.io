@@ -114,13 +114,47 @@ function getDynamicRange(video) {
   if (video.hdr === false || video.hdr === null) {
     return 'SDR';
   }
-  // Если поле hdr не указано, но есть другие параметры видео — считаем что это SDR
   const hasOtherVideo = Boolean(
     String(video.resolution ?? '').trim() ||
     String(video.codec ?? '').trim() ||
     String(video.bitrate ?? '').trim()
   );
   return hasOtherVideo ? 'SDR' : EMPTY_TEXT;
+}
+
+// Приводит любую аудиодорожку к объекту
+function normalizeAudio(track) {
+  if (Array.isArray(track)) {
+    const [codec, bitrate, channels, dubType, dubStudio, language] = track;
+    return { codec, bitrate, channels, dubType, dubStudio, language };
+  }
+  return (track && typeof track === 'object') ? track : {};
+}
+
+// Форматирует битрейт: если число — добавляет " kbps"
+function formatBitrate(value) {
+  if (value === null || value === undefined || String(value).trim() === '') return '';
+  const s = String(value).trim();
+  return /^\d+$/.test(s) ? `${s} kbps` : s;
+}
+
+// Возвращает HTML для одной аудиодорожки с заголовком «Аудио N:»
+function renderAudioTrack(track, index) {
+  const t = normalizeAudio(track);
+  const studioLine = t.dubStudio
+    ? `<p><strong>Студия:</strong> ${valOrEmpty(t.dubStudio)}</p>`
+    : '';
+  return `
+    <div class="audio-track">
+      <p class="audio-track-title"><strong>Аудио ${index + 1}:</strong></p>
+      <p><strong>Кодек:</strong> ${valOrEmpty(t.codec)}</p>
+      <p><strong>Битрейт:</strong> ${valOrEmpty(formatBitrate(t.bitrate))}</p>
+      <p><strong>Каналов:</strong> ${valOrEmpty(t.channels)}</p>
+      <p><strong>Тип дубляжа:</strong> ${valOrEmpty(t.dubType)}</p>
+      <p><strong>Язык:</strong> ${valOrEmpty(t.language)}</p>
+      ${studioLine}
+    </div>
+  `;
 }
 
 function renderMovie(movie) {
@@ -153,8 +187,16 @@ function renderMovie(movie) {
     .join('');
 
   const video = (movie.video && typeof movie.video === 'object') ? movie.video : {};
-  const rawAudio = Array.isArray(movie.audio) ? movie.audio[0] : movie.audio;
-  const audio = (rawAudio && typeof rawAudio === 'object') ? rawAudio : {};
+  const audioList = Array.isArray(movie.audio) ? movie.audio : [];
+
+  // remaster === true → все дорожки; иначе → только первая
+  const audioToShow = movie.remaster ? audioList : audioList.slice(0, 1);
+
+  //console.log(movie);
+
+  const audioHTML = audioToShow.length
+    ? audioToShow.map((track, i) => renderAudioTrack(track, i)).join('')
+    : `<p>${EMPTY_TEXT}</p>`;
 
   root.innerHTML = `
     <div class="movie-hero">
@@ -174,23 +216,21 @@ function renderMovie(movie) {
     </div>
 
     <details class="movie-details">
-      <summary>Технические данные</summary>
-      <div class="movie-details-content">
-        <div>
-          <h3>Видео</h3>
-          <p><strong>Разрешение:</strong> ${valOrEmpty(video.resolution)}</p>
-          <p><strong>Динамический диапазон:</strong> ${getDynamicRange(video)}</p>
-          <p><strong>Кодек:</strong> ${valOrEmpty(video.codec)}</p>
-          <p><strong>Битрейт:</strong> ${valOrEmpty(video.bitrate)}</p>
-        </div>
-        <div>
-          <h3>Аудио</h3>
-          <p><strong>Кодек:</strong> ${valOrEmpty(audio.codec)}</p>
-          <p><strong>Битрейт:</strong> ${valOrEmpty(audio.bitrate)}</p>
-          <p><strong>Каналов:</strong> ${valOrEmpty(audio.channels)}</p>
-        </div>
+    <summary>Технические данные</summary>
+    <div class="movie-details-content">
+      <div class="video-block">
+        <p class="video-block-title"><strong>Видео</strong></p>
+        <p><strong>Разрешение:</strong> ${valOrEmpty(video.resolution)}</p>
+        <p><strong>Динамический диапазон:</strong> ${getDynamicRange(video)}</p>
+        <p><strong>Кодек:</strong> ${valOrEmpty(video.codec)}</p>
+        <p><strong>Битрейт:</strong> ${valOrEmpty(video.bitrate)}</p>
       </div>
-    </details>
+      <div>
+        <h3>Аудио</h3>
+        ${audioHTML}
+      </div>
+    </div>
+  </details>
 
     <p class="movie-director"><span>Режиссёр:</span> ${movie.director.length ? movie.director.map(esc).join(', ') : EMPTY_TEXT}</p>
     <p class="movie-actors"><span>В ролях:</span> ${movie.actors.length ? movie.actors.map(esc).join(', ') : EMPTY_TEXT}</p>
