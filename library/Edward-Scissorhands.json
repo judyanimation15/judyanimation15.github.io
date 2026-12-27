@@ -51,7 +51,7 @@
       "channels": 6,
       "dubType": "Многоголосый",
       "dubStudio": "ОРТ",
-      "language": "Russian"
+      "language": "Русский"
     },
     {
       "codec": "AC-3",
@@ -59,7 +59,7 @@
       "channels": 6,
       "dubType": "Многоголосый",
       "dubStudio": "Киномания",
-      "language": "Russian"
+      "language": "Русский"
     },
     {
       "codec": "AC-3",
@@ -67,7 +67,7 @@
       "channels": 2,
       "dubType": "Двухголосый",
       "dubStudio": "Премьер Видео Фильм",
-      "language": "Russian"
+      "language": "Русский"
     },
     {
       "codec": "AC-3",
@@ -75,7 +75,7 @@
       "channels": 6,
       "dubType": "Двухголосый",
       "dubStudio": "Tycoon",
-      "language": "Russian"
+      "language": "Русский"
     },
     {
       "codec": "DTS",
@@ -83,7 +83,7 @@
       "channels": 6,
       "dubType": "Одноголосый",
       "dubStudio": "А.Гаврилов",
-      "language": "Russian"
+      "language": "Русский"
     },
     {
       "codec": "DTS",
@@ -91,7 +91,7 @@
       "channels": 4,
       "dubType": "Оригинал",
       "dubStudio": "",
-      "language": "English"
+      "language": "Английский"
     }
   ]
 }

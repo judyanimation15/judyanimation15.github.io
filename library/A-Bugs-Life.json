@@ -51,7 +51,7 @@
       "channels": 6,
       "dubType": "Полный дубляж",
       "dubStudio": "Невафильм",
-      "language": "Russian"
+      "language": "Русский"
     },
     {
       "codec": "OPUS",
@@ -59,7 +59,7 @@
       "channels": 7,
       "dubType": "Оригинал",
       "dubStudio": "1",
-      "language": "English"
+      "language": "Английский"
     }
   ],
   "rutracker": "",

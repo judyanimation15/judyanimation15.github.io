@@ -52,7 +52,7 @@
       "channels": 2,
       "dubType": "Полный дубляж",
       "dubStudio": "Varus Video",
-      "language": "Russian"
+      "language": "Русский"
     },
     {
       "codec": "DTS-HD MA",
@@ -60,7 +60,7 @@
       "channels": 6,
       "dubType": "Оригинал",
       "dubStudio": "",
-      "language": "English"
+      "language": "Английский"
     }
   ]
 }

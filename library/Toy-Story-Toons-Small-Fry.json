@@ -54,7 +54,7 @@
       "channels": 6,
       "dubType": "Полный дубляж",
       "dubStudio": "Невафильм",
-      "language": "Russian"
+      "language": "Русский"
     },
     {
       "codec": "DTS-HD MA",
@@ -62,7 +62,7 @@
       "channels": 8,
       "dubType": "Оригинал",
       "dubStudio": "",
-      "language": "English"
+      "language": "Английский"
     }
   ]
 }

@@ -52,7 +52,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Полный дубляж",
         "dubStudio": "Невафильм",
-        "language": "Russian"
+        "language": "Русский"
       },
       {
         "codec": "OPUS",
@@ -60,7 +60,7 @@ const libraryData = [
         "channels": 7,
         "dubType": "Оригинал",
         "dubStudio": "1",
-        "language": "English"
+        "language": "Английский"
       }
     ],
     "rutracker": "",
@@ -196,7 +196,7 @@ const libraryData = [
         6,
         "Полный дубляж",
         "Невафильм",
-        "Russian"
+        "Русский"
       ],
       [
         "DTS",
@@ -204,7 +204,7 @@ const libraryData = [
         6,
         "Оригинал",
         "",
-        "English"
+        "Английский"
       ]
     ],
     "rutracker": "",
@@ -268,7 +268,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Полный дубляж",
         "dubStudio": "Нева-1",
-        "language": "Russian"
+        "language": "Русский"
       },
       {
         "codec": "DTS",
@@ -276,7 +276,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Оригинал",
         "dubStudio": "",
-        "language": "French"
+        "language": "Французкий"
       }
     ]
   },
@@ -336,7 +336,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Полный дубляж",
         "dubStudio": "Пифагор",
-        "language": "Russian"
+        "language": "Русский"
       },
       {
         "codec": "DTS",
@@ -344,7 +344,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Оригинал",
         "dubStudio": "",
-        "language": "English"
+        "language": "Английский"
       }
     ]
   },
@@ -402,7 +402,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Полный дубляж",
         "dubStudio": "Пифагор",
-        "language": "Russian"
+        "language": "Русский"
       },
       {
         "codec": "AC-3",
@@ -410,7 +410,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Полный дубляж",
         "dubStudio": "Interfilm",
-        "language": "Ukrainian"
+        "language": "Украинский"
       },
       {
         "codec": "DTS-HD MA",
@@ -418,7 +418,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Оригинал",
         "dubStudio": "",
-        "language": "English"
+        "language": "Английский"
       }
     ]
   },
@@ -477,7 +477,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Многоголосый",
         "dubStudio": "Пифагор",
-        "language": "Russian"
+        "language": "Русский"
       },
       {
         "codec": "OPUS",
@@ -485,7 +485,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Оригинал",
         "dubStudio": "",
-        "language": "English"
+        "language": "Английский"
       }
     ]
   },
@@ -542,7 +542,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Многоголосый",
         "dubStudio": "ОРТ",
-        "language": "Russian"
+        "language": "Русский"
       },
       {
         "codec": "AC-3",
@@ -550,7 +550,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Многоголосый",
         "dubStudio": "Киномания",
-        "language": "Russian"
+        "language": "Русский"
       },
       {
         "codec": "AC-3",
@@ -558,7 +558,7 @@ const libraryData = [
         "channels": 2,
         "dubType": "Двухголосый",
         "dubStudio": "Премьер Видео Фильм",
-        "language": "Russian"
+        "language": "Русский"
       },
       {
         "codec": "AC-3",
@@ -566,7 +566,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Двухголосый",
         "dubStudio": "Tycoon",
-        "language": "Russian"
+        "language": "Русский"
       },
       {
         "codec": "DTS",
@@ -574,7 +574,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Одноголосый",
         "dubStudio": "А.Гаврилов",
-        "language": "Russian"
+        "language": "Русский"
       },
       {
         "codec": "DTS",
@@ -582,7 +582,7 @@ const libraryData = [
         "channels": 4,
         "dubType": "Оригинал",
         "dubStudio": "",
-        "language": "English"
+        "language": "Английский"
       }
     ]
   },
@@ -642,7 +642,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Полный дубляж",
         "dubStudio": "Мост-Видео",
-        "language": "Russian"
+        "language": "Русский"
       },
       {
         "codec": "OPUS",
@@ -650,7 +650,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Оригинал",
         "dubStudio": "",
-        "language": "English"
+        "language": "Английский"
       }
     ]
   },
@@ -711,7 +711,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Полный дубляж",
         "dubStudio": "Central Production International Group",
-        "language": "Russian"
+        "language": "Русский"
       },
       {
         "codec": "AC-3",
@@ -719,7 +719,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Полный дубляж",
         "dubStudio": "Postmodern",
-        "language": "Ukrainian"
+        "language": "Украинский"
       },
       {
         "codec": "OPUS",
@@ -727,7 +727,7 @@ const libraryData = [
         "channels": 8,
         "dubType": "Оригинал",
         "dubStudio": "",
-        "language": "English"
+        "language": "Английский"
       }
     ]
   },
@@ -784,7 +784,7 @@ const libraryData = [
         "channels": 2,
         "dubType": "Многоголосый",
         "dubStudio": "СТС",
-        "language": "Russian"
+        "language": "Русский"
       },
       {
         "codec": "OPUS",
@@ -792,7 +792,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Оригинал",
         "dubStudio": "",
-        "language": "English"
+        "language": "Английский"
       }
     ]
   },
@@ -1302,6 +1302,68 @@ const libraryData = [
         "dubType": "Оригинал",
         "dubStudio": "",
         "language": "English"
+      }
+    ]
+  },
+  {
+    "id": "Onward",
+    "title": "Onward",
+    "titleRu": "Вперёд",
+    "year": "2019",
+    "description": "Когда-то давно в сказочном мире царила магия, но после открытия электричества маги стали не нужны, и развитие пошло по техногенному пути. Теперь эльфы, тролли, гоблины, мантикоры, феи, кентавры и единороги летают на самолетах, пользуются автомобилями и мобильниками и ведут в целом прозаичную жизнь.\nБратья-эльфы Иэн и Барли Лайтфуты воспитывались одной мамой, потому что их отец умер, когда они были ещё совсем маленькими. На 16-летие Иэну достаётся посох отца и магическое заклинание, которое должно вернуть того к жизни на один день, но волшебный кристалл исчезает, воскресив только нижнюю половину папы. Барли, большой любитель квестов, невероятно рад - прихватив полупапу, братья отправляются в приключение на поиски другого кристалла.",
+    "rutracker": "",
+    "nnmclub": "",
+    "poster": "images/screenshots/Onward/Onward-Poster.webp",
+    "quality": "FullHD 1080p",
+    "country": [
+      "США",
+      "Япония"
+    ],
+    "genres": [
+      "Мультфильм",
+      "Фэнтези",
+      "Драма",
+      "Комедия",
+      "Приключения",
+      "Семейный"
+    ],
+    "director": [
+      "Дэн Скэнлон"
+    ],
+    "actors": [
+      "Том Холланд",
+      "Крис Пратт",
+      "Джулия Луи-Дрейфус",
+      "Октавия Спенсер",
+      "Мэл Родригес",
+      "Кайл Борнхаймер",
+      "Лина Уэйте",
+      "Али Вон",
+      "Грэй Гриффин",
+      "Трейси Ульман"
+    ],
+    "screenshots": [
+      "images/screenshots/Onward/Onward-1.webp",
+      "images/screenshots/Onward/Onward-2.webp",
+      "images/screenshots/Onward/Onward-3.webp",
+      "images/screenshots/Onward/Onward-4.webp"
+    ],
+    "remaster": false,
+    "video": {
+      "resolution": "1920x804",
+      "codec": "H.264 AVC",
+      "colorSpace": "BT.709",
+      "hdr": "SDR",
+      "bitrate": "9887 kbps"
+    },
+    "audio": [
+      {
+        "codec": "AC-3",
+        "bitrate": 384,
+        "channels": 6,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Невафильм",
+        "language": "Russian"
       }
     ]
   },

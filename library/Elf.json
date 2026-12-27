@@ -54,7 +54,7 @@
       "channels": 6,
       "dubType": "Полный дубляж",
       "dubStudio": "Мост-Видео",
-      "language": "Russian"
+      "language": "Русский"
     },
     {
       "codec": "OPUS",
@@ -62,7 +62,7 @@
       "channels": 6,
       "dubType": "Оригинал",
       "dubStudio": "",
-      "language": "English"
+      "language": "Английский"
     }
   ]
 }

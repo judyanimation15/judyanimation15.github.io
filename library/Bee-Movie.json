@@ -54,7 +54,7 @@
       "channels": 6,
       "dubType": "Полный дубляж",
       "dubStudio": "Пифагор",
-      "language": "Russian"
+      "language": "Русский"
     },
     {
       "codec": "DTS",
@@ -62,7 +62,7 @@
       "channels": 6,
       "dubType": "Оригинал",
       "dubStudio": "",
-      "language": "English"
+      "language": "Английский"
     }
   ]
 }

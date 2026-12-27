@@ -57,7 +57,7 @@
       "channels": 6,
       "dubType": "Полный дубляж",
       "dubStudio": "Мосфильм-Мастер",
-      "language": "Russian"
+      "language": "Русский"
     },
     {
       "codec": "AC-3",
@@ -65,7 +65,7 @@
       "channels": 6,
       "dubType": "Полный дубляж",
       "dubStudio": "Postmodern",
-      "language": "Ukrainian"
+      "language": "Украинский"
     },
     {
       "codec": "DTS-HD MA",
@@ -73,7 +73,7 @@
       "channels": 6,
       "dubType": "Оригинал",
       "dubStudio": "",
-      "language": "English"
+      "language": "Английский"
     }
   ]
 }

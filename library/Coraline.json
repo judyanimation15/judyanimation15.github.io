@@ -52,7 +52,7 @@
       "channels": 6,
       "dubType": "Полный дубляж",
       "dubStudio": "Пифагор",
-      "language": "Russian"
+      "language": "Русский"
     },
     {
       "codec": "AC-3",
@@ -60,7 +60,7 @@
       "channels": 6,
       "dubType": "Полный дубляж",
       "dubStudio": "Interfilm",
-      "language": "Ukrainian"
+      "language": "Украинский"
     },
     {
       "codec": "DTS-HD MA",
@@ -68,7 +68,7 @@
       "channels": 6,
       "dubType": "Оригинал",
       "dubStudio": "",
-      "language": "English"
+      "language": "Английский"
     }
   ]
 }

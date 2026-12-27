@@ -54,7 +54,7 @@
       "channels": 6,
       "dubType": "Полный дубляж",
       "dubStudio": "Невафильм",
-      "language": "Russian"
+      "language": "Русский"
     },
     {
       "codec": "AC-3",
@@ -62,7 +62,7 @@
       "channels": 6,
       "dubType": "Полный дубляж",
       "dubStudio": "Le Doyen",
-      "language": "Ukrainian"
+      "language": "Украинский"
     },
     {
       "codec": "TrueHD",
@@ -70,7 +70,7 @@
       "channels": 6,
       "dubType": "Оригинал",
       "dubStudio": "",
-      "language": "English"
+      "language": "Английский"
     }
   ]
 }
