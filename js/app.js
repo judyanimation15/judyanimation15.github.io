@@ -149,6 +149,8 @@ function applyCatalogMode() {
   resetCustomSelect('genre');
   resetCustomSelect('country');
   resetCustomSelect('quality');
+
+  initCatalogFilters();
   applyCatalogFilters();
 }
 
@@ -226,13 +228,16 @@ function fillCustomSelect(filterName, values, placeholder, onChange) {
   const optionsEl = wrapper.querySelector('.custom-select-options');
   const trigger = wrapper.querySelector('.custom-select-trigger');
   const valueEl = wrapper.querySelector('.custom-select-value');
+
   optionsEl.innerHTML = '';
   const unique = [...new Set(values.filter(Boolean))].sort((a, b) => String(a).localeCompare(String(b), 'ru'));
+
   const allOpt = document.createElement('div');
   allOpt.className = 'custom-option placeholder-opt selected';
   allOpt.dataset.value = '';
   allOpt.textContent = placeholder;
   optionsEl.appendChild(allOpt);
+
   unique.forEach(v => {
     const opt = document.createElement('div');
     opt.className = 'custom-option';
@@ -240,11 +245,19 @@ function fillCustomSelect(filterName, values, placeholder, onChange) {
     opt.textContent = v;
     optionsEl.appendChild(opt);
   });
+
+  valueEl.textContent = placeholder;
+  valueEl.classList.add('placeholder');
+
+  if (wrapper._inited) return;
+  wrapper._inited = true;
+
   trigger.addEventListener('click', (e) => {
     e.stopPropagation();
     document.querySelectorAll('.custom-select.open').forEach(s => { if (s !== wrapper) s.classList.remove('open'); });
     wrapper.classList.toggle('open');
   });
+
   optionsEl.addEventListener('click', (e) => {
     const opt = e.target.closest('.custom-option');
     if (!opt) return;
