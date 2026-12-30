@@ -43,7 +43,8 @@ const libraryData = [
       "codec": "H.265 HEVC",
       "bitrate": "12.2 Mbps",
       "colorSpace": "BT.709",
-      "hdr": "SDR"
+      "hdr": "SDR",
+      "bitDepth": "10-bit"
     },
     "audio": [
       {
@@ -65,7 +66,8 @@ const libraryData = [
     ],
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1893395",
-    "quality": "UHD 2160p"
+    "quality": "UHD 4K",
+    "duration": "01:34:53"
   },
   {
     "id": "A-Christmas-Carol",
@@ -142,7 +144,7 @@ const libraryData = [
     ],
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1897723",
-    "quality": "UHD 2160p"
+    "quality": "UHD 4K"
   },
   {
     "id": "Asterix-And-Obelix-Mission-Cleopatra",
@@ -209,14 +211,14 @@ const libraryData = [
     ],
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1891663",
-    "quality": "UHD 2160p"
+    "quality": "UHD 4K"
   },
   {
     "id": "Asterix-And-Obelix-Vs-Cesar",
     "title": "Asterix et Obelix contre Cesar",
     "titleRu": "Астерикс и Обеликс против Цезаря",
     "year": "1999",
-    "quality": "UHD 2160p",
+    "quality": "UHD 4K",
     "remaster": true,
     "country": [
       "Германия",
@@ -285,7 +287,7 @@ const libraryData = [
     "title": "Bee Movie",
     "titleRu": "Би Муви: Медовый заговор",
     "year": "2007",
-    "quality": "UHD 2160p",
+    "quality": "UHD 4K",
     "remaster": true,
     "country": [
       "США",
@@ -353,7 +355,7 @@ const libraryData = [
     "title": "Coraline",
     "titleRu": "Коралина в Cтране Кошмаров",
     "year": "2009",
-    "quality": "UHD 2160p",
+    "quality": "UHD 4K",
     "remaster": true,
     "country": [
       "США"
@@ -427,7 +429,7 @@ const libraryData = [
     "title": "Diary of a Wimpy Kid",
     "titleRu": "Дневник слабака",
     "year": "2010",
-    "quality": "UHD 2160p",
+    "quality": "UHD 4K",
     "remaster": true,
     "country": [
       "США",
@@ -494,7 +496,7 @@ const libraryData = [
     "title": "Edward Scissorhands",
     "titleRu": "Эдвард руки-ножницы",
     "year": "1990",
-    "quality": "UHD 2160p",
+    "quality": "UHD 4K",
     "remaster": true,
     "country": [
       "США"
@@ -591,7 +593,7 @@ const libraryData = [
     "title": "Elf",
     "titleRu": "Эльф",
     "year": "2003",
-    "quality": "UHD 2160p",
+    "quality": "UHD 4K",
     "remaster": true,
     "country": [
       "США"
@@ -659,7 +661,7 @@ const libraryData = [
     "title": "Epic",
     "titleRu": "Эпик",
     "year": "2013",
-    "quality": "UHD 2160p",
+    "quality": "UHD 4K",
     "remaster": true,
     "country": [
       "США",
@@ -736,7 +738,7 @@ const libraryData = [
     "title": "Good Burger",
     "titleRu": "Отличный гамбургер",
     "year": "1997",
-    "quality": "UHD 2160p",
+    "quality": "UHD 4K",
     "remaster": true,
     "country": [
       "США"
@@ -801,7 +803,7 @@ const libraryData = [
     "title": "Happy Feet",
     "titleRu": "Делай ноги",
     "year": "2006",
-    "quality": "UHD 2160p",
+    "quality": "UHD 4K",
     "remaster": true,
     "country": [
       "США",
@@ -856,7 +858,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Полный дубляж",
         "dubStudio": "Мосфильм-Мастер",
-        "language": "Russian"
+        "language": "Русский"
       },
       {
         "codec": "AC-3",
@@ -864,7 +866,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Оригинал",
         "dubStudio": "",
-        "language": "English"
+        "language": "Английский"
       }
     ]
   },
@@ -873,7 +875,7 @@ const libraryData = [
     "title": "Happy Feet Two",
     "titleRu": "Делай ноги 2",
     "year": "2011",
-    "quality": "UHD 2160p",
+    "quality": "UHD 4K",
     "remaster": true,
     "country": [
       "Австралия",
@@ -927,7 +929,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Полный дубляж",
         "dubStudio": "Мосфильм-Мастер",
-        "language": "Russian"
+        "language": "Русский"
       },
       {
         "codec": "AC-3",
@@ -935,7 +937,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Полный дубляж",
         "dubStudio": "Postmodern",
-        "language": "Ukrainian"
+        "language": "Украинский"
       },
       {
         "codec": "DTS-HD MA",
@@ -943,7 +945,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Оригинал",
         "dubStudio": "",
-        "language": "English"
+        "language": "Английский"
       }
     ]
   },
@@ -952,7 +954,7 @@ const libraryData = [
     "title": "How the Grinch Stole Christmas",
     "titleRu": "Гринч — похититель Рождества",
     "year": "2000",
-    "quality": "UHD 2160p",
+    "quality": "UHD 4K",
     "remaster": true,
     "country": [
       "Германия",
@@ -1002,7 +1004,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Полный дубляж",
         "dubStudio": "Мосфильм",
-        "language": "Russian"
+        "language": "Русский"
       },
       {
         "codec": "OPUS",
@@ -1010,7 +1012,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Оригинал",
         "dubStudio": "",
-        "language": "English"
+        "language": "Английский"
       }
     ]
   },
@@ -1019,7 +1021,7 @@ const libraryData = [
     "title": "Matilda",
     "titleRu": "Матильда",
     "year": "1996",
-    "quality": "UHD 2160p",
+    "quality": "UHD 4K",
     "remaster": true,
     "country": [
       "США"
@@ -1068,7 +1070,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Полный дубляж",
         "dubStudio": "R5",
-        "language": "Russian"
+        "language": "Русский"
       },
       {
         "codec": "DTS-HD MA",
@@ -1076,7 +1078,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Оригинал",
         "dubStudio": "",
-        "language": "English"
+        "language": "Английский"
       }
     ]
   },
@@ -1085,7 +1087,7 @@ const libraryData = [
     "title": "Megamind",
     "titleRu": "Мегамозг",
     "year": "2010",
-    "quality": "UHD 2160p",
+    "quality": "UHD 4K",
     "remaster": true,
     "country": [
       "США"
@@ -1130,7 +1132,7 @@ const libraryData = [
       "codec": "H.265 HEVC",
       "colorSpace": "BT.709",
       "hdr": "SDR",
-      "bitrate": ""
+      "bitrate": "12 Mbps"
     },
     "audio": [
       {
@@ -1139,7 +1141,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Полный дубляж",
         "dubStudio": "Пифагор",
-        "language": "Russian"
+        "language": "Русский"
       },
       {
         "codec": "AC-3",
@@ -1147,7 +1149,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Полный дубляж",
         "dubStudio": "Le Doyen",
-        "language": "Ukrainian"
+        "language": "Украинский"
       },
       {
         "codec": "TrueHD",
@@ -1155,7 +1157,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Оригинал",
         "dubStudio": "",
-        "language": "English"
+        "language": "Английский"
       }
     ]
   },
@@ -1164,7 +1166,7 @@ const libraryData = [
     "title": "Monsters, Inc.",
     "titleRu": "Корпорация монстров",
     "year": "2001",
-    "quality": "UHD 2160p",
+    "quality": "UHD 4K",
     "remaster": true,
     "country": [
       "США"
@@ -1217,7 +1219,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Полный дубляж",
         "dubStudio": "Невафильм",
-        "language": "Russian"
+        "language": "Русский"
       },
       {
         "codec": "OPUS",
@@ -1225,7 +1227,7 @@ const libraryData = [
         "channels": 7,
         "dubType": "Оригинал",
         "dubStudio": "",
-        "language": "English"
+        "language": "Английский"
       }
     ]
   },
@@ -1234,7 +1236,7 @@ const libraryData = [
     "title": "Monsters vs. Aliens",
     "titleRu": "Монстры против пришельцев",
     "year": "2009",
-    "quality": "UHD 2160p",
+    "quality": "UHD 4K",
     "remaster": true,
     "country": [
       "США"
@@ -1285,7 +1287,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Полный дубляж",
         "dubStudio": "Пифагор",
-        "language": "Russian"
+        "language": "Русский"
       },
       {
         "codec": "AC-3",
@@ -1293,7 +1295,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Полный дубляж",
         "dubStudio": "Postmodern",
-        "language": "Ukrainian"
+        "language": "Украинский"
       },
       {
         "codec": "TrueHD",
@@ -1301,7 +1303,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Оригинал",
         "dubStudio": "",
-        "language": "English"
+        "language": "Английский"
       }
     ]
   },
@@ -1314,7 +1316,7 @@ const libraryData = [
     "rutracker": "",
     "nnmclub": "",
     "poster": "images/screenshots/Onward/Onward-Poster.webp",
-    "quality": "FullHD 1080p",
+    "quality": "FHD 1080p",
     "country": [
       "США",
       "Япония"
@@ -1363,7 +1365,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Полный дубляж",
         "dubStudio": "Невафильм",
-        "language": "Russian"
+        "language": "Русский"
       }
     ]
   },
@@ -1372,7 +1374,7 @@ const libraryData = [
     "title": "Pee-wee's Big Adventure",
     "titleRu": "Большое приключение Пи-Ви",
     "year": "1985",
-    "quality": "UHD 2160p",
+    "quality": "UHD 4K",
     "remaster": true,
     "country": [
       "США"
@@ -1421,7 +1423,7 @@ const libraryData = [
         "channels": 2,
         "dubType": "Полный дубляж",
         "dubStudio": "Varus Video",
-        "language": "Russian"
+        "language": "Русский"
       },
       {
         "codec": "DTS-HD MA",
@@ -1429,7 +1431,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Оригинал",
         "dubStudio": "",
-        "language": "English"
+        "language": "Английский"
       }
     ]
   },
@@ -1438,7 +1440,7 @@ const libraryData = [
     "title": "Robots",
     "titleRu": "Роботы",
     "year": "2005",
-    "quality": "UHD 2160p",
+    "quality": "UHD 4K",
     "remaster": true,
     "country": [
       "США",
@@ -1491,7 +1493,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Полный дубляж",
         "dubStudio": "Central Production International Group",
-        "language": "Russian"
+        "language": "Русский"
       },
       {
         "codec": "DTS",
@@ -1499,7 +1501,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Оригинал",
         "dubStudio": "",
-        "language": "English"
+        "language": "Английский"
       }
     ]
   },
@@ -1508,7 +1510,7 @@ const libraryData = [
     "title": "Смешарики. Начало",
     "titleRu": "Смешарики. Начало",
     "year": "2011",
-    "quality": "UHD 2160p",
+    "quality": "UHD 4K",
     "remaster": true,
     "country": [
       "Россия"
@@ -1559,7 +1561,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Оригинал",
         "dubStudio": "",
-        "language": "Russian"
+        "language": "Русский"
       }
     ]
   },
@@ -1568,7 +1570,7 @@ const libraryData = [
     "title": "Surf's Up",
     "titleRu": "Лови волну!",
     "year": "2007",
-    "quality": "UHD 2160p",
+    "quality": "UHD 4K",
     "remaster": true,
     "country": [
       "США",
@@ -1620,7 +1622,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Многоголосый",
         "dubStudio": "Невафильм",
-        "language": "Russian"
+        "language": "Русский"
       },
       {
         "codec": "AC-3",
@@ -1628,7 +1630,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Полный дубляж",
         "dubStudio": "Nevafilm Ukraine",
-        "language": "Ukrainian"
+        "language": "Украинский"
       },
       {
         "codec": "AC-3",
@@ -1636,7 +1638,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Оригинал",
         "dubStudio": "",
-        "language": "English"
+        "language": "Английский"
       }
     ]
   },
@@ -1645,7 +1647,7 @@ const libraryData = [
     "title": "The Boxtrolls",
     "titleRu": "Семейка монстров",
     "year": "2014",
-    "quality": "UHD 2160p",
+    "quality": "UHD 4K",
     "remaster": true,
     "country": [
       "США"
@@ -1697,7 +1699,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Полный дубляж",
         "dubStudio": "Пифагор",
-        "language": "Russian"
+        "language": "Русский"
       },
       {
         "codec": "AC-3",
@@ -1705,7 +1707,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Полный дубляж",
         "dubStudio": "LeDoyen",
-        "language": "Ukrainian"
+        "language": "Украинский"
       },
       {
         "codec": "DTS",
@@ -1713,7 +1715,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Оригинал",
         "dubStudio": "",
-        "language": "English"
+        "language": "Английский"
       }
     ]
   },
@@ -1722,7 +1724,7 @@ const libraryData = [
     "title": "The Cat in the Hat",
     "titleRu": "Кот",
     "year": "2003",
-    "quality": "UHD 2160p",
+    "quality": "UHD 4K",
     "remaster": true,
     "country": [
       "США",
@@ -1764,7 +1766,7 @@ const libraryData = [
       "codec": "H.265 HEVC",
       "colorSpace": "BT.709",
       "hdr": "SDR",
-      "bitrate": ""
+      "bitrate": "12 Mbps"
     },
     "audio": [
       {
@@ -1773,7 +1775,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Полный дубляж",
         "dubStudio": "Пифагор",
-        "language": "Russian"
+        "language": "Русский"
       },
       {
         "codec": "DTS",
@@ -1781,7 +1783,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Оригинал",
         "dubStudio": "",
-        "language": "English"
+        "language": "Английский"
       }
     ]
   },
@@ -1790,7 +1792,7 @@ const libraryData = [
     "title": "The Great Mouse Detective",
     "titleRu": "Великий мышиный сыщик",
     "year": "1986",
-    "quality": "UHD 2160p",
+    "quality": "UHD 4K",
     "remaster": true,
     "country": [
       "США"
@@ -1843,7 +1845,7 @@ const libraryData = [
         "channels": 2,
         "dubType": "Полный дубляж",
         "dubStudio": "Невафильм",
-        "language": "Russian"
+        "language": "Русский"
       },
       {
         "codec": "DTS-HD MA",
@@ -1851,7 +1853,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Оригинал",
         "dubStudio": "",
-        "language": "English"
+        "language": "Английский"
       }
     ]
   },
@@ -1860,7 +1862,7 @@ const libraryData = [
     "title": "Toy Story",
     "titleRu": "История игрушек",
     "year": "1995",
-    "quality": "UHD 2160p",
+    "quality": "UHD 4K",
     "remaster": false,
     "country": [
       "США"
@@ -1911,7 +1913,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Полный дубляж",
         "dubStudio": "Невафильм",
-        "language": "Russian"
+        "language": "Русский"
       }
     ]
   },
@@ -1920,7 +1922,7 @@ const libraryData = [
     "title": "Toy Story of Terror!",
     "titleRu": "История игрушек и ужасов!",
     "year": "2013",
-    "quality": "UHD 2160p",
+    "quality": "UHD 4K",
     "remaster": true,
     "country": [
       "США"
@@ -1971,7 +1973,7 @@ const libraryData = [
         "channels": 2,
         "dubType": "Полный дубляж",
         "dubStudio": "Невафильм",
-        "language": "Russian"
+        "language": "Русский"
       },
       {
         "codec": "AC-3",
@@ -1979,7 +1981,7 @@ const libraryData = [
         "channels": 2,
         "dubType": "Полный дубляж",
         "dubStudio": "Le Doyen",
-        "language": "Ukrainian"
+        "language": "Украинский"
       },
       {
         "codec": "DTS-HD MA",
@@ -1987,7 +1989,7 @@ const libraryData = [
         "channels": 8,
         "dubType": "Оригинал",
         "dubStudio": "",
-        "language": "English"
+        "language": "Английский"
       }
     ]
   },
@@ -1996,7 +1998,7 @@ const libraryData = [
     "title": "Toy Story That Time Forgot",
     "titleRu": "История игрушек, забытая временем",
     "year": "2014",
-    "quality": "UHD 2160p",
+    "quality": "UHD 4K",
     "remaster": true,
     "country": [
       "США"
@@ -2048,7 +2050,7 @@ const libraryData = [
         "channels": 2,
         "dubType": "Полный дубляж",
         "dubStudio": "Невафильм",
-        "language": "Russian"
+        "language": "Русский"
       },
       {
         "codec": "AC-3",
@@ -2056,7 +2058,7 @@ const libraryData = [
         "channels": 2,
         "dubType": "Полный дубляж",
         "dubStudio": "Le Doyen",
-        "language": "Ukrainian"
+        "language": "Украинский"
       },
       {
         "codec": "DTS-HD MA",
@@ -2064,7 +2066,7 @@ const libraryData = [
         "channels": 8,
         "dubType": "Оригинал",
         "dubStudio": "",
-        "language": "English"
+        "language": "Английский"
       }
     ]
   },
@@ -2073,7 +2075,7 @@ const libraryData = [
     "title": "Toy Story Toons: Hawaiian Vacation",
     "titleRu": "История игрушек: Гавайские каникулы",
     "year": "2011",
-    "quality": "UHD 2160p",
+    "quality": "UHD 4K",
     "remaster": true,
     "country": [
       "США"
@@ -2124,7 +2126,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Полный дубляж",
         "dubStudio": "Невафильм",
-        "language": "Russian"
+        "language": "Русский"
       },
       {
         "codec": "AC-3",
@@ -2132,7 +2134,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Полный дубляж",
         "dubStudio": "Le Doyen",
-        "language": "Ukrainian"
+        "language": "Украинский"
       },
       {
         "codec": "TrueHD",
@@ -2140,7 +2142,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Оригинал",
         "dubStudio": "",
-        "language": "English"
+        "language": "Английский"
       }
     ]
   },
@@ -2149,7 +2151,7 @@ const libraryData = [
     "title": "Toy Story Toons: Partysaurus Rex",
     "titleRu": "Веселозавр Рекс",
     "year": "2012",
-    "quality": "UHD 2160p",
+    "quality": "UHD 4K",
     "remaster": true,
     "country": [
       "США"
@@ -2202,7 +2204,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Полный дубляж",
         "dubStudio": "Невафильм",
-        "language": "Russian"
+        "language": "Русский"
       },
       {
         "codec": "DTS-HD MA",
@@ -2210,7 +2212,7 @@ const libraryData = [
         "channels": 8,
         "dubType": "Оригинал",
         "dubStudio": "",
-        "language": "English"
+        "language": "Английский"
       }
     ]
   },
@@ -2219,7 +2221,7 @@ const libraryData = [
     "title": "Toy Story Toons: Small Fry",
     "titleRu": "История игрушек: Самозванец",
     "year": "2011",
-    "quality": "UHD 2160p",
+    "quality": "UHD 4K",
     "remaster": true,
     "country": [
       "США"
@@ -2270,7 +2272,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Полный дубляж",
         "dubStudio": "Невафильм",
-        "language": "Russian"
+        "language": "Русский"
       },
       {
         "codec": "DTS-HD MA",
@@ -2278,7 +2280,7 @@ const libraryData = [
         "channels": 8,
         "dubType": "Оригинал",
         "dubStudio": "",
-        "language": "English"
+        "language": "Английский"
       }
     ]
   },
@@ -2291,7 +2293,7 @@ const libraryData = [
     "rutracker": "",
     "nnmclub": "",
     "poster": "images/screenshots/Up/Up-Poster.webp",
-    "quality": "FullHD 1080p",
+    "quality": "FHD 1080p",
     "country": [
       "США"
     ],
@@ -2339,7 +2341,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Полный дубляж",
         "dubStudio": "Невафильм",
-        "language": "Russian"
+        "language": "Русский"
       }
     ]
   },
@@ -2348,7 +2350,7 @@ const libraryData = [
     "title": "Wreck-It Ralph",
     "titleRu": "Ральф",
     "year": "2012",
-    "quality": "FullHD 1080p",
+    "quality": "FHD 1080p",
     "remaster": false,
     "country": [
       "США"
@@ -2401,7 +2403,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Полный дубляж",
         "dubStudio": "Невафильм",
-        "language": "Russian"
+        "language": "Русский"
       }
     ]
   },
@@ -2410,7 +2412,7 @@ const libraryData = [
     "title": "Zootopia",
     "titleRu": "Зверополис",
     "year": "2016",
-    "quality": "FullHD 1080p",
+    "quality": "FHD 1080p",
     "remaster": false,
     "country": [
       "США"
@@ -2463,7 +2465,7 @@ const libraryData = [
         "channels": 6,
         "dubType": "Полный дубляж",
         "dubStudio": "Невафильм",
-        "language": "Russian"
+        "language": "Русский"
       }
     ]
   }

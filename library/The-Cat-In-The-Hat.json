@@ -3,7 +3,7 @@
   "title": "The Cat in the Hat",
   "titleRu": "Кот",
   "year": "2003",
-  "quality": "UHD 2160p",
+  "quality": "UHD 4K",
   "remaster": true,
   "country": [
     "США",
@@ -45,7 +45,7 @@
     "codec": "H.265 HEVC",
     "colorSpace": "BT.709",
     "hdr": "SDR",
-    "bitrate": ""
+    "bitrate": "12 Mbps"
   },
   "audio": [
     {

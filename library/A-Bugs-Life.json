@@ -42,7 +42,8 @@
     "codec": "H.265 HEVC",
     "bitrate": "12.2 Mbps",
     "colorSpace": "BT.709",
-    "hdr": "SDR"
+    "hdr": "SDR",
+    "bitDepth": "10-bit"
   },
   "audio": [
     {
@@ -64,5 +65,6 @@
   ],
   "rutracker": "",
   "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1893395",
-  "quality": "UHD 2160p"
+  "quality": "UHD 4K",
+  "duration": "01:34:53"
 }
