@@ -1,5 +1,17 @@
 const newsData = [
   {
+    "id": "2026-12-31-sdelan-remaster-the-rescuers-spasateli",
+    "date": "2026-12-31",
+    "title": "Сделан ремастер The Rescuers (Спасатели)",
+    "text": "Сделан ремастер The Rescuers (Спасатели)",
+    "tags": [
+      "Ремастер"
+    ],
+    "image": "images/news/The-Rescuers-Poster.webp",
+    "link": "https://pixarincparr.github.io/movie.html?id=The-Rescuers&from=remasters",
+    "linkText": "Подробнее"
+  },
+  {
     "id": "2026-12-04-add-epic",
     "date": "2026-12-04",
     "title": "Сделан ремастер Epic (Эпик)",

@@ -59,12 +59,35 @@
       "bitrate": 320,
       "channels": 7,
       "dubType": "Оригинал",
-      "dubStudio": "1",
+      "dubStudio": "",
       "language": "Английский"
     }
   ],
   "rutracker": "",
   "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1893395",
   "quality": "UHD 4K",
-  "duration": "01:34:53"
+  "duration": "01:34:53",
+  "studios": [
+    "Pixar Animation Studios",
+    "Walt Disney Pictures"
+  ],
+  "releaseType": "BDRip",
+  "ageRating": "0+ (для любой зрительской аудитории)",
+  "mpaa": "G (нет возрастных ограничений)",
+  "kp": "2356",
+  "imdb": "tt0120623",
+  "sampleUrl": "https://drive.google.com/file/d/1sJi1887i9Uckx-TmQ1h4XKEnync5dMPL/view",
+  "subtitlesList": [
+    {
+      "language": "Русский",
+      "type": "Full"
+    },
+    {
+      "language": "Русский",
+      "type": "Full"
+    }
+  ],
+  "posterExternalUrl": "https://i128.fastpic.org/big/2026/1004/9c/4281d0a426ee7e58dcad688090564f9c.webp",
+  "nnmScreenshots": "[URL=https://imageban.ru/show/2026/10/04/bfea34ea0ccdd4a6b89ad5bb37a94262/png][img]https://i3.imageban.ru/thumbs/2026.10.04/bfea34ea0ccdd4a6b89ad5bb37a94262.png[/img][/URL] [URL=https://imageban.ru/show/2026/10/04/75509ee33decca25467c0411863b0e0d/png][img]https://i2.imageban.ru/thumbs/2026.10.04/75509ee33decca25467c0411863b0e0d.png[/img][/URL] [URL=https://imageban.ru/show/2026/10/04/dfb6b6438bbcefa4f369402e0c60c8d6/png][img]https://i6.imageban.ru/thumbs/2026.10.04/dfb6b6438bbcefa4f369402e0c60c8d6.png[/img][/URL] [URL=https://imageban.ru/show/2026/10/04/66ee80a66a3e64083b81158b517af437/png][img]https://i3.imageban.ru/thumbs/2026.10.04/66ee80a66a3e64083b81158b517af437.png[/img][/URL]",
+  "mediaInfo": "General\nUnique ID                      : 14067135489991913307639938278680552304 (0xA953B53C8B5F22A3CD899D92F79E370)\nFormat                         : Matroska\nFormat version                 : Version 4\nFile size                      : 8.61 GiB\nDuration                       : 1 h 34 min\nOverall bit rate               : 13.0 Mb/s\nFrame rate                     : 23.976 FPS\nTitle                          : A Bug's Life\nEncoded date                   : 2026-10-04 11:44:06 UTC\nWriting application            : mkvmerge 102.0 ('Little Houses') 64-bit\nWriting library                : libebml v1.4.7 + libmatroska v1.7.2\n\nVideo\nID                             : 1\nFormat                         : HEVC\nFormat/Info                    : High Efficiency Video Coding\nFormat profile                 : Main 10@L5@Main\nCodec ID                       : V_MPEGH/ISO/HEVC\nDuration                       : 1 h 34 min\nBit rate                       : 12.2 Mb/s\nWidth                          : 3 840 pixels\nHeight                         : 1 632 pixels\nDisplay aspect ratio           : 2.35:1\nFrame rate mode                : Constant\nFrame rate                     : 23.976 (24000/1001) FPS\nColor space                    : YUV\nChroma subsampling             : 4:2:0\nBit depth                      : 10 bits\nScan type                      : Progressive\nBits/(Pixel*Frame)             : 0.081\nStream size                    : 8.10 GiB (94%)\nTitle                          : A Bug's Life\nLanguage                       : English\nDefault                        : Yes\nForced                         : No\nColor range                    : Limited\nColor primaries                : BT.709\nTransfer characteristics       : BT.709\nMatrix coefficients            : BT.709\n\nAudio #1\nID                             : 2\nFormat                         : AC-3\nFormat/Info                    : Audio Coding 3\nCommercial name                : Dolby Digital\nCodec ID                       : A_AC3\nDuration                       : 1 h 34 min\nBit rate mode                  : Constant\nBit rate                       : 448 kb/s\nChannel(s)                     : 6 channels\nChannel layout                 : L R C LFE Ls Rs\nSampling rate                  : 48.0 kHz\nFrame rate                     : 31.250 FPS (1536 SPF)\nCompression mode               : Lossy\nStream size                    : 304 MiB (3%)\nTitle                          : Russian (Невафильм)\nLanguage                       : Russian\nService kind                   : Complete Main\nDefault                        : Yes\nForced                         : No\nDialog Normalization           : -27 dB\ncompr                          : -0.28 dB\ncmixlev                        : -3.0 dB\nsurmixlev                      : -3 dB\ndialnorm_Average               : -27 dB\ndialnorm_Minimum               : -27 dB\ndialnorm_Maximum               : -27 dB\n\nAudio #2\nID                             : 3\nFormat                         : Opus\nCodec ID                       : A_OPUS\nDuration                       : 1 h 34 min\nBit rate                       : 320 kb/s\nChannel(s)                     : 7 channels\nChannel layout                 : L C R Ls Rs Cb LFE\nSampling rate                  : 48.0 kHz\nFrame rate                     : 50.000 FPS (960 SPF)\nCompression mode               : Lossy\nStream size                    : 217 MiB (2%)\nTitle                          : English (Original)\nWriting library                : opusenc from opus-tools 0.2-39-g9b1ca51 / Lavf63.5.101\nEncoding settings              : --hard-cbr --bitrate 320\nLanguage                       : English\nDefault                        : No\nForced                         : No\n\nText #1\nID                             : 4\nFormat                         : UTF-8\nCodec ID                       : S_TEXT/UTF8\nCodec ID/Info                  : UTF-8 Plain Text\nDuration                       : 1 h 34 min\nBit rate                       : 125 b/s\nFrame rate                     : 0.230 FPS\nCount of elements              : 1309\nStream size                    : 86.8 KiB (0%)\nTitle                          : Russian\nLanguage                       : Russian\nDefault                        : Yes\nForced                         : No\n\nText #2\nID                             : 5\nFormat                         : UTF-8\nCodec ID                       : S_TEXT/UTF8\nCodec ID/Info                  : UTF-8 Plain Text\nDuration                       : 1 h 34 min\nBit rate                       : 69 b/s\nFrame rate                     : 0.230 FPS\nCount of elements              : 1309\nStream size                    : 48.3 KiB (0%)\nTitle                          : English\nLanguage                       : English\nDefault                        : No\nForced                         : No\n\nMenu\n00:00:00.000                   : en:Chapter 01\n00:04:59.799                   : en:Chapter 02\n00:10:00.182                   : en:Chapter 03\n00:14:59.690                   : en:Chapter 04\n00:20:00.532                   : en:Chapter 05\n00:25:00.123                   : en:Chapter 06\n00:30:00.006                   : en:Chapter 07\n00:35:00.264                   : en:Chapter 08\n00:39:59.855                   : en:Chapter 09\n00:45:00.280                   : en:Chapter 10\n00:50:00.414                   : en:Chapter 11\n00:55:00.088                   : en:Chapter 12\n00:59:59.971                   : en:Chapter 13\n01:05:00.396                   : en:Chapter 14\n01:10:00.237                   : en:Chapter 15\n01:14:59.912                   : en:Chapter 16\n01:19:59.795                   : en:Chapter 17\n01:25:00.345                   : en:Chapter 18\n01:30:00.186                   : en:Chapter 19"
 }

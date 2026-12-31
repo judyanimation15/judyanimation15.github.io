@@ -60,14 +60,38 @@ const libraryData = [
         "bitrate": 320,
         "channels": 7,
         "dubType": "Оригинал",
-        "dubStudio": "1",
+        "dubStudio": "",
         "language": "Английский"
       }
     ],
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1893395",
     "quality": "UHD 4K",
-    "duration": "01:34:53"
+    "duration": "01:34:53",
+    "studios": [
+      "Pixar Animation Studios",
+      "Walt Disney Pictures"
+    ],
+    "releaseType": "BDRip",
+    "ageRating": "0+ (для любой зрительской аудитории)",
+    "mpaa": "G (нет возрастных ограничений)",
+    "kp": "2356",
+    "imdb": "tt0120623",
+    "sampleUrl": "https://drive.google.com/file/d/1sJi1887i9Uckx-TmQ1h4XKEnync5dMPL/view",
+    "subtitlesList": [
+      {
+        "language": "Русский",
+        "type": "Full"
+      },
+      {
+        "language": "Русский",
+        "type": "Full"
+      }
+    ],
+    "posterExternalUrl": "https://i128.fastpic.org/big/2026/1004/9c/4281d0a426ee7e58dcad688090564f9c.webp",
+    "nnmScreenshots": "[URL=https://imageban.ru/show/2026/10/04/bfea34ea0ccdd4a6b89ad5bb37a94262/png][img]https://i3.imageban.ru/thumbs/2026.10.04/bfea34ea0ccdd4a6b89ad5bb37a94262.png[/img][/URL] [URL=https://imageban.ru/show/2026/10/04/75509ee33decca25467c0411863b0e0d/png][img]https://i2.imageban.ru/thumbs/2026.10.04/75509ee33decca25467c0411863b0e0d.png[/img][/URL] [URL=https://imageban.ru/show/2026/10/04/dfb6b6438bbcefa4f369402e0c60c8d6/png][img]https://i6.imageban.ru/thumbs/2026.10.04/dfb6b6438bbcefa4f369402e0c60c8d6.png[/img][/URL] [URL=https://imageban.ru/show/2026/10/04/66ee80a66a3e64083b81158b517af437/png][img]https://i3.imageban.ru/thumbs/2026.10.04/66ee80a66a3e64083b81158b517af437.png[/img][/URL]",
+    "mediaInfo": "General\nUnique ID                      : 14067135489991913307639938278680552304 (0xA953B53C8B5F22A3CD899D92F79E370)\nFormat                         : Matroska\nFormat version                 : Version 4\nFile size                      : 8.61 GiB\nDuration                       : 1 h 34 min\nOverall bit rate               : 13.0 Mb/s\nFrame rate                     : 23.976 FPS\nTitle                          : A Bug's Life\nEncoded date                   : 2026-10-04 11:44:06 UTC\nWriting application            : mkvmerge 102.0 ('Little Houses') 64-bit\nWriting library                : libebml v1.4.7 + libmatroska v1.7.2\n\nVideo\nID                             : 1\nFormat                         : HEVC\nFormat/Info                    : High Efficiency Video Coding\nFormat profile                 : Main 10@L5@Main\nCodec ID                       : V_MPEGH/ISO/HEVC\nDuration                       : 1 h 34 min\nBit rate                       : 12.2 Mb/s\nWidth                          : 3 840 pixels\nHeight                         : 1 632 pixels\nDisplay aspect ratio           : 2.35:1\nFrame rate mode                : Constant\nFrame rate                     : 23.976 (24000/1001) FPS\nColor space                    : YUV\nChroma subsampling             : 4:2:0\nBit depth                      : 10 bits\nScan type                      : Progressive\nBits/(Pixel*Frame)             : 0.081\nStream size                    : 8.10 GiB (94%)\nTitle                          : A Bug's Life\nLanguage                       : English\nDefault                        : Yes\nForced                         : No\nColor range                    : Limited\nColor primaries                : BT.709\nTransfer characteristics       : BT.709\nMatrix coefficients            : BT.709\n\nAudio #1\nID                             : 2\nFormat                         : AC-3\nFormat/Info                    : Audio Coding 3\nCommercial name                : Dolby Digital\nCodec ID                       : A_AC3\nDuration                       : 1 h 34 min\nBit rate mode                  : Constant\nBit rate                       : 448 kb/s\nChannel(s)                     : 6 channels\nChannel layout                 : L R C LFE Ls Rs\nSampling rate                  : 48.0 kHz\nFrame rate                     : 31.250 FPS (1536 SPF)\nCompression mode               : Lossy\nStream size                    : 304 MiB (3%)\nTitle                          : Russian (Невафильм)\nLanguage                       : Russian\nService kind                   : Complete Main\nDefault                        : Yes\nForced                         : No\nDialog Normalization           : -27 dB\ncompr                          : -0.28 dB\ncmixlev                        : -3.0 dB\nsurmixlev                      : -3 dB\ndialnorm_Average               : -27 dB\ndialnorm_Minimum               : -27 dB\ndialnorm_Maximum               : -27 dB\n\nAudio #2\nID                             : 3\nFormat                         : Opus\nCodec ID                       : A_OPUS\nDuration                       : 1 h 34 min\nBit rate                       : 320 kb/s\nChannel(s)                     : 7 channels\nChannel layout                 : L C R Ls Rs Cb LFE\nSampling rate                  : 48.0 kHz\nFrame rate                     : 50.000 FPS (960 SPF)\nCompression mode               : Lossy\nStream size                    : 217 MiB (2%)\nTitle                          : English (Original)\nWriting library                : opusenc from opus-tools 0.2-39-g9b1ca51 / Lavf63.5.101\nEncoding settings              : --hard-cbr --bitrate 320\nLanguage                       : English\nDefault                        : No\nForced                         : No\n\nText #1\nID                             : 4\nFormat                         : UTF-8\nCodec ID                       : S_TEXT/UTF8\nCodec ID/Info                  : UTF-8 Plain Text\nDuration                       : 1 h 34 min\nBit rate                       : 125 b/s\nFrame rate                     : 0.230 FPS\nCount of elements              : 1309\nStream size                    : 86.8 KiB (0%)\nTitle                          : Russian\nLanguage                       : Russian\nDefault                        : Yes\nForced                         : No\n\nText #2\nID                             : 5\nFormat                         : UTF-8\nCodec ID                       : S_TEXT/UTF8\nCodec ID/Info                  : UTF-8 Plain Text\nDuration                       : 1 h 34 min\nBit rate                       : 69 b/s\nFrame rate                     : 0.230 FPS\nCount of elements              : 1309\nStream size                    : 48.3 KiB (0%)\nTitle                          : English\nLanguage                       : English\nDefault                        : No\nForced                         : No\n\nMenu\n00:00:00.000                   : en:Chapter 01\n00:04:59.799                   : en:Chapter 02\n00:10:00.182                   : en:Chapter 03\n00:14:59.690                   : en:Chapter 04\n00:20:00.532                   : en:Chapter 05\n00:25:00.123                   : en:Chapter 06\n00:30:00.006                   : en:Chapter 07\n00:35:00.264                   : en:Chapter 08\n00:39:59.855                   : en:Chapter 09\n00:45:00.280                   : en:Chapter 10\n00:50:00.414                   : en:Chapter 11\n00:55:00.088                   : en:Chapter 12\n00:59:59.971                   : en:Chapter 13\n01:05:00.396                   : en:Chapter 14\n01:10:00.237                   : en:Chapter 15\n01:14:59.912                   : en:Chapter 16\n01:19:59.795                   : en:Chapter 17\n01:25:00.345                   : en:Chapter 18\n01:30:00.186                   : en:Chapter 19",
+    "audioLanguages": []
   },
   {
     "id": "A-Christmas-Carol",
@@ -144,7 +168,19 @@ const libraryData = [
     ],
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1897723",
-    "quality": "UHD 4K"
+    "quality": "UHD 4K",
+    "studios": [],
+    "audioLanguages": [],
+    "duration": "",
+    "releaseType": "",
+    "ageRating": "",
+    "mpaa": "",
+    "kp": "",
+    "imdb": "",
+    "sampleUrl": "",
+    "posterExternalUrl": "",
+    "nnmScreenshots": "",
+    "mediaInfo": ""
   },
   {
     "id": "Asterix-And-Obelix-Mission-Cleopatra",
@@ -211,7 +247,19 @@ const libraryData = [
     ],
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1891663",
-    "quality": "UHD 4K"
+    "quality": "UHD 4K",
+    "studios": [],
+    "audioLanguages": [],
+    "duration": "",
+    "releaseType": "",
+    "ageRating": "",
+    "mpaa": "",
+    "kp": "",
+    "imdb": "",
+    "sampleUrl": "",
+    "posterExternalUrl": "",
+    "nnmScreenshots": "",
+    "mediaInfo": ""
   },
   {
     "id": "Asterix-And-Obelix-Vs-Cesar",
@@ -280,7 +328,19 @@ const libraryData = [
         "dubStudio": "",
         "language": "Французкий"
       }
-    ]
+    ],
+    "studios": [],
+    "audioLanguages": [],
+    "duration": "",
+    "releaseType": "",
+    "ageRating": "",
+    "mpaa": "",
+    "kp": "",
+    "imdb": "",
+    "sampleUrl": "",
+    "posterExternalUrl": "",
+    "nnmScreenshots": "",
+    "mediaInfo": ""
   },
   {
     "id": "Bee-Movie",
@@ -348,7 +408,19 @@ const libraryData = [
         "dubStudio": "",
         "language": "Английский"
       }
-    ]
+    ],
+    "studios": [],
+    "audioLanguages": [],
+    "duration": "",
+    "releaseType": "",
+    "ageRating": "",
+    "mpaa": "",
+    "kp": "",
+    "imdb": "",
+    "sampleUrl": "",
+    "posterExternalUrl": "",
+    "nnmScreenshots": "",
+    "mediaInfo": ""
   },
   {
     "id": "Coraline",
@@ -422,7 +494,19 @@ const libraryData = [
         "dubStudio": "",
         "language": "Английский"
       }
-    ]
+    ],
+    "studios": [],
+    "audioLanguages": [],
+    "duration": "",
+    "releaseType": "",
+    "ageRating": "",
+    "mpaa": "",
+    "kp": "",
+    "imdb": "",
+    "sampleUrl": "",
+    "posterExternalUrl": "",
+    "nnmScreenshots": "",
+    "mediaInfo": ""
   },
   {
     "id": "Diary-of-a-Wimpy-Kid",
@@ -489,7 +573,19 @@ const libraryData = [
         "dubStudio": "",
         "language": "Английский"
       }
-    ]
+    ],
+    "studios": [],
+    "audioLanguages": [],
+    "duration": "",
+    "releaseType": "",
+    "ageRating": "",
+    "mpaa": "",
+    "kp": "",
+    "imdb": "",
+    "sampleUrl": "",
+    "posterExternalUrl": "",
+    "nnmScreenshots": "",
+    "mediaInfo": ""
   },
   {
     "id": "Edward-Scissorhands",
@@ -535,7 +631,8 @@ const libraryData = [
       "codec": "H.265 HEVC",
       "colorSpace": "BT.709",
       "hdr": "SDR",
-      "bitrate": "12 Mbps"
+      "bitrate": "12 Mbps",
+      "bitDepth": "10-bit"
     },
     "audio": [
       {
@@ -586,7 +683,31 @@ const libraryData = [
         "dubStudio": "",
         "language": "Английский"
       }
-    ]
+    ],
+    "duration": "01:45:00",
+    "studios": [
+      "Twentieth Century Fox Film Corporation"
+    ],
+    "releaseType": "BDRip",
+    "ageRating": "12+ (зрителям, достигшим 12 лет)",
+    "mpaa": "PG-13 (детям до 13 лет просмотр нежелателен)",
+    "kp": "8421",
+    "imdb": "tt0099487",
+    "sampleUrl": "https://drive.google.com/file/d/16EXtSAseeu8Cf7s2xdvDifTbpK8KPYXZ/view",
+    "posterExternalUrl": "https://i7.imageban.ru/out/2026/04/13/1948d2b710395d710e5ea2701cbd1968.webp",
+    "nnmScreenshots": "[URL=https://imageban.ru/show/2026/09/20/caa5002189e8024e2a62b1896af5316d/png][img]https://i2.imageban.ru/thumbs/2026.09.20/caa5002189e8024e2a62b1896af5316d.png[/img][/URL] [URL=https://imageban.ru/show/2026/09/20/2148c6a4fd8ba4810e5685876f4773f3/png][img]https://i4.imageban.ru/thumbs/2026.09.20/2148c6a4fd8ba4810e5685876f4773f3.png[/img][/URL] [URL=https://imageban.ru/show/2026/09/20/6ec128079a77485623999bd9bfd4055a/png][img]https://i7.imageban.ru/thumbs/2026.09.20/6ec128079a77485623999bd9bfd4055a.png[/img][/URL] [URL=https://imageban.ru/show/2026/09/20/297831a57a1caf3de9f30cf788b523cd/png][img]https://i8.imageban.ru/thumbs/2026.09.20/297831a57a1caf3de9f30cf788b523cd.png[/img][/URL]",
+    "subtitlesList": [
+      {
+        "language": "Русский",
+        "type": "Full"
+      },
+      {
+        "language": "Русский",
+        "type": "Full"
+      }
+    ],
+    "mediaInfo": "General\nUnique ID                      : 241010903036642396124794906398308000909 (0xB55102F233B03708B5FAD67BF2C5648D)\nFormat                         : Matroska\nFormat version                 : Version 4\nFile size                      : 11.8 GiB\nDuration                       : 1 h 45 min\nOverall bit rate mode          : Variable\nOverall bit rate               : 16.0 Mb/s\nFrame rate                     : 23.976 FPS\nTitle                          : Edward\nEncoded date                   : 2026-04-13 06:20:48 UTC\nWriting application            : mkvmerge 96.0 ('It's My Life') 64-bit\nWriting library                : libebml v1.4.5 + libmatroska v1.7.1 / Lavf62.4.100\nVIDEOAI                        : Enhanced using iris-3; mode: auto; revert compression at 0; recover details at 0; sharpen at 0; reduce noise at 0; dehalo at 0; anti-alias/deblur at 0; focus fix Off; and recover original detail at 20. Changed resolution to 3840x2080\n\nVideo\nID                             : 1\nFormat                         : HEVC\nFormat/Info                    : High Efficiency Video Coding\nFormat profile                 : Main 10@L5@Main\nCodec ID                       : V_MPEGH/ISO/HEVC\nDuration                       : 1 h 44 min\nBit rate mode                  : Variable\nBit rate                       : 12.0 Mb/s\nWidth                          : 3 840 pixels\nHeight                         : 2 080 pixels\nDisplay aspect ratio           : 1.85:1\nFrame rate mode                : Constant\nFrame rate                     : 23.976 (24000/1001) FPS\nColor space                    : YUV\nChroma subsampling             : 4:2:0\nBit depth                      : 10 bits\nScan type                      : Progressive\nBits/(Pixel*Frame)             : 0.063\nStream size                    : 8.79 GiB (75%)\nTitle                          : 65% of the original\nLanguage                       : English\nDefault                        : No\nForced                         : No\nColor range                    : Limited\nColor primaries                : BT.709\nTransfer characteristics       : BT.709\nMatrix coefficients            : BT.709\n\nAudio #1\nID                             : 2\nFormat                         : DTS\nFormat/Info                    : Digital Theater Systems\nCodec ID                       : A_DTS\nDuration                       : 1 h 44 min\nBit rate mode                  : Constant\nBit rate                       : 768 kb/s\nChannel(s)                     : 6 channels\nChannel layout                 : C L R Ls Rs LFE\nSampling rate                  : 48.0 kHz\nFrame rate                     : 93.750 FPS (512 SPF)\nBit depth                      : 24 bits\nCompression mode               : Lossy\nStream size                    : 577 MiB (5%)\nTitle                          : MVO DTS 6ch 755kbps (ОРТ)\nLanguage                       : Russian\nDefault                        : Yes\nForced                         : No\n\nAudio #2\nID                             : 3\nFormat                         : AC-3\nFormat/Info                    : Audio Coding 3\nCommercial name                : Dolby Digital\nCodec ID                       : A_AC3\nDuration                       : 1 h 45 min\nBit rate mode                  : Constant\nBit rate                       : 384 kb/s\nChannel(s)                     : 6 channels\nChannel layout                 : L R C LFE Ls Rs\nSampling rate                  : 48.0 kHz\nFrame rate                     : 31.250 FPS (1536 SPF)\nCompression mode               : Lossy\nStream size                    : 289 MiB (2%)\nTitle                          : MVO AC3 6ch 384kbps (Киномания)\nLanguage                       : Russian\nService kind                   : Complete Main\nDefault                        : No\nForced                         : No\nDialog Normalization           : -31 dB\ncompr                          : -0.28 dB\ncmixlev                        : -3.0 dB\nsurmixlev                      : -3 dB\nmixlevel                       : 105 dB\nroomtyp                        : Small\ndialnorm_Average               : -31 dB\ndialnorm_Minimum               : -31 dB\ndialnorm_Maximum               : -31 dB\n\nAudio #3\nID                             : 4\nFormat                         : AC-3\nFormat/Info                    : Audio Coding 3\nCommercial name                : Dolby Digital\nCodec ID                       : A_AC3\nDuration                       : 1 h 45 min\nBit rate mode                  : Constant\nBit rate                       : 192 kb/s\nChannel(s)                     : 2 channels\nChannel layout                 : L R\nSampling rate                  : 48.0 kHz\nFrame rate                     : 31.250 FPS (1536 SPF)\nCompression mode               : Lossy\nStream size                    : 144 MiB (1%)\nTitle                          : DVO AC3 2ch 192kbps (Премьер Видео Фильм)\nLanguage                       : Russian\nService kind                   : Complete Main\nDefault                        : No\nForced                         : No\nDialog Normalization           : -31 dB\ncompr                          : -0.28 dB\nmixlevel                       : 105 dB\nroomtyp                        : Small\ndialnorm_Average               : -31 dB\ndialnorm_Minimum               : -31 dB\ndialnorm_Maximum               : -31 dB\n\nAudio #4\nID                             : 5\nFormat                         : AC-3\nFormat/Info                    : Audio Coding 3\nCommercial name                : Dolby Digital\nCodec ID                       : A_AC3\nDuration                       : 1 h 45 min\nBit rate mode                  : Constant\nBit rate                       : 448 kb/s\nChannel(s)                     : 6 channels\nChannel layout                 : L R C LFE Ls Rs\nSampling rate                  : 48.0 kHz\nFrame rate                     : 31.250 FPS (1536 SPF)\nCompression mode               : Lossy\nStream size                    : 337 MiB (3%)\nTitle                          : DVO AC3 6ch 448kbps (Tycoon)\nLanguage                       : Russian\nService kind                   : Complete Main\nDefault                        : No\nForced                         : No\nDialog Normalization           : -31 dB\ncompr                          : -0.28 dB\ncmixlev                        : -3.0 dB\nsurmixlev                      : -3 dB\nmixlevel                       : 105 dB\nroomtyp                        : Small\ndialnorm_Average               : -31 dB\ndialnorm_Minimum               : -31 dB\ndialnorm_Maximum               : -31 dB\n\nAudio #5\nID                             : 6\nFormat                         : DTS\nFormat/Info                    : Digital Theater Systems\nCodec ID                       : A_DTS\nDuration                       : 1 h 45 min\nBit rate mode                  : Constant\nBit rate                       : 754 kb/s\nChannel(s)                     : 6 channels\nChannel layout                 : C L R Ls Rs LFE\nSampling rate                  : 48.0 kHz\nFrame rate                     : 93.750 FPS (512 SPF)\nBit depth                      : 24 bits\nCompression mode               : Lossy\nStream size                    : 567 MiB (5%)\nTitle                          : AVO DTS 6ch 755kbps (А.Гаврилов)\nLanguage                       : Russian\nDefault                        : No\nForced                         : No\n\nAudio #6\nID                             : 7\nFormat                         : DTS\nFormat/Info                    : Digital Theater Systems\nCodec ID                       : A_DTS\nDuration                       : 1 h 45 min\nBit rate mode                  : Constant\nBit rate                       : 1 509 kb/s\nChannel(s)                     : 4 channels\nChannel layout                 : C L R Cb\nSampling rate                  : 48.0 kHz\nFrame rate                     : 93.750 FPS (512 SPF)\nBit depth                      : 24 bits\nCompression mode               : Lossy\nStream size                    : 1.11 GiB (9%)\nTitle                          : Original DTS 4ch 1510kbps\nLanguage                       : English\nDefault                        : No\nForced                         : No\n\nText #1\nID                             : 8\nFormat                         : UTF-8\nCodec ID                       : S_TEXT/UTF8\nCodec ID/Info                  : UTF-8 Plain Text\nDuration                       : 1 h 36 min\nBit rate                       : 76 b/s\nFrame rate                     : 0.208 FPS\nCount of elements              : 1196\nStream size                    : 53.8 KiB (0%)\nLanguage                       : Russian\nDefault                        : No\nForced                         : No\n\nText #2\nID                             : 9\nFormat                         : UTF-8\nCodec ID                       : S_TEXT/UTF8\nCodec ID/Info                  : UTF-8 Plain Text\nDuration                       : 1 h 36 min\nBit rate                       : 45 b/s\nFrame rate                     : 0.153 FPS\nCount of elements              : 880\nStream size                    : 32.3 KiB (0%)\nLanguage                       : English\nDefault                        : No\nForced                         : No\n\nMenu\n00:00:00.000                   : 00:00.000\n00:02:45.999                   : 00:02:45.999\n00:05:19.110                   : 00:05:19.110\n00:12:25.620                   : 00:12:25.620\n00:16:36.621                   : 00:16:36.621\n00:28:32.502                   : 00:28:32.502\n00:31:27.302                   : 00:31:27.302\n00:33:29.007                   : 00:33:29.007\n00:35:29.669                   : 00:35:29.669\n00:38:15.877                   : 00:38:15.877\n00:39:48.678                   : 00:39:48.678\n00:45:04.410                   : 00:45:04.410\n00:47:38.856                   : 00:47:38.856\n00:54:38.567                   : 00:54:38.567\n00:56:57.539                   : 00:56:57.539\n01:01:18.800                   : 01:01:18.800\n01:04:40.043                   : 01:04:40.043\n01:09:22.450                   : 01:09:22.450\n01:15:51.338                   : 01:15:51.338\n01:19:05.157                   : 01:19:05.157\n01:24:57.676                   : 01:24:57.676\n01:27:06.555                   : 01:27:06.555\n01:37:04.360                   : 01:37:04.360\n01:39:46.814                   : 01:39:46.814",
+    "audioLanguages": []
   },
   {
     "id": "Elf",
@@ -654,7 +775,19 @@ const libraryData = [
         "dubStudio": "",
         "language": "Английский"
       }
-    ]
+    ],
+    "studios": [],
+    "audioLanguages": [],
+    "duration": "",
+    "releaseType": "",
+    "ageRating": "",
+    "mpaa": "",
+    "kp": "",
+    "imdb": "",
+    "sampleUrl": "",
+    "posterExternalUrl": "",
+    "nnmScreenshots": "",
+    "mediaInfo": ""
   },
   {
     "id": "Epic",
@@ -731,7 +864,19 @@ const libraryData = [
         "dubStudio": "",
         "language": "Английский"
       }
-    ]
+    ],
+    "studios": [],
+    "audioLanguages": [],
+    "duration": "",
+    "releaseType": "",
+    "ageRating": "",
+    "mpaa": "",
+    "kp": "",
+    "imdb": "",
+    "sampleUrl": "",
+    "posterExternalUrl": "",
+    "nnmScreenshots": "",
+    "mediaInfo": ""
   },
   {
     "id": "Good-Burger",
@@ -796,7 +941,19 @@ const libraryData = [
         "dubStudio": "",
         "language": "Английский"
       }
-    ]
+    ],
+    "studios": [],
+    "audioLanguages": [],
+    "duration": "",
+    "releaseType": "",
+    "ageRating": "",
+    "mpaa": "",
+    "kp": "",
+    "imdb": "",
+    "sampleUrl": "",
+    "posterExternalUrl": "",
+    "nnmScreenshots": "",
+    "mediaInfo": ""
   },
   {
     "id": "Happy-Feet",
@@ -868,7 +1025,19 @@ const libraryData = [
         "dubStudio": "",
         "language": "Английский"
       }
-    ]
+    ],
+    "studios": [],
+    "audioLanguages": [],
+    "duration": "",
+    "releaseType": "",
+    "ageRating": "",
+    "mpaa": "",
+    "kp": "",
+    "imdb": "",
+    "sampleUrl": "",
+    "posterExternalUrl": "",
+    "nnmScreenshots": "",
+    "mediaInfo": ""
   },
   {
     "id": "Happy-Feet-Two",
@@ -947,7 +1116,19 @@ const libraryData = [
         "dubStudio": "",
         "language": "Английский"
       }
-    ]
+    ],
+    "studios": [],
+    "audioLanguages": [],
+    "duration": "",
+    "releaseType": "",
+    "ageRating": "",
+    "mpaa": "",
+    "kp": "",
+    "imdb": "",
+    "sampleUrl": "",
+    "posterExternalUrl": "",
+    "nnmScreenshots": "",
+    "mediaInfo": ""
   },
   {
     "id": "How-The-Grinch-Stole-Christmas",
@@ -1014,7 +1195,19 @@ const libraryData = [
         "dubStudio": "",
         "language": "Английский"
       }
-    ]
+    ],
+    "studios": [],
+    "audioLanguages": [],
+    "duration": "",
+    "releaseType": "",
+    "ageRating": "",
+    "mpaa": "",
+    "kp": "",
+    "imdb": "",
+    "sampleUrl": "",
+    "posterExternalUrl": "",
+    "nnmScreenshots": "",
+    "mediaInfo": ""
   },
   {
     "id": "Matilda",
@@ -1080,7 +1273,19 @@ const libraryData = [
         "dubStudio": "",
         "language": "Английский"
       }
-    ]
+    ],
+    "studios": [],
+    "audioLanguages": [],
+    "duration": "",
+    "releaseType": "",
+    "ageRating": "",
+    "mpaa": "",
+    "kp": "",
+    "imdb": "",
+    "sampleUrl": "",
+    "posterExternalUrl": "",
+    "nnmScreenshots": "",
+    "mediaInfo": ""
   },
   {
     "id": "Megamind",
@@ -1159,7 +1364,19 @@ const libraryData = [
         "dubStudio": "",
         "language": "Английский"
       }
-    ]
+    ],
+    "studios": [],
+    "audioLanguages": [],
+    "duration": "",
+    "releaseType": "",
+    "ageRating": "",
+    "mpaa": "",
+    "kp": "",
+    "imdb": "",
+    "sampleUrl": "",
+    "posterExternalUrl": "",
+    "nnmScreenshots": "",
+    "mediaInfo": ""
   },
   {
     "id": "Monsters-Inc",
@@ -1229,7 +1446,19 @@ const libraryData = [
         "dubStudio": "",
         "language": "Английский"
       }
-    ]
+    ],
+    "studios": [],
+    "audioLanguages": [],
+    "duration": "",
+    "releaseType": "",
+    "ageRating": "",
+    "mpaa": "",
+    "kp": "",
+    "imdb": "",
+    "sampleUrl": "",
+    "posterExternalUrl": "",
+    "nnmScreenshots": "",
+    "mediaInfo": ""
   },
   {
     "id": "Monsters-vs-Aliens",
@@ -1305,7 +1534,19 @@ const libraryData = [
         "dubStudio": "",
         "language": "Английский"
       }
-    ]
+    ],
+    "studios": [],
+    "audioLanguages": [],
+    "duration": "",
+    "releaseType": "",
+    "ageRating": "",
+    "mpaa": "",
+    "kp": "",
+    "imdb": "",
+    "sampleUrl": "",
+    "posterExternalUrl": "",
+    "nnmScreenshots": "",
+    "mediaInfo": ""
   },
   {
     "id": "Onward",
@@ -1367,7 +1608,19 @@ const libraryData = [
         "dubStudio": "Невафильм",
         "language": "Русский"
       }
-    ]
+    ],
+    "studios": [],
+    "audioLanguages": [],
+    "duration": "",
+    "releaseType": "",
+    "ageRating": "",
+    "mpaa": "",
+    "kp": "",
+    "imdb": "",
+    "sampleUrl": "",
+    "posterExternalUrl": "",
+    "nnmScreenshots": "",
+    "mediaInfo": ""
   },
   {
     "id": "Pee-Wee-Big-Adventure",
@@ -1433,7 +1686,19 @@ const libraryData = [
         "dubStudio": "",
         "language": "Английский"
       }
-    ]
+    ],
+    "studios": [],
+    "audioLanguages": [],
+    "duration": "",
+    "releaseType": "",
+    "ageRating": "",
+    "mpaa": "",
+    "kp": "",
+    "imdb": "",
+    "sampleUrl": "",
+    "posterExternalUrl": "",
+    "nnmScreenshots": "",
+    "mediaInfo": ""
   },
   {
     "id": "Robots",
@@ -1503,7 +1768,19 @@ const libraryData = [
         "dubStudio": "",
         "language": "Английский"
       }
-    ]
+    ],
+    "studios": [],
+    "audioLanguages": [],
+    "duration": "",
+    "releaseType": "",
+    "ageRating": "",
+    "mpaa": "",
+    "kp": "",
+    "imdb": "",
+    "sampleUrl": "",
+    "posterExternalUrl": "",
+    "nnmScreenshots": "",
+    "mediaInfo": ""
   },
   {
     "id": "Smeshariki-Nachalo",
@@ -1563,7 +1840,19 @@ const libraryData = [
         "dubStudio": "",
         "language": "Русский"
       }
-    ]
+    ],
+    "studios": [],
+    "audioLanguages": [],
+    "duration": "",
+    "releaseType": "",
+    "ageRating": "",
+    "mpaa": "",
+    "kp": "",
+    "imdb": "",
+    "sampleUrl": "",
+    "posterExternalUrl": "",
+    "nnmScreenshots": "",
+    "mediaInfo": ""
   },
   {
     "id": "Surfs-Up",
@@ -1640,7 +1929,19 @@ const libraryData = [
         "dubStudio": "",
         "language": "Английский"
       }
-    ]
+    ],
+    "studios": [],
+    "audioLanguages": [],
+    "duration": "",
+    "releaseType": "",
+    "ageRating": "",
+    "mpaa": "",
+    "kp": "",
+    "imdb": "",
+    "sampleUrl": "",
+    "posterExternalUrl": "",
+    "nnmScreenshots": "",
+    "mediaInfo": ""
   },
   {
     "id": "The-Boxtrolls",
@@ -1717,7 +2018,19 @@ const libraryData = [
         "dubStudio": "",
         "language": "Английский"
       }
-    ]
+    ],
+    "studios": [],
+    "audioLanguages": [],
+    "duration": "",
+    "releaseType": "",
+    "ageRating": "",
+    "mpaa": "",
+    "kp": "",
+    "imdb": "",
+    "sampleUrl": "",
+    "posterExternalUrl": "",
+    "nnmScreenshots": "",
+    "mediaInfo": ""
   },
   {
     "id": "The-Cat-in-the-Hat",
@@ -1785,7 +2098,19 @@ const libraryData = [
         "dubStudio": "",
         "language": "Английский"
       }
-    ]
+    ],
+    "studios": [],
+    "audioLanguages": [],
+    "duration": "",
+    "releaseType": "",
+    "ageRating": "",
+    "mpaa": "",
+    "kp": "",
+    "imdb": "",
+    "sampleUrl": "",
+    "posterExternalUrl": "",
+    "nnmScreenshots": "",
+    "mediaInfo": ""
   },
   {
     "id": "The-Great-Mouse-Detective",
@@ -1855,7 +2180,114 @@ const libraryData = [
         "dubStudio": "",
         "language": "Английский"
       }
-    ]
+    ],
+    "studios": [],
+    "audioLanguages": [],
+    "duration": "",
+    "releaseType": "",
+    "ageRating": "",
+    "mpaa": "",
+    "kp": "",
+    "imdb": "",
+    "sampleUrl": "",
+    "posterExternalUrl": "",
+    "nnmScreenshots": "",
+    "mediaInfo": ""
+  },
+  {
+    "id": "The-Rescuers",
+    "title": "The Rescuers",
+    "titleRu": "Спасатели",
+    "year": "1977",
+    "description": "В мультфильме студии Уолта Диснея команда спасателей в составе двух храбрых мышей отправляется на поиски пропавшей сироты по имени Пенни. Все начинается, когда бутылочное письмо Пенни с просьбой о помощи выбрасывается на берег и попадает в руки осторожному и хитрому Бернарду и его обаятельной помощнице Мисс Бианке.\n\nПрочитав письмо спасатели не раздумывая отправились выручать Пенни, схваченную отвратительной Мадам Медузой. Но вначале Бернарду и Бианке нужно избежать острых как бритва зубов ручных крокодилов Медузы и проявить массу изобретательности, чтобы наконец достичь цели.",
+    "rutracker": "",
+    "nnmclub": "",
+    "duration": "01:17:13",
+    "poster": "images/screenshots/The-Rescuers/The-Rescuers-Poster.webp",
+    "quality": "UHD 4K",
+    "country": [
+      "США"
+    ],
+    "genres": [
+      "Мультфильм",
+      "Фэнтези",
+      "Комедия",
+      "Приключения",
+      "Семейный"
+    ],
+    "director": [
+      "Джон Лоунсбери",
+      "Вольфганг Райтерман",
+      "Арт Стивенс"
+    ],
+    "actors": [
+      "Боб Ньюхарт",
+      "Ева Габор",
+      "Джеральдин Пейдж",
+      "Джо Флинн",
+      "Жанетт Нолан",
+      "Пэт Баттрем",
+      "Джим Джордан",
+      "Джон Макинтайр",
+      "Мишель Стэйси",
+      "Бернард Фокс"
+    ],
+    "studios": [
+      "Walt Disney Productions"
+    ],
+    "releaseType": "BDRip",
+    "ageRating": "0+ (для любой зрительской аудитории)",
+    "mpaa": "G (нет возрастных ограничений)",
+    "kp": "34299",
+    "imdb": "tt0076618",
+    "sampleUrl": "https://drive.google.com/file/d/1-RxYVTgY9lCgKORKlZRuKTVyeOBd6GrC/view?usp=sharing",
+    "posterExternalUrl": "https://i129.fastpic.org/big/2026/1231/62/3d2b59f417856d4248ddada256fcfd62.webp",
+    "nnmScreenshots": "[URL=https://imageban.ru/show/2026/12/30/eea60aca651d239a5fa2837912bb4f92/webp][IMG]https://i1.imageban.ru/thumbs/2026.12.30/eea60aca651d239a5fa2837912bb4f92.webp[/IMG][/URL] [URL=https://imageban.ru/show/2026/12/30/453a1400a14ac01a3dbad5aa2a3cc125/webp][IMG]https://i2.imageban.ru/thumbs/2026.12.30/453a1400a14ac01a3dbad5aa2a3cc125.webp[/IMG][/URL] [URL=https://imageban.ru/show/2026/12/30/b05200b103e16b3297c8bc150f5bec13/webp][IMG]https://i4.imageban.ru/thumbs/2026.12.30/b05200b103e16b3297c8bc150f5bec13.webp[/IMG][/URL] [URL=https://imageban.ru/show/2026/12/30/e318d9809e1974691f8adbd4a991747a/webp][IMG]https://i4.imageban.ru/thumbs/2026.12.30/e318d9809e1974691f8adbd4a991747a.webp[/IMG][/URL]",
+    "mediaInfo": "General\nUnique ID                      : 114916839965676115476709721377280952971 (0x56742DA6684A3893B10D0E76C2250A8B)\nFormat                         : Matroska\nFormat version                 : Version 4\nFile size                      : 9.88 GiB\nDuration                       : 1 h 17 min\nOverall bit rate               : 18.3 Mb/s\nFrame rate                     : 23.976 FPS\nTitle                          : The Rescuers\nEncoded date                   : 2026-12-30 10:26:40 UTC\nWriting application            : mkvmerge 102.0 ('Little Houses') 64-bit\nWriting library                : libebml v1.4.7 + libmatroska v1.7.2\n\nVideo\nID                             : 1\nFormat                         : HEVC\nFormat/Info                    : High Efficiency Video Coding\nFormat profile                 : Main 10@L5@Main\nCodec ID                       : V_MPEGH/ISO/HEVC\nDuration                       : 1 h 17 min\nBit rate                       : 16.5 Mb/s\nWidth                          : 3 840 pixels\nHeight                         : 2 160 pixels\nDisplay aspect ratio           : 16:9\nFrame rate mode                : Constant\nFrame rate                     : 23.976 (24000/1001) FPS\nColor space                    : YUV\nChroma subsampling             : 4:2:0\nBit depth                      : 10 bits\nScan type                      : Progressive\nBits/(Pixel*Frame)             : 0.083\nStream size                    : 8.89 GiB (90%)\nTitle                          : The Rescuers\nLanguage                       : English\nDefault                        : Yes\nForced                         : No\nColor range                    : Limited\nMatrix coefficients            : BT.709\n\nAudio #1\nID                             : 2\nFormat                         : AC-3\nFormat/Info                    : Audio Coding 3\nCommercial name                : Dolby Digital\nFormat settings                : Dolby Surround\nCodec ID                       : A_AC3\nDuration                       : 1 h 17 min\nBit rate mode                  : Constant\nBit rate                       : 320 kb/s\nChannel(s)                     : 2 channels\nChannel layout                 : L R\nSampling rate                  : 48.0 kHz\nFrame rate                     : 31.250 FPS (1536 SPF)\nCompression mode               : Lossy\nStream size                    : 177 MiB (2%)\nTitle                          : Russian (Пифагор)\nLanguage                       : Russian\nService kind                   : Complete Main\nDefault                        : No\nForced                         : No\nDialog Normalization           : -31 dB\ncompr                          : 2.36 dB\ndynrng                         : 2.57 dB\ndsurmod                        : Dolby Surround encoded\nltrtcmixlev                    : -3.0 dB\nltrtsurmixlev                  : -3.0 dB\nlorocmixlev                    : -3.0 dB\nlorosurmixlev                  : -3.0 dB\ndialnorm_Average               : -31 dB\ndialnorm_Minimum               : -31 dB\ndialnorm_Maximum               : -31 dB\n\nAudio #2\nID                             : 3\nFormat                         : DTS\nFormat/Info                    : Digital Theater Systems\nCodec ID                       : A_DTS\nDuration                       : 1 h 17 min\nBit rate mode                  : Constant\nBit rate                       : 1 509 kb/s\nChannel(s)                     : 6 channels\nChannel layout                 : C L R Ls Rs LFE\nSampling rate                  : 48.0 kHz\nFrame rate                     : 93.750 FPS (512 SPF)\nBit depth                      : 24 bits\nCompression mode               : Lossy\nStream size                    : 834 MiB (8%)\nTitle                          : English (Original)\nLanguage                       : English\nDefault                        : No\nForced                         : No\n\nText #1\nID                             : 4\nFormat                         : UTF-8\nCodec ID                       : S_TEXT/UTF8\nCodec ID/Info                  : UTF-8 Plain Text\nDuration                       : 1 h 16 min\nBit rate                       : 71 b/s\nFrame rate                     : 0.169 FPS\nCount of elements              : 772\nStream size                    : 39.8 KiB (0%)\nTitle                          : Russian\nLanguage                       : Russian\nDefault                        : No\nForced                         : No\n\nText #2\nID                             : 5\nFormat                         : UTF-8\nCodec ID                       : S_TEXT/UTF8\nCodec ID/Info                  : UTF-8 Plain Text\nDuration                       : 1 h 16 min\nBit rate                       : 48 b/s\nFrame rate                     : 0.211 FPS\nCount of elements              : 970\nStream size                    : 27.1 KiB (0%)\nTitle                          : English\nLanguage                       : English\nDefault                        : No\nForced                         : No\n\nMenu\n00:00:00.000                   : en:Opening Credits / \"The Journey\"\n00:04:17.674                   : en:\"Rescue Aid Society\"\n00:11:26.602                   : en:Duty Calls\n00:14:06.011                   : en:At The Orphanage\n00:19:50.439                   : en:At Madame Medusa's Pawnshop\n00:23:57.352                   : en:Albatross Air Service, Flight #13\n00:29:38.151                   : en:\"Tomorrow Is Another Day\"\n00:32:37.497                   : en:Devil's Bayou\n00:38:04.323                   : en:Penny Runs Away\n00:42:13.322                   : en:Mr. Snoops And Madame Medusa's Hideout\n00:52:37.946                   : en:\"Someone's Waiting for You\"\n00:55:21.985                   : en:Escape Plans\n01:00:19.282                   : en:The Devil's Eye\n01:09:11.939                   : en:\"We Did It!\"\n01:15:26.980                   : en:Volunteers / The End",
+    "screenshots": [
+      "images/screenshots/The-Rescuers/The-Rescuers-1.webp",
+      "images/screenshots/The-Rescuers/The-Rescuers-2.webp",
+      "images/screenshots/The-Rescuers/The-Rescuers-3.webp",
+      "images/screenshots/The-Rescuers/The-Rescuers-4.webp"
+    ],
+    "remaster": true,
+    "video": {
+      "resolution": "3840x2160",
+      "codec": "H.265 HEVC",
+      "bitDepth": "10-bit",
+      "colorSpace": "BT.709",
+      "hdr": "SDR",
+      "bitrate": "16.5 Mbps"
+    },
+    "audio": [
+      {
+        "codec": "AC-3",
+        "bitrate": 320,
+        "channels": 2,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Пифагор",
+        "language": "Русский"
+      },
+      {
+        "codec": "DTS",
+        "bitrate": 1509,
+        "channels": 6,
+        "dubType": "Оригинал",
+        "dubStudio": "",
+        "language": "Английский"
+      }
+    ],
+    "subtitlesList": [
+      {
+        "language": "Русский",
+        "type": "Full"
+      },
+      {
+        "language": "Английский",
+        "type": "Full"
+      }
+    ],
+    "audioLanguages": []
   },
   {
     "id": "Toy-Story",
@@ -1915,7 +2347,19 @@ const libraryData = [
         "dubStudio": "Невафильм",
         "language": "Русский"
       }
-    ]
+    ],
+    "studios": [],
+    "audioLanguages": [],
+    "duration": "",
+    "releaseType": "",
+    "ageRating": "",
+    "mpaa": "",
+    "kp": "",
+    "imdb": "",
+    "sampleUrl": "",
+    "posterExternalUrl": "",
+    "nnmScreenshots": "",
+    "mediaInfo": ""
   },
   {
     "id": "Toy-Story-Of-Terror",
@@ -1991,7 +2435,19 @@ const libraryData = [
         "dubStudio": "",
         "language": "Английский"
       }
-    ]
+    ],
+    "studios": [],
+    "audioLanguages": [],
+    "duration": "",
+    "releaseType": "",
+    "ageRating": "",
+    "mpaa": "",
+    "kp": "",
+    "imdb": "",
+    "sampleUrl": "",
+    "posterExternalUrl": "",
+    "nnmScreenshots": "",
+    "mediaInfo": ""
   },
   {
     "id": "Toy-Story-That-Time-Forgot",
@@ -2068,7 +2524,19 @@ const libraryData = [
         "dubStudio": "",
         "language": "Английский"
       }
-    ]
+    ],
+    "studios": [],
+    "audioLanguages": [],
+    "duration": "",
+    "releaseType": "",
+    "ageRating": "",
+    "mpaa": "",
+    "kp": "",
+    "imdb": "",
+    "sampleUrl": "",
+    "posterExternalUrl": "",
+    "nnmScreenshots": "",
+    "mediaInfo": ""
   },
   {
     "id": "Toy-Story-Toons-Hawaiian-Vacation",
@@ -2144,7 +2612,19 @@ const libraryData = [
         "dubStudio": "",
         "language": "Английский"
       }
-    ]
+    ],
+    "studios": [],
+    "audioLanguages": [],
+    "duration": "",
+    "releaseType": "",
+    "ageRating": "",
+    "mpaa": "",
+    "kp": "",
+    "imdb": "",
+    "sampleUrl": "",
+    "posterExternalUrl": "",
+    "nnmScreenshots": "",
+    "mediaInfo": ""
   },
   {
     "id": "Toy-Story-Toons-Partysaurus-Rex",
@@ -2214,7 +2694,19 @@ const libraryData = [
         "dubStudio": "",
         "language": "Английский"
       }
-    ]
+    ],
+    "studios": [],
+    "audioLanguages": [],
+    "duration": "",
+    "releaseType": "",
+    "ageRating": "",
+    "mpaa": "",
+    "kp": "",
+    "imdb": "",
+    "sampleUrl": "",
+    "posterExternalUrl": "",
+    "nnmScreenshots": "",
+    "mediaInfo": ""
   },
   {
     "id": "Toy-Story-Toons-Small-Fry",
@@ -2282,7 +2774,19 @@ const libraryData = [
         "dubStudio": "",
         "language": "Английский"
       }
-    ]
+    ],
+    "studios": [],
+    "audioLanguages": [],
+    "duration": "",
+    "releaseType": "",
+    "ageRating": "",
+    "mpaa": "",
+    "kp": "",
+    "imdb": "",
+    "sampleUrl": "",
+    "posterExternalUrl": "",
+    "nnmScreenshots": "",
+    "mediaInfo": ""
   },
   {
     "id": "Up",
@@ -2343,7 +2847,19 @@ const libraryData = [
         "dubStudio": "Невафильм",
         "language": "Русский"
       }
-    ]
+    ],
+    "studios": [],
+    "audioLanguages": [],
+    "duration": "",
+    "releaseType": "",
+    "ageRating": "",
+    "mpaa": "",
+    "kp": "",
+    "imdb": "",
+    "sampleUrl": "",
+    "posterExternalUrl": "",
+    "nnmScreenshots": "",
+    "mediaInfo": ""
   },
   {
     "id": "Wreck-It-Ralph",
@@ -2405,7 +2921,19 @@ const libraryData = [
         "dubStudio": "Невафильм",
         "language": "Русский"
       }
-    ]
+    ],
+    "studios": [],
+    "audioLanguages": [],
+    "duration": "",
+    "releaseType": "",
+    "ageRating": "",
+    "mpaa": "",
+    "kp": "",
+    "imdb": "",
+    "sampleUrl": "",
+    "posterExternalUrl": "",
+    "nnmScreenshots": "",
+    "mediaInfo": ""
   },
   {
     "id": "Zootopia",
@@ -2467,6 +2995,18 @@ const libraryData = [
         "dubStudio": "Невафильм",
         "language": "Русский"
       }
-    ]
+    ],
+    "studios": [],
+    "audioLanguages": [],
+    "duration": "",
+    "releaseType": "",
+    "ageRating": "",
+    "mpaa": "",
+    "kp": "",
+    "imdb": "",
+    "sampleUrl": "",
+    "posterExternalUrl": "",
+    "nnmScreenshots": "",
+    "mediaInfo": ""
   }
 ];
